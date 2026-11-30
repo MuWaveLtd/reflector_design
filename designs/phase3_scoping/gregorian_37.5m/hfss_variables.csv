@@ -1,0 +1,15 @@
+name,value,meaning
+Fm,13125.0000mm,primary focal length
+ecc,0.357933,"subreflector eccentricity (ellipse, < 1)"
+Lf,838.7098mm,interfocal distance 2c
+dz_sub,0mm,subreflector axial focus shift (operating table)
+cc,Lf/2,half focal distance
+aa,cc/ecc,ellipse semi-major axis a
+bb,sqrt(aa^2 - cc^2),ellipse semi-minor axis b
+zc,Fm - cc + dz_sub,ellipse centre height
+zm,12297.6953mm,horn mouth height
+ah,51.6467mm,horn aperture radius
+aw,22.2090mm,circular waveguide radius
+Lh,217.1947mm,horn flare length
+Lw,17.6686mm,waveguide length
+tw,3.0mm,wall thickness

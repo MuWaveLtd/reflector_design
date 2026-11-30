@@ -1,0 +1,135 @@
+{
+ "case": "Phase 2: 5 m offset Gregorian, 160 m",
+ "folder": "designs/presentation_oct/phase2_offset_gregorian_5m_160m",
+ "original_choice": [
+  38.0,
+  24.0,
+  0.12,
+  5
+ ],
+ "variants": {
+  "conical": {
+   "choice": [
+    38.0,
+    26.0,
+    0.12,
+    5
+   ],
+   "feed_source": "analytic",
+   "required_source_W": 642.7,
+   "meets_target": false,
+   "mean_inband_pct": 77.0,
+   "worst_inband_pct": 77.0,
+   "aperture_efficiency_pct": 35.0,
+   "gain_dBic": 45.08,
+   "per_row_source_kW": [
+    0.643
+   ],
+   "per_row_inband": [
+    77.0
+   ],
+   "horn": {
+    "aperture_radius": {
+     "mm": 86.8226,
+     "in": 3.4182
+    },
+    "flare_length": {
+     "mm": 477.6157,
+     "in": 18.8038
+    },
+    "phase_centre": {
+     "mm": 139.1886,
+     "in": 5.4799
+    }
+   },
+   "horn_fullwave": {
+    "ar_30_above_m20db": 550.96,
+    "ar_cone": 550.96,
+    "xpol": -18.67,
+    "s11": -26.67
+   }
+  },
+  "dual": {
+   "choice": [
+    38.0,
+    30.0,
+    0.12,
+    5
+   ],
+   "feed_source": "analytic",
+   "required_source_W": 549.3,
+   "meets_target": false,
+   "mean_inband_pct": 77.0,
+   "worst_inband_pct": 77.0,
+   "aperture_efficiency_pct": 36.5,
+   "gain_dBic": 45.26,
+   "per_row_source_kW": [
+    0.549
+   ],
+   "per_row_inband": [
+    77.0
+   ],
+   "horn": {
+    "aperture_radius": {
+     "mm": 90.8158,
+     "in": 3.5754
+    },
+    "flare_length": {
+     "mm": 389.4603,
+     "in": 15.3331
+    },
+    "phase_centre": {
+     "mm": 101.4997,
+     "in": 3.9961
+    }
+   },
+   "horn_fullwave": {
+    "ar_30_above_m20db": 1.747,
+    "ar_cone": 13.014,
+    "xpol": -34.27,
+    "s11": -37.07
+   }
+  },
+  "dual_mm": {
+   "choice": [
+    38.0,
+    30.0,
+    0.12,
+    5
+   ],
+   "feed_source": "mode_matching",
+   "required_source_W": 552.0,
+   "meets_target": false,
+   "mean_inband_pct": 77.0,
+   "worst_inband_pct": 77.0,
+   "aperture_efficiency_pct": 35.8,
+   "gain_dBic": 45.17,
+   "per_row_source_kW": [
+    0.552
+   ],
+   "per_row_inband": [
+    77.0
+   ],
+   "horn": {
+    "aperture_radius": {
+     "mm": 90.8158,
+     "in": 3.5754
+    },
+    "flare_length": {
+     "mm": 389.4603,
+     "in": 15.3331
+    },
+    "phase_centre": {
+     "mm": 101.9993,
+     "in": 4.0157
+    }
+   },
+   "horn_fullwave": {
+    "ar_30_above_m20db": 1.747,
+    "ar_cone": 13.014,
+    "xpol": -34.27,
+    "s11": -37.07
+   }
+  }
+ }
+}

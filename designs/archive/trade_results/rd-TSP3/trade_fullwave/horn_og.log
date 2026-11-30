@@ -1,0 +1,14 @@
+offset_gregorian_H2: feed 473 s (one solve 79 s, WC175 solve 74 s)
+  gain_dbic                        20.0       19.996       19.964
+  taper_co_db                     -14.0       -13.98      -13.863
+  taper_E_db                    -13.757      -13.704      -13.346
+  taper_H_db                     -14.25      -14.263      -14.296
+  pc_mm                           19.05        18.94        32.36
+  pc_lam                         0.3686       0.3664       0.6261
+  pel                           0.99996      0.99996       0.9999
+  xpol_peak_cone_db              -44.82       -43.27       -31.84
+  xpol_frac_cone                3.2e-05      5.3e-05      0.00135
+  spill_beyond_theta0           0.03405      0.03395      0.04022
+  feed_efficiency_within        0.96595      0.96605      0.95978
+  mode power (mm): {'TE11': 0.85659, 'TM11': 0.14161, 'TE12': 0.00169, 'TM12': 5e-05, 'TE13': 5e-05, 'TM13': 0.0, 'TE14': 1e-05}; TM11/TE11 [0.4767, 7.09] target [0.475, 7.13]; S11 -34.97 dB
+done

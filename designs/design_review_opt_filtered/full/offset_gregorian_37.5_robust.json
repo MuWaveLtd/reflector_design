@@ -1,0 +1,259 @@
+{
+ "antenna": "offset_gregorian",
+ "D": 37.5,
+ "choice": [
+  20.465,
+  12.439,
+  0.0594
+ ],
+ "objective": "robust",
+ "secs": 757.6,
+ "worst_kW": 98.465,
+ "all_meet": true,
+ "worst_h0_kW": 98.465,
+ "worst_h90_kW": 83.29310000000001,
+ "n_under_cap": 28,
+ "n_cases": 30,
+ "rows": [
+  {
+   "range_km": 15.46,
+   "slant_deg": 0.0,
+   "heading_deg": 0.0,
+   "kW": 63.6944,
+   "inband_pct": 85.8,
+   "aim_dx_m": 112.538
+  },
+  {
+   "range_km": 15.46,
+   "slant_deg": 0.0,
+   "heading_deg": 90.0,
+   "kW": 65.28359999999999,
+   "inband_pct": 85.7,
+   "aim_dx_m": 111.366
+  },
+  {
+   "range_km": 16.99,
+   "slant_deg": 0.0,
+   "heading_deg": 0.0,
+   "kW": 69.3613,
+   "inband_pct": 85.5,
+   "aim_dx_m": 139.461
+  },
+  {
+   "range_km": 16.99,
+   "slant_deg": 0.0,
+   "heading_deg": 90.0,
+   "kW": 70.166,
+   "inband_pct": 85.7,
+   "aim_dx_m": 104.352
+  },
+  {
+   "range_km": 18.51,
+   "slant_deg": 0.0,
+   "heading_deg": 0.0,
+   "kW": 78.127,
+   "inband_pct": 85.9,
+   "aim_dx_m": 150.0
+  },
+  {
+   "range_km": 18.51,
+   "slant_deg": 0.0,
+   "heading_deg": 90.0,
+   "kW": 82.256,
+   "inband_pct": 85.6,
+   "aim_dx_m": 45.189
+  },
+  {
+   "range_km": 20.04,
+   "slant_deg": 0.0,
+   "heading_deg": 0.0,
+   "kW": 86.84660000000001,
+   "inband_pct": 86.6,
+   "aim_dx_m": -131.682
+  },
+  {
+   "range_km": 20.04,
+   "slant_deg": 0.0,
+   "heading_deg": 90.0,
+   "kW": 78.9519,
+   "inband_pct": 85.4,
+   "aim_dx_m": 41.231
+  },
+  {
+   "range_km": 21.56,
+   "slant_deg": 0.0,
+   "heading_deg": 0.0,
+   "kW": 73.6205,
+   "inband_pct": 85.0,
+   "aim_dx_m": 5.876
+  },
+  {
+   "range_km": 21.56,
+   "slant_deg": 0.0,
+   "heading_deg": 90.0,
+   "kW": 74.754,
+   "inband_pct": 85.3,
+   "aim_dx_m": 3.12
+  },
+  {
+   "range_km": 15.7,
+   "slant_deg": 10.0,
+   "heading_deg": 0.0,
+   "kW": 65.4489,
+   "inband_pct": 85.6,
+   "aim_dx_m": 104.506
+  },
+  {
+   "range_km": 15.7,
+   "slant_deg": 10.0,
+   "heading_deg": 90.0,
+   "kW": 67.1109,
+   "inband_pct": 85.7,
+   "aim_dx_m": 110.406
+  },
+  {
+   "range_km": 17.25,
+   "slant_deg": 10.0,
+   "heading_deg": 0.0,
+   "kW": 72.8387,
+   "inband_pct": 85.9,
+   "aim_dx_m": 149.998
+  },
+  {
+   "range_km": 17.25,
+   "slant_deg": 10.0,
+   "heading_deg": 90.0,
+   "kW": 72.095,
+   "inband_pct": 85.7,
+   "aim_dx_m": 103.383
+  },
+  {
+   "range_km": 18.8,
+   "slant_deg": 10.0,
+   "heading_deg": 0.0,
+   "kW": 79.6376,
+   "inband_pct": 86.6,
+   "aim_dx_m": 149.991
+  },
+  {
+   "range_km": 18.8,
+   "slant_deg": 10.0,
+   "heading_deg": 90.0,
+   "kW": 76.4055,
+   "inband_pct": 85.7,
+   "aim_dx_m": 110.767
+  },
+  {
+   "range_km": 20.35,
+   "slant_deg": 10.0,
+   "heading_deg": 0.0,
+   "kW": 98.465,
+   "inband_pct": 84.9,
+   "aim_dx_m": 3.332
+  },
+  {
+   "range_km": 20.35,
+   "slant_deg": 10.0,
+   "heading_deg": 90.0,
+   "kW": 79.0541,
+   "inband_pct": 85.3,
+   "aim_dx_m": 103.014
+  },
+  {
+   "range_km": 21.89,
+   "slant_deg": 10.0,
+   "heading_deg": 0.0,
+   "kW": 73.62360000000001,
+   "inband_pct": 85.3,
+   "aim_dx_m": 5.049
+  },
+  {
+   "range_km": 21.89,
+   "slant_deg": 10.0,
+   "heading_deg": 90.0,
+   "kW": 74.622,
+   "inband_pct": 85.3,
+   "aim_dx_m": 2.714
+  },
+  {
+   "range_km": 16.46,
+   "slant_deg": 20.0,
+   "heading_deg": 0.0,
+   "kW": 68.1977,
+   "inband_pct": 85.6,
+   "aim_dx_m": 136.805
+  },
+  {
+   "range_km": 16.46,
+   "slant_deg": 20.0,
+   "heading_deg": 90.0,
+   "kW": 74.0444,
+   "inband_pct": 85.7,
+   "aim_dx_m": 119.496
+  },
+  {
+   "range_km": 18.08,
+   "slant_deg": 20.0,
+   "heading_deg": 0.0,
+   "kW": 76.3745,
+   "inband_pct": 86.4,
+   "aim_dx_m": 131.007
+  },
+  {
+   "range_km": 18.08,
+   "slant_deg": 20.0,
+   "heading_deg": 90.0,
+   "kW": 78.06360000000001,
+   "inband_pct": 85.7,
+   "aim_dx_m": 109.155
+  },
+  {
+   "range_km": 19.7,
+   "slant_deg": 20.0,
+   "heading_deg": 0.0,
+   "kW": 75.919,
+   "inband_pct": 85.2,
+   "aim_dx_m": -33.05
+  },
+  {
+   "range_km": 19.7,
+   "slant_deg": 20.0,
+   "heading_deg": 90.0,
+   "kW": 81.2653,
+   "inband_pct": 85.3,
+   "aim_dx_m": 104.378
+  },
+  {
+   "range_km": 21.32,
+   "slant_deg": 20.0,
+   "heading_deg": 0.0,
+   "kW": 72.17089999999999,
+   "inband_pct": 85.5,
+   "aim_dx_m": 2.678
+  },
+  {
+   "range_km": 21.32,
+   "slant_deg": 20.0,
+   "heading_deg": 90.0,
+   "kW": 83.29310000000001,
+   "inband_pct": 85.3,
+   "aim_dx_m": 7.234
+  },
+  {
+   "range_km": 22.94,
+   "slant_deg": 20.0,
+   "heading_deg": 0.0,
+   "kW": 79.9387,
+   "inband_pct": 86.4,
+   "aim_dx_m": 2.899
+  },
+  {
+   "range_km": 22.94,
+   "slant_deg": 20.0,
+   "heading_deg": 90.0,
+   "kW": 83.1865,
+   "inband_pct": 85.7,
+   "aim_dx_m": 2.342
+  }
+ ]
+}

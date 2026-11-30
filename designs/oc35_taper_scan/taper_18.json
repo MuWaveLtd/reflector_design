@@ -1,0 +1,13 @@
+{
+ "taper": 18.0,
+ "horn": [
+  17.0183,
+  17.9936,
+  0.0724
+ ],
+ "required_source_W": 91960.6,
+ "meets_target": true,
+ "worst_inband_pct": 80.0,
+ "spill_dB": 0.5253270072141357,
+ "evaluations": 25
+}

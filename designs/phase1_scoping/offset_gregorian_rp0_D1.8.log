@@ -1,0 +1,51 @@
+[beamdesign] tau ceiling: the least source power any of the candidate dishes could use is 42.9 W (D = 1.8 m, worst case 30 m)
+[beamdesign] offset_gregorian @ 5.79 GHz, 150 W, 5 case(s): evaluating 12 candidate(s) (horn search, stage 1)...
+[beamdesign] evaluated 1/12 candidates
+[beamdesign] evaluated 2/12 candidates
+[beamdesign] evaluated 3/12 candidates
+[beamdesign] evaluated 4/12 candidates
+[beamdesign] evaluated 5/12 candidates
+[beamdesign] evaluated 6/12 candidates
+[beamdesign] evaluated 7/12 candidates
+[beamdesign] evaluated 8/12 candidates
+[beamdesign] evaluated 9/12 candidates
+[beamdesign] evaluated 10/12 candidates
+[beamdesign] evaluated 11/12 candidates
+[beamdesign] evaluated 12/12 candidates
+[beamdesign] horn search, stage 2: 7 candidate(s)...
+[beamdesign] evaluated 1/7 candidates
+[beamdesign] evaluated 2/7 candidates
+[beamdesign] evaluated 3/7 candidates
+[beamdesign] evaluated 4/7 candidates
+[beamdesign] evaluated 5/7 candidates
+[beamdesign] evaluated 6/7 candidates
+[beamdesign] evaluated 7/7 candidates
+[beamdesign] horn search, stage 3: 13 candidate(s)...
+[beamdesign] evaluated 1/13 candidates
+[beamdesign] evaluated 2/13 candidates
+[beamdesign] evaluated 3/13 candidates
+[beamdesign] evaluated 4/13 candidates
+[beamdesign] evaluated 5/13 candidates
+[beamdesign] evaluated 6/13 candidates
+[beamdesign] evaluated 7/13 candidates
+[beamdesign] evaluated 8/13 candidates
+[beamdesign] evaluated 9/13 candidates
+[beamdesign] evaluated 10/13 candidates
+[beamdesign] evaluated 11/13 candidates
+[beamdesign] evaluated 12/13 candidates
+[beamdesign] evaluated 13/13 candidates
+[beamdesign]   D = 1.80 m, candidate [38.0, 22.0, 0.08] skipped (infeasible: horn 38 deg / 22 dB / S 0.08: no geometry without blockage of the ray bundles)
+[beamdesign]   D = 1.80 m, candidate [38.0, 22.0, 0.2] skipped (infeasible: horn 38 deg / 22 dB / S 0.20: no geometry without blockage of the ray bundles)
+[beamdesign]   D = 1.80 m, candidate [38.0, 24.0, 0.12] skipped (infeasible: horn 38 deg / 24 dB / S 0.12: no geometry without blockage of the ray bundles)
+[beamdesign]   D = 1.80 m, candidate [32.0, 24.0, 0.12, 6] skipped (infeasible: horn 32 deg / 24 dB / S 0.12: no geometry without blockage of the ray bundles)
+[beamdesign] settings search 'global' on 1 finalist(s)...
+[beamdesign] horn optimiser (cma) on D = 1.8 m from [32.0, 22.0, 0.2]...
+[beamdesign] horn search D = 1.8 m: 9 evaluations, best 37.23 deg / 20.32 dB / S 0.196: misses target (worst 81.5 %)
+[beamdesign] horn search D = 1.8 m: 17 evaluations, best 37.99 deg / 19.59 dB / S 0.181: misses target (worst 82.5 %)
+[beamdesign] horn search D = 1.8 m: 25 evaluations, best 37.99 deg / 19.59 dB / S 0.181: misses target (worst 82.5 %)
+[beamdesign] horn search D = 1.8 m: 33 evaluations, best 37.99 deg / 19.59 dB / S 0.181: misses target (worst 82.5 %)
+[beamdesign] horn search D = 1.8 m: 41 evaluations, best 37.99 deg / 19.59 dB / S 0.181: misses target (worst 82.5 %)
+[beamdesign]   D = 1.8 m: optimised horn [37.994, 19.593, 0.181] beats the grid horn (41 evaluations, 2201 s)
+[beamdesign] sizing done; best mean in band 86.6%, chose D = 1.80 m; final evaluation with maps...
+[beamdesign] chose D = 1.80 m: mean in-band 86.6%, efficiency 47.4% (2515 s)
+[beamdesign] wrote D:/rd-phase1-out/offset_gregorian_rp0_D1.8/HFSS_BUILD.md, design.json, operating_table.csv, hfss_variables.csv

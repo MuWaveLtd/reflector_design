@@ -1,0 +1,950 @@
+{
+ "key": "cassegrain_shaped_sub2.0m_H2",
+ "time_s": {
+  "settings": 621.5,
+  "pointing": 1.7,
+  "actuator": 2.9,
+  "surface": 604.5,
+  "physical": 2.3,
+  "total": 1232.9
+ },
+ "robust_settings_mm": [
+  [
+   -31.0
+  ],
+  [
+   -27.6
+  ],
+  [
+   -20.0
+  ],
+  [
+   8.4
+  ],
+  [
+   7.0
+  ],
+  [
+   7.0
+  ]
+ ],
+ "pointing": {
+  "cases": [
+   {
+    "range_m": 15000.0,
+    "slant_deg": 0.0,
+    "label": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "setting_mm": [
+     -31.0
+    ],
+    "p_least_kW": 200.53694896438572,
+    "p_robust_kW": 212.41951022621345,
+    "p_point_kW": {
+     "2.5": 212.53079371360687,
+     "5.0": 213.1056867625787
+    },
+    "worst_dir_deg": 180.0,
+    "coverage_at_p_robust": 0.888602372356885
+   },
+   {
+    "range_m": 15000.0,
+    "slant_deg": 30.0,
+    "label": "R 15.0 km / psi 30.0 deg / phi 0 deg",
+    "setting_mm": [
+     -27.6
+    ],
+    "p_least_kW": 166.2219009159289,
+    "p_robust_kW": 176.07116775124788,
+    "p_point_kW": {
+     "2.5": 176.23426786171242,
+     "5.0": 176.77646382083736
+    },
+    "worst_dir_deg": 135.0,
+    "coverage_at_p_robust": 0.8608389204057074
+   },
+   {
+    "range_m": 20000.0,
+    "slant_deg": 0.0,
+    "label": "R 20.0 km / psi 0.0 deg / phi 0 deg",
+    "setting_mm": [
+     -20.0
+    ],
+    "p_least_kW": 118.90805436245878,
+    "p_robust_kW": 125.95379953701803,
+    "p_point_kW": {
+     "2.5": 126.16052713014524,
+     "5.0": Infinity
+    },
+    "worst_dir_deg": 0.0,
+    "coverage_at_p_robust": 0.8482894963039367
+   },
+   {
+    "range_m": 20000.0,
+    "slant_deg": 30.0,
+    "label": "R 20.0 km / psi 30.0 deg / phi 0 deg",
+    "setting_mm": [
+     8.4
+    ],
+    "p_least_kW": 60.17810303026742,
+    "p_robust_kW": 63.743879808913455,
+    "p_point_kW": {
+     "2.5": 63.858337221353175,
+     "5.0": 64.22506476423239
+    },
+    "worst_dir_deg": 90.0,
+    "coverage_at_p_robust": 0.850438370293966
+   },
+   {
+    "range_m": 24000.0,
+    "slant_deg": 0.0,
+    "label": "R 24.0 km / psi 0.0 deg / phi 0 deg",
+    "setting_mm": [
+     7.0
+    ],
+    "p_least_kW": 73.32893268904388,
+    "p_robust_kW": 77.67394511414442,
+    "p_point_kW": {
+     "2.5": 77.81546142192062,
+     "5.0": 78.26142049432396
+    },
+    "worst_dir_deg": 90.0,
+    "coverage_at_p_robust": 0.8531889290012034
+   },
+   {
+    "range_m": 24000.0,
+    "slant_deg": 30.0,
+    "label": "R 24.0 km / psi 30.0 deg / phi 0 deg",
+    "setting_mm": [
+     7.0
+    ],
+    "p_least_kW": 78.8818989535376,
+    "p_robust_kW": 83.55594531559319,
+    "p_point_kW": {
+     "2.5": 83.70651817219745,
+     "5.0": 84.21976702814393
+    },
+    "worst_dir_deg": 90.0,
+    "coverage_at_p_robust": 0.8669417225373904
+   }
+  ],
+  "worst_kW": {
+   "2.5": 212.53079371360687,
+   "5.0": Infinity
+  },
+  "pass_cap": {
+   "2.5": false,
+   "5.0": false
+  },
+  "mdeg": [
+   2.5,
+   5.0
+  ],
+  "n_dir": 8,
+  "delta_db": 0.25
+ },
+ "actuator": {
+  "cases": [
+   {
+    "range_m": 15000.0,
+    "slant_deg": 0.0,
+    "label": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "setting_mm": [
+     -31.0
+    ],
+    "steer_core_mdeg_per_mm": {
+     "dz_sub": [
+      0.0,
+      -8.44070279609854e-17
+     ]
+    },
+    "steer_aper_mdeg_per_mm": {
+     "dz_sub": [
+      9.436848928010558e-16,
+      -2.1622942390301192e-16
+     ]
+    }
+   },
+   {
+    "range_m": 15000.0,
+    "slant_deg": 30.0,
+    "label": "R 15.0 km / psi 30.0 deg / phi 0 deg",
+    "setting_mm": [
+     -27.6
+    ],
+    "steer_core_mdeg_per_mm": {
+     "dz_sub": [
+      1.5940506394469976e-16,
+      1.4100127000307734e-16
+     ]
+    },
+    "steer_aper_mdeg_per_mm": {
+     "dz_sub": [
+      0.0,
+      -6.9313490299593065e-18
+     ]
+    }
+   },
+   {
+    "range_m": 20000.0,
+    "slant_deg": 0.0,
+    "label": "R 20.0 km / psi 0.0 deg / phi 0 deg",
+    "setting_mm": [
+     -20.0
+    ],
+    "steer_core_mdeg_per_mm": {
+     "dz_sub": [
+      -2.403482293542689e-16,
+      -6.683550891617386e-17
+     ]
+    },
+    "steer_aper_mdeg_per_mm": {
+     "dz_sub": [
+      -1.557428387203558e-16,
+      -6.420154143809616e-17
+     ]
+    }
+   },
+   {
+    "range_m": 20000.0,
+    "slant_deg": 30.0,
+    "label": "R 20.0 km / psi 30.0 deg / phi 0 deg",
+    "setting_mm": [
+     8.4
+    ],
+    "steer_core_mdeg_per_mm": {
+     "dz_sub": [
+      0.0,
+      1.787003652064949e-16
+     ]
+    },
+    "steer_aper_mdeg_per_mm": {
+     "dz_sub": [
+      3.362410997164117e-16,
+      2.125807388669577e-17
+     ]
+    }
+   },
+   {
+    "range_m": 24000.0,
+    "slant_deg": 0.0,
+    "label": "R 24.0 km / psi 0.0 deg / phi 0 deg",
+    "setting_mm": [
+     7.0
+    ],
+    "steer_core_mdeg_per_mm": {
+     "dz_sub": [
+      -1.876833268087107e-16,
+      -1.1735993273254028e-16
+     ]
+    },
+    "steer_aper_mdeg_per_mm": {
+     "dz_sub": [
+      1.366606271946587e-16,
+      -5.006798963544612e-18
+     ]
+    }
+   },
+   {
+    "range_m": 24000.0,
+    "slant_deg": 30.0,
+    "label": "R 24.0 km / psi 30.0 deg / phi 0 deg",
+    "setting_mm": [
+     7.0
+    ],
+    "steer_core_mdeg_per_mm": {
+     "dz_sub": [
+      -1.876833268087107e-16,
+      -1.1735993273254028e-16
+     ]
+    },
+    "steer_aper_mdeg_per_mm": {
+     "dz_sub": [
+      1.366606271946587e-16,
+      -5.006798963544612e-18
+     ]
+    }
+   }
+  ],
+  "stroke_mm": {
+   "dz_sub": 39.4
+  },
+  "stroke_search_mm": {
+   "dz_sub": 39.4
+  },
+  "step_mm": 5.0,
+  "axes": [
+   "dz_sub"
+  ],
+  "search_axes": [
+   "dz_sub"
+  ]
+ },
+ "surface": {
+  "cases": [
+   {
+    "range_m": 15000.0,
+    "slant_deg": 0.0,
+    "label": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "setting_mm": [
+     -31.0
+    ],
+    "p0_source_kW": 208.5351005054852,
+    "ruze_ratio": 1.0504918228642042,
+    "random": {
+     "0.5": {
+      "fixed": {
+       "median": 1.0578337262937787,
+       "p90": Infinity,
+       "max": Infinity
+      },
+      "axial": {
+       "median": 1.0578337262937787,
+       "p90": 13.012690684976135,
+       "max": 13.012690684976135
+      },
+      "lateral": null
+     },
+     "8.0": {
+      "fixed": {
+       "median": 1.5088050824778265,
+       "p90": Infinity,
+       "max": Infinity
+      },
+      "axial": {
+       "median": 1.2250958667008898,
+       "p90": Infinity,
+       "max": Infinity
+      },
+      "lateral": null
+     }
+    },
+    "zernike": {
+     "defocus": {
+      "fixed": 1.8138201146518667,
+      "axial": 1.015453631741982,
+      "lateral": null
+     },
+     "astigmatism 0": {
+      "fixed": 0.8573396542305286,
+      "axial": 0.580119678202932,
+      "lateral": null
+     },
+     "astigmatism 45": {
+      "fixed": 1.0015302577290925,
+      "axial": 1.0015302577290925,
+      "lateral": null
+     },
+     "coma x": {
+      "fixed": Infinity,
+      "axial": Infinity,
+      "lateral": null
+     },
+     "coma y": {
+      "fixed": Infinity,
+      "axial": 1.09990083744989,
+      "lateral": null
+     }
+    },
+    "curve": {
+     "0.5": {
+      "0.5": 1.0148300754093285,
+      "1.0": 1.0578337262937787,
+      "1.5": 1.151126494812429,
+      "2.0": 1.2861585667749695,
+      "3.0": 1.7017726650292238
+     },
+     "8.0": {
+      "0.5": 1.0711028890860685,
+      "1.0": 1.2250958667008898,
+      "1.5": 1.3921142413914322,
+      "2.0": 3.3352006873054565,
+      "3.0": 3.899086504809283
+     }
+    }
+   },
+   {
+    "range_m": 15000.0,
+    "slant_deg": 30.0,
+    "label": "R 15.0 km / psi 30.0 deg / phi 0 deg",
+    "setting_mm": [
+     -27.6
+    ],
+    "p0_source_kW": 172.84529469405578,
+    "ruze_ratio": 1.050483331869868,
+    "random": {
+     "0.5": {
+      "fixed": {
+       "median": Infinity,
+       "p90": Infinity,
+       "max": Infinity
+      },
+      "axial": {
+       "median": 4.052236378380718,
+       "p90": 7.609942931920023,
+       "max": 7.609942931920023
+      },
+      "lateral": null
+     },
+     "8.0": {
+      "fixed": {
+       "median": 1.5556204474626343,
+       "p90": Infinity,
+       "max": Infinity
+      },
+      "axial": {
+       "median": 1.4173632854508922,
+       "p90": 24.898077562764378,
+       "max": 24.898077562764378
+      },
+      "lateral": null
+     }
+    },
+    "zernike": {
+     "defocus": {
+      "fixed": 1.8218308475606724,
+      "axial": 1.0137136351603506,
+      "lateral": null
+     },
+     "astigmatism 0": {
+      "fixed": 0.8976699762332038,
+      "axial": 0.5488245025609741,
+      "lateral": null
+     },
+     "astigmatism 45": {
+      "fixed": 1.0076495120399334,
+      "axial": 1.0076495120399334,
+      "lateral": null
+     },
+     "coma x": {
+      "fixed": Infinity,
+      "axial": 38.3929020181559,
+      "lateral": null
+     },
+     "coma y": {
+      "fixed": Infinity,
+      "axial": 8.076339754898369,
+      "lateral": null
+     }
+    },
+    "curve": {
+     "0.5": {
+      "0.5": 1.0150439022178004,
+      "1.0": 4.052236378380718,
+      "1.5": 7.494963734375732,
+      "2.0": 8.081684806392024,
+      "3.0": 6.362110512671332
+     },
+     "8.0": {
+      "0.5": 1.1793430021660452,
+      "1.0": 1.4173632854508922,
+      "1.5": 3.8709564069357376,
+      "2.0": 3.9132796105508367,
+      "3.0": 1.576941348563019
+     }
+    }
+   },
+   {
+    "range_m": 20000.0,
+    "slant_deg": 0.0,
+    "label": "R 20.0 km / psi 0.0 deg / phi 0 deg",
+    "setting_mm": [
+     -20.0
+    ],
+    "p0_source_kW": 123.65281585664036,
+    "ruze_ratio": 1.0504569238836732,
+    "random": {
+     "0.5": {
+      "fixed": {
+       "median": Infinity,
+       "p90": Infinity,
+       "max": Infinity
+      },
+      "axial": {
+       "median": 7.692564940494703,
+       "p90": 15.514977985694447,
+       "max": 15.514977985694447
+      },
+      "lateral": null
+     },
+     "8.0": {
+      "fixed": {
+       "median": Infinity,
+       "p90": Infinity,
+       "max": Infinity
+      },
+      "axial": {
+       "median": 7.135177609166445,
+       "p90": 20.63020038677408,
+       "max": 20.63020038677408
+      },
+      "lateral": null
+     }
+    },
+    "zernike": {
+     "defocus": {
+      "fixed": 1.555721378281012,
+      "axial": 1.0625365254915151,
+      "lateral": null
+     },
+     "astigmatism 0": {
+      "fixed": 0.958311694013865,
+      "axial": 0.5920969413011652,
+      "lateral": null
+     },
+     "astigmatism 45": {
+      "fixed": 1.0208017641788356,
+      "axial": 0.9693668670976069,
+      "lateral": null
+     },
+     "coma x": {
+      "fixed": 1.003256235121791,
+      "axial": 0.8345111664391018,
+      "lateral": null
+     },
+     "coma y": {
+      "fixed": Infinity,
+      "axial": 16.39725158201773,
+      "lateral": null
+     }
+    },
+    "curve": {
+     "0.5": {
+      "0.5": 1.0122802592281366,
+      "1.0": 7.692564940494703,
+      "1.5": 7.9599751909996765,
+      "2.0": 16.411117297196206,
+      "3.0": 22.405320030307283
+     },
+     "8.0": {
+      "0.5": 7.3752529493716965,
+      "1.0": 7.135177609166445,
+      "1.5": 1.3588709024082428,
+      "2.0": 1.5484039380993084,
+      "3.0": 0.94216073243402
+     }
+    }
+   },
+   {
+    "range_m": 20000.0,
+    "slant_deg": 30.0,
+    "label": "R 20.0 km / psi 30.0 deg / phi 0 deg",
+    "setting_mm": [
+     8.4
+    ],
+    "p0_source_kW": 62.571934873791236,
+    "ruze_ratio": 1.0503917777309641,
+    "random": {
+     "0.5": {
+      "fixed": {
+       "median": 1.0500359505201904,
+       "p90": 1.050462968642785,
+       "max": 1.050462968642785
+      },
+      "axial": {
+       "median": 1.0500359505201904,
+       "p90": 1.050462968642785,
+       "max": 1.050462968642785
+      },
+      "lateral": null
+     },
+     "8.0": {
+      "fixed": {
+       "median": 1.0422607686025682,
+       "p90": 1.0471775596518762,
+       "max": 1.0471775596518762
+      },
+      "axial": {
+       "median": 1.037789106254807,
+       "p90": 1.0455459414679182,
+       "max": 1.0455459414679182
+      },
+      "lateral": null
+     }
+    },
+    "zernike": {
+     "defocus": {
+      "fixed": 1.0452751640636857,
+      "axial": 1.0027839763617408,
+      "lateral": null
+     },
+     "astigmatism 0": {
+      "fixed": 1.0302024148181101,
+      "axial": 1.0294622426807436,
+      "lateral": null
+     },
+     "astigmatism 45": {
+      "fixed": 1.030943850404995,
+      "axial": 1.030943850404995,
+      "lateral": null
+     },
+     "coma x": {
+      "fixed": 1.036087413633828,
+      "axial": 1.036087413633828,
+      "lateral": null
+     },
+     "coma y": {
+      "fixed": 1.0463841785414978,
+      "axial": 1.0463841785414978,
+      "lateral": null
+     }
+    },
+    "curve": {
+     "0.5": {
+      "0.5": 1.0123064785678415,
+      "1.0": 1.0500359505201904,
+      "1.5": 1.116121578739274,
+      "2.0": 1.215417416936602,
+      "3.0": 1.5514398805818845
+     },
+     "8.0": {
+      "0.5": 1.008477721336377,
+      "1.0": 1.037789106254807,
+      "1.5": 1.0876314215235101,
+      "2.0": 1.1623533468132368,
+      "3.0": 1.4038534535094531
+     }
+    }
+   },
+   {
+    "range_m": 24000.0,
+    "slant_deg": 0.0,
+    "label": "R 24.0 km / psi 0.0 deg / phi 0 deg",
+    "setting_mm": [
+     7.0
+    ],
+    "p0_source_kW": 76.23961350521807,
+    "ruze_ratio": 1.0503929971772006,
+    "random": {
+     "0.5": {
+      "fixed": {
+       "median": 1.0499703897267088,
+       "p90": 1.050328916852542,
+       "max": 1.050328916852542
+      },
+      "axial": {
+       "median": 1.0499703897267088,
+       "p90": 1.050328916852542,
+       "max": 1.050328916852542
+      },
+      "lateral": null
+     },
+     "8.0": {
+      "fixed": {
+       "median": 1.042188967685188,
+       "p90": 1.0472106364633342,
+       "max": 1.0472106364633342
+      },
+      "axial": {
+       "median": 1.0375767922923345,
+       "p90": 1.0456570279753836,
+       "max": 1.0456570279753836
+      },
+      "lateral": null
+     }
+    },
+    "zernike": {
+     "defocus": {
+      "fixed": 1.0452227953772135,
+      "axial": 1.0022429912857516,
+      "lateral": null
+     },
+     "astigmatism 0": {
+      "fixed": 1.0306160926508923,
+      "axial": 1.0299791239425602,
+      "lateral": null
+     },
+     "astigmatism 45": {
+      "fixed": 1.0312189119255202,
+      "axial": 1.0312189119255202,
+      "lateral": null
+     },
+     "coma x": {
+      "fixed": 1.0363760886142024,
+      "axial": 1.0363760886142024,
+      "lateral": null
+     },
+     "coma y": {
+      "fixed": 1.046245030025777,
+      "axial": 1.046245030025777,
+      "lateral": null
+     }
+    },
+    "curve": {
+     "0.5": {
+      "0.5": 1.0122933313135163,
+      "1.0": 1.0499703897267088,
+      "1.5": 1.1159574593284713,
+      "2.0": 1.21518066214306,
+      "3.0": 1.5506683504470549
+     },
+     "8.0": {
+      "0.5": 1.0085464426523578,
+      "1.0": 1.0375767922923345,
+      "1.5": 1.087487047022119,
+      "2.0": 1.1623358883266144,
+      "3.0": 1.4052716434161376
+     }
+    }
+   },
+   {
+    "range_m": 24000.0,
+    "slant_deg": 30.0,
+    "label": "R 24.0 km / psi 30.0 deg / phi 0 deg",
+    "setting_mm": [
+     7.0
+    ],
+    "p0_source_kW": 82.01352298825161,
+    "ruze_ratio": 1.0503929971772006,
+    "random": {
+     "0.5": {
+      "fixed": {
+       "median": 1.0498758586366534,
+       "p90": 1.050284848137591,
+       "max": 1.050284848137591
+      },
+      "axial": {
+       "median": 1.0498758586366534,
+       "p90": 1.050284848137591,
+       "max": 1.050284848137591
+      },
+      "lateral": null
+     },
+     "8.0": {
+      "fixed": {
+       "median": 1.0422903295148997,
+       "p90": 1.0477100496905516,
+       "max": 1.0477100496905516
+      },
+      "axial": {
+       "median": 1.0378113149405461,
+       "p90": 1.0468039554230086,
+       "max": 1.0468039554230086
+      },
+      "lateral": null
+     }
+    },
+    "zernike": {
+     "defocus": {
+      "fixed": 1.0456606768531034,
+      "axial": 1.0022816067893872,
+      "lateral": null
+     },
+     "astigmatism 0": {
+      "fixed": 1.0316662715221716,
+      "axial": 1.031437921272761,
+      "lateral": null
+     },
+     "astigmatism 45": {
+      "fixed": 1.0320395946079566,
+      "axial": 1.0320395946079566,
+      "lateral": null
+     },
+     "coma x": {
+      "fixed": 1.0389684637325942,
+      "axial": 1.0389684637325942,
+      "lateral": null
+     },
+     "coma y": {
+      "fixed": 1.0455250158031895,
+      "axial": 1.0455250158031895,
+      "lateral": null
+     }
+    },
+    "curve": {
+     "0.5": {
+      "0.5": 1.0122775242081719,
+      "1.0": 1.0498758586366534,
+      "1.5": 1.1156240913326587,
+      "2.0": 1.214698253060101,
+      "3.0": 1.5487256232729036
+     },
+     "8.0": {
+      "0.5": 1.0089590607700039,
+      "1.0": 1.0378113149405461,
+      "1.5": 1.0881124692221626,
+      "2.0": 1.1636789803077883,
+      "3.0": 1.407311448625824
+     }
+    }
+   }
+  ],
+  "sigma_mm": 1.0,
+  "corr_m": [
+   0.5,
+   8.0
+  ],
+  "n_maps": 10,
+  "grid_n": 288,
+  "sigmas_mm": [
+   0.5,
+   1.0,
+   1.5,
+   2.0,
+   3.0
+  ],
+  "worst_median_ratio": {
+   "0.5": 7.3752529493716965,
+   "1.0": 7.692564940494703,
+   "1.5": 7.9599751909996765,
+   "2.0": 16.411117297196206,
+   "3.0": 22.405320030307283
+  },
+  "limit_ratio": 1.1,
+  "allowable_rms_mm": 0.10920128701215988,
+  "allowable_rms_feasible_mm": 1.397148869956793,
+  "sigma_cap_mm": 0.8570929083290322,
+  "over_cap_cases": [
+   "R 15.0 km / psi 0.0 deg / phi 0 deg",
+   "R 15.0 km / psi 30.0 deg / phi 0 deg",
+   "R 20.0 km / psi 0.0 deg / phi 0 deg"
+  ]
+ },
+ "physical": [
+  {
+   "antenna": "cassegrain_shaped",
+   "D": 35.0,
+   "choice": [
+    44.0,
+    22.0,
+    0.08,
+    10.0
+   ],
+   "setting_m": [
+    -0.028
+   ],
+   "range_m": 15000.0,
+   "slant_deg": 0.0,
+   "blockage": {
+    "area_fraction": 0.00411,
+    "radius_m": 1.1222,
+    "strut_area_fraction": 0.00051,
+    "clear": true,
+    "issues": null,
+    "feed_power_fraction": 0.00761
+   },
+   "sub": {
+    "diameter_lambda": 43.4,
+    "diameter_m": 2.244
+   },
+   "horn": {
+    "aperture_diameter_m": 0.1123,
+    "flare_length_m": 0.2002,
+    "length_with_waveguide_m": 0.2179,
+    "aperture_diameter_lambda": 2.17
+   },
+   "envelope": {
+    "along_boresight_m": 12.006,
+    "width_offset_plane_m": 35.0,
+    "width_across_m": 35.0,
+    "x_range_m": [
+     -17.5,
+     17.5
+    ],
+    "z_range_m": [
+     -0.0,
+     12.006
+    ]
+   },
+   "spillover": {
+    "sub": 0.01112,
+    "main": 0.00363,
+    "total": 0.01475,
+    "sub_dB": -0.049,
+    "total_dB": -0.065,
+    "sub_diffraction_table_8_4_dB": 0.1422,
+    "power_check": 1.0
+   },
+   "first_sidelobe": {
+    "far_field_dB": -28.84,
+    "far_field_u": 0.005501,
+    "far_field_peak_dB": -28.84,
+    "near_field_dB": -25.2,
+    "near_field_offset_m": 106.33,
+    "near_field_peak_dB": -25.2,
+    "near_field_peak_offset_m": 106.33
+   },
+   "wing": {
+    "on_wing_fraction": 0.00638,
+    "outside_wing_fraction": 0.99362,
+    "beam_power_per_horn_W": 0.92,
+    "on_wing_per_horn_W": 0.00587,
+    "window_check": 0.9941
+   },
+   "warnings": [],
+   "source_kW_F2": 162.226
+  },
+  {
+   "antenna": "cassegrain_shaped",
+   "D": 35.0,
+   "choice": [
+    44.0,
+    22.0,
+    0.08,
+    10.0
+   ],
+   "setting_m": [
+    0.006
+   ],
+   "range_m": 24000.0,
+   "slant_deg": 30.0,
+   "blockage": {
+    "area_fraction": 0.00411,
+    "radius_m": 1.1222,
+    "strut_area_fraction": 0.00051,
+    "clear": true,
+    "issues": null,
+    "feed_power_fraction": 0.00742
+   },
+   "sub": {
+    "diameter_lambda": 43.4,
+    "diameter_m": 2.244
+   },
+   "horn": {
+    "aperture_diameter_m": 0.1123,
+    "flare_length_m": 0.2002,
+    "length_with_waveguide_m": 0.2179,
+    "aperture_diameter_lambda": 2.17
+   },
+   "envelope": {
+    "along_boresight_m": 12.04,
+    "width_offset_plane_m": 35.0,
+    "width_across_m": 35.0,
+    "x_range_m": [
+     -17.5,
+     17.5
+    ],
+    "z_range_m": [
+     -0.0,
+     12.04
+    ]
+   },
+   "spillover": {
+    "sub": 0.01215,
+    "main": 0.0,
+    "total": 0.01215,
+    "sub_dB": -0.053,
+    "total_dB": -0.053,
+    "sub_diffraction_table_8_4_dB": 0.1422,
+    "power_check": 1.0
+   },
+   "first_sidelobe": {
+    "far_field_dB": -19.3,
+    "far_field_u": 0.002584,
+    "far_field_peak_dB": -19.3,
+    "near_field_dB": -20.19,
+    "near_field_offset_m": 62.38,
+    "near_field_peak_dB": -20.19,
+    "near_field_peak_offset_m": 62.38
+   },
+   "wing": {
+    "on_wing_fraction": 0.01157,
+    "outside_wing_fraction": 0.98843,
+    "beam_power_per_horn_W": 0.92261,
+    "on_wing_per_horn_W": 0.01068,
+    "window_check": 0.9944
+   },
+   "warnings": [],
+   "source_kW_F2": 78.938
+  }
+ ]
+}

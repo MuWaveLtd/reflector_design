@@ -1,0 +1,31 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "beamdesign-gui",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "beamdesign.gui",
+        "--no-browser",
+        "--port",
+        "8766"
+      ],
+      "port": 8766
+    },
+    {
+      "name": "beamdesign-gui-test",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "beamdesign.gui",
+        "--no-browser",
+        "--port",
+        "8767",
+        "--root",
+        "C:/Users/gblac/AppData/Local/Temp/claude/D--reflector-design/3f8f1a0b-a212-4c34-8541-f8e00f7c5c13/scratchpad/guiroot"
+      ],
+      "port": 8767
+    }
+  ]
+}

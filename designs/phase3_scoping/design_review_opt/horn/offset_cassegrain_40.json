@@ -1,0 +1,1 @@
+{"D": 40.0, "method": "cma", "evaluations": 46, "secs": 922.7, "best": {"D": 40.0, "choice": [18.3274, 11.4084, 0.0502, 18], "horn": [18.3274, 11.4084, 0.0502], "required_source_W": 73240.4, "worst_inband_pct": 80.0, "meets_target": true, "value": 4.864750707520953, "mean": 80.0, "eta": 0.710553568301542}, "antenna": "offset_cassegrain"}

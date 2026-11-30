@@ -1,0 +1,461 @@
+{
+ "point": {
+  "antenna": "cassegrain_shaped",
+  "horn": "H1",
+  "fd": null,
+  "sub": 2.0,
+  "key": "cassegrain_shaped_sub2.0m_H1"
+ },
+ "n_candidates": 39,
+ "rows": [
+  {
+   "choice": [
+    44.0,
+    24.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 185691.2,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    22.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 188698.8,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    22.0,
+    0.05,
+    10.0
+   ],
+   "worst_W": 189674.8,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    22.0,
+    0.08,
+    10.0
+   ],
+   "worst_W": 189851.6,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    20.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 194700.0,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    22.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 198626.6,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    18.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 200295.8,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    18.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 210099.7,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    22.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 210944.3,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    14.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 215627.6,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    18.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 219225.1,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    14.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 225124.2,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    22.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 225254.6,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    18.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 232382.7,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    14.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 232971.7,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    14.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 240991.9,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    10.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 247960.7,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    10.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 251929.2,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    10.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 259691.7,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    10.0,
+    0.12,
+    10.0
+   ],
+   "worst_W": 264046.8,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    22.0,
+    0.12,
+    6.0
+   ],
+   "worst_W": 270977.2,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    14.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 367863.0,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    22.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 369582.7,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    14.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 391678.3,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    22.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 400563.3,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    18.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 401586.9,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    18.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 429658.4,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    10.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 434469.1,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    22.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 438134.9,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    10.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 448686.6,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    18.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 458856.2,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    10.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 468377.8,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    14.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 493993.3,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    22.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 498438.6,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    18.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 499731.5,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    14.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 524818.4,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    10.0,
+    0.12,
+    3.0
+   ],
+   "worst_W": 583222.1,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    22.0,
+    0.12,
+    0.0
+   ],
+   "worst_W": 613581.6,
+   "n_feasible": 3,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    44.0,
+    22.0,
+    0.12,
+    -3.0
+   ],
+   "worst_W": 287341.6,
+   "n_feasible": 1,
+   "worst_inband_pct": 59.1
+  }
+ ],
+ "time_s": 551.6,
+ "horn_grid": {
+  "theta0": [
+   26.0,
+   32.0,
+   38.0,
+   44.0
+  ],
+  "taper": [
+   10.0,
+   14.0,
+   18.0,
+   22.0
+  ],
+  "S": [
+   0.05,
+   0.08,
+   0.12
+  ]
+ }
+}

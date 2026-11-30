@@ -1,0 +1,673 @@
+{
+ "antenna": "cassegrain",
+ "D": 35.0,
+ "evaluations": 34,
+ "secs": 121.5,
+ "best": {
+  "D": 35.0,
+  "choice": [
+   "kildal",
+   2.0,
+   35.9784,
+   14.5298,
+   0.053
+  ],
+  "horn": [
+   35.9784,
+   14.5298,
+   0.053
+  ],
+  "required_source_W": 90286.5,
+  "worst_inband_pct": 80.0,
+  "meets_target": true,
+  "value": 4.955622817713155
+ },
+ "history": [
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    38.7856,
+    10.8732,
+    0.051
+   ],
+   "horn": [
+    38.7856,
+    10.8732,
+    0.051
+   ],
+   "required_source_W": 118296.8,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 5.072972996858374
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    1.0,
+    38.0,
+    16.0,
+    0.12
+   ],
+   "horn": [
+    38.0,
+    16.0,
+    0.12
+   ],
+   "required_source_W": 94173.7,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.973929633794623
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    1.0,
+    43.9534,
+    13.5529,
+    0.1002
+   ],
+   "horn": [
+    43.9534,
+    13.5529,
+    0.1002
+   ],
+   "required_source_W": 90772.6,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.957954775122406
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    33.1716,
+    19.4617,
+    0.0526
+   ],
+   "horn": [
+    33.1716,
+    19.4617,
+    0.0526
+   ],
+   "required_source_W": 96095.0,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.9827007911139
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    0.0,
+    43.7484,
+    12.9551,
+    0.132
+   ],
+   "horn": [
+    43.7484,
+    12.9551,
+    0.132
+   ],
+   "required_source_W": 95480.2,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.979913320041518
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    36.8778,
+    21.7171,
+    0.05
+   ],
+   "horn": [
+    36.8778,
+    21.7171,
+    0.05
+   ],
+   "required_source_W": 100286.2,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 5.001241175531022
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    36.5491,
+    14.4638,
+    0.1625
+   ],
+   "horn": [
+    36.5491,
+    14.4638,
+    0.1625
+   ],
+   "required_source_W": 94582.5,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.97581078908156
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    0.0,
+    33.0505,
+    15.3103,
+    0.0871
+   ],
+   "horn": [
+    33.0505,
+    15.3103,
+    0.0871
+   ],
+   "required_source_W": 91707.3,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.962403907355222
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    1.0,
+    38.19,
+    18.3313,
+    0.0787
+   ],
+   "horn": [
+    38.19,
+    18.3313,
+    0.0787
+   ],
+   "required_source_W": 96048.7,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.982491491148288
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    43.1505,
+    19.6064,
+    0.1388
+   ],
+   "horn": [
+    43.1505,
+    19.6064,
+    0.1388
+   ],
+   "required_source_W": 103739.7,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 5.015944987743426
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    0.0,
+    40.0548,
+    11.0017,
+    0.1224
+   ],
+   "horn": [
+    40.0548,
+    11.0017,
+    0.1224
+   ],
+   "required_source_W": 116620.6,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 5.066775271487519
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    1.0,
+    37.4766,
+    15.8524,
+    0.0893
+   ],
+   "horn": [
+    37.4766,
+    15.8524,
+    0.0893
+   ],
+   "required_source_W": 92640.1,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.966799015181124
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    41.6855,
+    12.7331,
+    0.0752
+   ],
+   "horn": [
+    41.6855,
+    12.7331,
+    0.0752
+   ],
+   "required_source_W": 98186.7,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.992052663878629
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    1.0,
+    38.5609,
+    13.6354,
+    0.0799
+   ],
+   "horn": [
+    38.5609,
+    13.6354,
+    0.0799
+   ],
+   "required_source_W": 94002.0,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.973137093809524
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    34.4655,
+    19.6265,
+    0.1064
+   ],
+   "horn": [
+    34.4655,
+    19.6265,
+    0.1064
+   ],
+   "required_source_W": 98977.5,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.995536480088226
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    43.6578,
+    10.8767,
+    0.11
+   ],
+   "horn": [
+    43.6578,
+    10.8767,
+    0.11
+   ],
+   "required_source_W": 114279.7,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 5.05796909162919
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    43.6233,
+    19.4445,
+    0.1014
+   ],
+   "horn": [
+    43.6233,
+    19.4445,
+    0.1014
+   ],
+   "required_source_W": 100147.3,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 5.000639245083337
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    33.107,
+    19.7584,
+    0.1253
+   ],
+   "horn": [
+    33.107,
+    19.7584,
+    0.1253
+   ],
+   "required_source_W": 100515.5,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 5.002233037332847
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    0.0,
+    39.2244,
+    15.4557,
+    0.1052
+   ],
+   "horn": [
+    39.2244,
+    15.4557,
+    0.1052
+   ],
+   "required_source_W": 92795.4,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.9675264481570975
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    35.9784,
+    14.5298,
+    0.053
+   ],
+   "horn": [
+    35.9784,
+    14.5298,
+    0.053
+   ],
+   "required_source_W": 90286.5,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.955622817713155
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    37.8175,
+    16.9098,
+    0.114
+   ],
+   "horn": [
+    37.8175,
+    16.9098,
+    0.114
+   ],
+   "required_source_W": 95263.4,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.978926077646785
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    1.0,
+    36.5386,
+    14.1647,
+    0.1203
+   ],
+   "horn": [
+    36.5386,
+    14.1647,
+    0.1203
+   ],
+   "required_source_W": 92772.6,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.967419728095049
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    0.0,
+    40.7227,
+    18.1555,
+    0.1139
+   ],
+   "horn": [
+    40.7227,
+    18.1555,
+    0.1139
+   ],
+   "required_source_W": 97782.4,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.990260692510197
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    1.0,
+    39.9408,
+    15.8285,
+    0.09
+   ],
+   "horn": [
+    39.9408,
+    15.8285,
+    0.09
+   ],
+   "required_source_W": 92730.4,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.9672221331510045
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    1.0,
+    36.648,
+    16.2427,
+    0.176
+   ],
+   "horn": [
+    36.648,
+    16.2427,
+    0.176
+   ],
+   "required_source_W": 97976.2,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.991120591366132
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    35.7839,
+    16.5195,
+    0.0532
+   ],
+   "horn": [
+    35.7839,
+    16.5195,
+    0.0532
+   ],
+   "required_source_W": 92405.7,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.965698761287162
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    33.221,
+    16.5567,
+    0.0715
+   ],
+   "horn": [
+    33.221,
+    16.5567,
+    0.0715
+   ],
+   "required_source_W": 92650.7,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.96684870487444
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    1.0,
+    32.6515,
+    10.0318,
+    0.0561
+   ],
+   "horn": [
+    32.6515,
+    10.0318,
+    0.0561
+   ],
+   "required_source_W": 137157.8,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 5.137220510450469
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    1.0,
+    35.6007,
+    16.3241,
+    0.0815
+   ],
+   "horn": [
+    35.6007,
+    16.3241,
+    0.0815
+   ],
+   "required_source_W": 92823.6,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.967658407756965
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    34.338,
+    15.1169,
+    0.052
+   ],
+   "horn": [
+    34.338,
+    15.1169,
+    0.052
+   ],
+   "required_source_W": 90673.3,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.957479421902979
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    0.0,
+    38.9008,
+    15.4764,
+    0.0745
+   ],
+   "horn": [
+    38.9008,
+    15.4764,
+    0.0745
+   ],
+   "required_source_W": 91776.0,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.9627291253156685
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    2.0,
+    32.2014,
+    17.1048,
+    0.0556
+   ],
+   "horn": [
+    32.2014,
+    17.1048,
+    0.0556
+   ],
+   "required_source_W": 92758.0,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.9673513760339985
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    1.0,
+    38.3536,
+    18.4492,
+    0.0673
+   ],
+   "horn": [
+    38.3536,
+    18.4492,
+    0.0673
+   ],
+   "required_source_W": 95883.3,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.981742972661651
+  },
+  {
+   "D": 35.0,
+   "choice": [
+    "kildal",
+    1.0,
+    34.6772,
+    13.8849,
+    0.066
+   ],
+   "horn": [
+    34.6772,
+    13.8849,
+    0.066
+   ],
+   "required_source_W": 95249.1,
+   "worst_inband_pct": 80.0,
+   "meets_target": true,
+   "value": 4.978860880758362
+  }
+ ]
+}

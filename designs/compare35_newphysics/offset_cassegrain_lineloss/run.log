@@ -1,0 +1,9 @@
+[beamdesign] re-evaluating offset_cassegrain, D = 35.00 m at [15592.796285, 17105.325019, 18619.724595, 20135.5729, 21652.565668] m...
+[beamdesign] done: mean in-band 80.0% (2879 s)
+   16764 m  old  58870.0 W  new  56350.0 W  (-4.3 %)  in-band 80.0 / 80.0 %
+   18288 m  old  56301.0 W  new  53891.0 W  (-4.3 %)  in-band 80.0 / 80.0 %
+   19812 m  old  61280.9 W  new  58657.7 W  (-4.3 %)  in-band 80.0 / 80.0 %
+   21336 m  old  67211.9 W  new  64334.8 W  (-4.3 %)  in-band 80.0 / 80.0 %
+   22860 m  old  73980.0 W  new  70813.3 W  (-4.3 %)  in-band 80.0 / 80.0 %
+required 73980.0 -> 70813.3
+warnings ['all ranges are inside the far-field distance 2D^2/lambda = 47317.7 m: the beam is focused in the radiating near field there (expected; the Fresnel model covers both regions)']

@@ -1,0 +1,13 @@
+cassegrain_fd0.40_sub2.0m_H2: feed 346 s (one solve 8 s, WC175 solve 10 s)
+  gain_dbic                      15.253       15.594       15.875
+  taper_co_db                   -16.001      -17.787      -20.086
+  taper_E_db                    -15.611      -17.992      -19.753
+  taper_H_db                    -16.408      -17.126       -17.18
+  pc_mm                           15.87        18.66        24.91
+  pc_lam                         0.3071        0.361       0.4818
+  pel                           0.99967      0.99932      0.99774
+  xpol_peak_cone_db              -42.75       -28.21       -21.86
+  xpol_frac_cone               0.000101     0.004235     0.019853
+  spill_beyond_theta0           0.03413      0.03218      0.05933
+  feed_efficiency_within        0.96587      0.96782      0.94067
+  mode power (mm): {'TE11': 0.89429, 'TM11': 0.09942, 'TE12': 0.00629}; TM11/TE11 [0.3622, 28.99] target [0.47, 18.76]; S11 -31.38 dB

@@ -1,0 +1,53 @@
+[beamdesign] tau ceiling: the least source power any of the candidate dishes could use is 29 W (D = 3.2 m, worst case 30 m)
+[beamdesign] offset_cassegrain @ 5.79 GHz, 150 W, 5 case(s): evaluating 10 candidate(s) (horn search, stage 1)...
+[beamdesign] evaluated 1/10 candidates
+[beamdesign] evaluated 2/10 candidates
+[beamdesign] evaluated 3/10 candidates
+[beamdesign] evaluated 4/10 candidates
+[beamdesign] evaluated 5/10 candidates
+[beamdesign] evaluated 6/10 candidates
+[beamdesign] evaluated 7/10 candidates
+[beamdesign] evaluated 8/10 candidates
+[beamdesign] evaluated 9/10 candidates
+[beamdesign] evaluated 10/10 candidates
+[beamdesign] horn search, stage 2: 12 candidate(s)...
+[beamdesign] evaluated 1/12 candidates
+[beamdesign] evaluated 2/12 candidates
+[beamdesign] evaluated 3/12 candidates
+[beamdesign] evaluated 4/12 candidates
+[beamdesign] evaluated 5/12 candidates
+[beamdesign] evaluated 6/12 candidates
+[beamdesign] evaluated 7/12 candidates
+[beamdesign] evaluated 8/12 candidates
+[beamdesign] evaluated 9/12 candidates
+[beamdesign] evaluated 10/12 candidates
+[beamdesign] evaluated 11/12 candidates
+[beamdesign] evaluated 12/12 candidates
+[beamdesign] horn search, stage 3: 11 candidate(s)...
+[beamdesign] evaluated 1/11 candidates
+[beamdesign] evaluated 2/11 candidates
+[beamdesign] evaluated 3/11 candidates
+[beamdesign] evaluated 4/11 candidates
+[beamdesign] evaluated 5/11 candidates
+[beamdesign] evaluated 6/11 candidates
+[beamdesign] evaluated 7/11 candidates
+[beamdesign] evaluated 8/11 candidates
+[beamdesign] evaluated 9/11 candidates
+[beamdesign] evaluated 10/11 candidates
+[beamdesign] evaluated 11/11 candidates
+[beamdesign]   D = 3.20 m, candidate [22.0, 10.0, 0.12] skipped (infeasible: float division by zero)
+[beamdesign]   D = 3.20 m, candidate [22.0, 14.0, 0.12] skipped (infeasible: float division by zero)
+[beamdesign]   D = 3.20 m, candidate [22.0, 18.0, 0.12] skipped (infeasible: float division by zero)
+[beamdesign]   D = 3.20 m, candidate [22.0, 22.0, 0.12] skipped (infeasible: horn 22 deg / 22 dB / S 0.12: no offset Cassegrain geometry without blockage of the ray bundles (no Mizugutch offset Cassegrain with a 22.0 deg feed cone for D = 3.20 m))
+[beamdesign]   D = 3.20 m, candidate [18.0, 22.0, 0.2, 7] skipped (infeasible: horn 18 deg / 22 dB / S 0.20: no offset Cassegrain geometry without blockage of the ray bundles)
+[beamdesign] settings search 'global' on 1 finalist(s)...
+[beamdesign] horn optimiser (cma) on D = 3.2 m from [18.0, 14.0, 0.12]...
+[beamdesign] horn search D = 3.2 m: 9 evaluations, best 18.00 deg / 14.00 dB / S 0.120: misses target (worst 86.0 %)
+[beamdesign] horn search D = 3.2 m: 17 evaluations, best 15.11 deg / 13.60 dB / S 0.091: misses target (worst 86.5 %)
+[beamdesign] horn search D = 3.2 m: 23 evaluations, best 15.11 deg / 13.60 dB / S 0.091: misses target (worst 86.5 %)
+[beamdesign] horn search D = 3.2 m: 31 evaluations, best 15.11 deg / 13.60 dB / S 0.091: misses target (worst 86.5 %)
+[beamdesign] horn search D = 3.2 m: 39 evaluations, best 15.11 deg / 13.60 dB / S 0.091: misses target (worst 86.5 %)
+[beamdesign] horn search D = 3.2 m: 47 evaluations, best 15.11 deg / 13.60 dB / S 0.091: misses target (worst 86.5 %)
+[beamdesign] sizing done; best mean in band 94.4%, chose D = 3.20 m; final evaluation with maps...
+[beamdesign] chose D = 3.20 m: mean in-band 94.5%, efficiency 68.1% (1371 s)
+[beamdesign] wrote D:/rd-phase1-out/dmopt_oc_D3.2/HFSS_BUILD.md, design.json, operating_table.csv, hfss_variables.csv

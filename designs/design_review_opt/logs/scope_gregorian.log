@@ -1,0 +1,20 @@
+  variant (64, 3, 0) 113.1 kW
+  variant (256, 6, 1) 113.1 kW
+  variant (128, 4, 2) 113.1 kW
+gregorian          30.0 m -> D:\reflector_design\designs\phase3_scoping\gregorian_30m  113.1 kW  (86 s)
+  variant (64, 3, 0) 99.4 kW
+  variant (256, 6, 1) 99.4 kW
+  variant (128, 4, 2) 99.4 kW
+gregorian          32.5 m -> D:\reflector_design\designs\phase3_scoping\gregorian_32.5m  99.4 kW  (83 s)
+  variant (64, 3, 0) 90.3 kW
+  variant (256, 6, 1) 90.3 kW
+  variant (128, 4, 2) 90.3 kW
+gregorian          35.0 m -> D:\reflector_design\designs\phase3_scoping\gregorian_35m  90.3 kW  (88 s)
+  variant (64, 3, 0) 86.0 kW
+  variant (256, 6, 1) 86.0 kW
+  variant (128, 4, 2) 86.0 kW
+gregorian          37.5 m -> D:\reflector_design\designs\phase3_scoping\gregorian_37.5m  86.0 kW  (101 s)
+  variant (64, 3, 0) 83.0 kW
+  variant (256, 6, 1) 83.0 kW
+  variant (128, 4, 2) 83.0 kW
+gregorian          40.0 m -> D:\reflector_design\designs\phase3_scoping\gregorian_40m  83.0 kW  (103 s)

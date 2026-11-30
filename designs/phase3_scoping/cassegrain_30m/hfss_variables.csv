@@ -1,0 +1,15 @@
+name,value,meaning
+Fm,10500.0000mm,primary focal length
+ecc,3.496056,subreflector eccentricity
+Lf,1246.0878mm,interfocal distance 2c
+dz_sub,0mm,subreflector axial focus shift (operating table)
+cc,Lf/2,half focal distance
+aa,cc/ecc,hyperbola semi-axis a
+bb,sqrt(cc^2 - aa^2),hyperbola semi-axis b
+zv,Fm - cc + aa + dz_sub,subreflector vertex height
+zm,9256.6905mm,horn mouth height
+ah,36.1942mm,horn aperture radius
+aw,22.2090mm,circular waveguide radius
+Lh,96.3361mm,horn flare length
+Lw,17.6686mm,waveguide length
+tw,3.0mm,wall thickness

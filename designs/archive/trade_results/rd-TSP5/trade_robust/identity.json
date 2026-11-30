@@ -1,0 +1,374 @@
+[
+ {
+  "key": "offset_gregorian_H2",
+  "case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   49.44,
+   -58.92
+  ],
+  "design_kW": 117.125,
+  "trade_kW": 117.125,
+  "matrix_F2_kW": 117.138,
+  "ts2_common_kW": 117.125,
+  "lp_ts2_kW": 110.573
+ },
+ {
+  "key": "offset_gregorian_H2",
+  "case": "R 15.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   36.5,
+   -44.99
+  ],
+  "design_kW": 94.919,
+  "trade_kW": 94.919,
+  "matrix_F2_kW": 94.919,
+  "ts2_common_kW": 94.919,
+  "lp_ts2_kW": 89.609
+ },
+ {
+  "key": "offset_gregorian_H2",
+  "case": "R 20.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   -14.3,
+   19.26
+  ],
+  "design_kW": 66.04,
+  "trade_kW": 66.04,
+  "matrix_F2_kW": 65.958,
+  "ts2_common_kW": 66.04,
+  "lp_ts2_kW": 62.346
+ },
+ {
+  "key": "offset_gregorian_H2",
+  "case": "R 20.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   -18.1,
+   23.95
+  ],
+  "design_kW": 69.69,
+  "trade_kW": 69.69,
+  "matrix_F2_kW": 69.69,
+  "ts2_common_kW": 69.69,
+  "lp_ts2_kW": 65.791
+ },
+ {
+  "key": "offset_gregorian_H2",
+  "case": "R 24.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   -13.1,
+   17.78
+  ],
+  "design_kW": 85.258,
+  "trade_kW": 85.258,
+  "matrix_F2_kW": 85.258,
+  "ts2_common_kW": 85.297,
+  "lp_ts2_kW": 80.488
+ },
+ {
+  "key": "offset_gregorian_H2",
+  "case": "R 24.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   -13.1,
+   17.78
+  ],
+  "design_kW": 92.665,
+  "trade_kW": 92.665,
+  "matrix_F2_kW": 92.656,
+  "ts2_common_kW": 92.665,
+  "lp_ts2_kW": 87.482
+ },
+ {
+  "key": "cassegrain_fd0.40_sub2.0m_H2",
+  "case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   -25.0
+  ],
+  "design_kW": Infinity,
+  "trade_kW": 109.953,
+  "matrix_F2_kW": 109.953,
+  "ts2_common_kW": 109.981,
+  "lp_ts2_kW": 103.829
+ },
+ {
+  "key": "cassegrain_fd0.40_sub2.0m_H2",
+  "case": "R 15.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   -15.6
+  ],
+  "design_kW": 81.666,
+  "trade_kW": 81.657,
+  "matrix_F2_kW": 81.657,
+  "ts2_common_kW": 81.666,
+  "lp_ts2_kW": 77.097
+ },
+ {
+  "key": "cassegrain_fd0.40_sub2.0m_H2",
+  "case": "R 20.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   9.4
+  ],
+  "design_kW": 71.078,
+  "trade_kW": 71.082,
+  "matrix_F2_kW": 71.082,
+  "ts2_common_kW": 71.078,
+  "lp_ts2_kW": 67.102
+ },
+ {
+  "key": "cassegrain_fd0.40_sub2.0m_H2",
+  "case": "R 20.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   9.4
+  ],
+  "design_kW": 75.578,
+  "trade_kW": 75.582,
+  "matrix_F2_kW": 75.582,
+  "ts2_common_kW": 75.578,
+  "lp_ts2_kW": 71.35
+ },
+ {
+  "key": "cassegrain_fd0.40_sub2.0m_H2",
+  "case": "R 24.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   8.4
+  ],
+  "design_kW": 92.597,
+  "trade_kW": 92.602,
+  "matrix_F2_kW": 92.602,
+  "ts2_common_kW": 92.597,
+  "lp_ts2_kW": 87.417
+ },
+ {
+  "key": "cassegrain_fd0.40_sub2.0m_H2",
+  "case": "R 24.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   8.4
+  ],
+  "design_kW": 101.03,
+  "trade_kW": 101.036,
+  "matrix_F2_kW": 101.036,
+  "ts2_common_kW": 101.03,
+  "lp_ts2_kW": 95.379
+ },
+ {
+  "key": "cassegrain_fd0.35_subkildal_H2",
+  "case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   -22.0
+  ],
+  "design_kW": 112.67,
+  "trade_kW": 112.655,
+  "matrix_F2_kW": 112.655,
+  "ts2_common_kW": 112.67,
+  "lp_ts2_kW": 106.367
+ },
+ {
+  "key": "cassegrain_fd0.35_subkildal_H2",
+  "case": "R 15.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   -13.6
+  ],
+  "design_kW": 82.152,
+  "trade_kW": 82.135,
+  "matrix_F2_kW": 82.135,
+  "ts2_common_kW": 82.152,
+  "lp_ts2_kW": 77.557
+ },
+ {
+  "key": "cassegrain_fd0.35_subkildal_H2",
+  "case": "R 20.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   7.6
+  ],
+  "design_kW": 71.035,
+  "trade_kW": 71.046,
+  "matrix_F2_kW": 71.069,
+  "ts2_common_kW": 71.035,
+  "lp_ts2_kW": 67.062
+ },
+ {
+  "key": "cassegrain_fd0.35_subkildal_H2",
+  "case": "R 20.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   7.6
+  ],
+  "design_kW": 75.55,
+  "trade_kW": 75.561,
+  "matrix_F2_kW": 75.589,
+  "ts2_common_kW": 75.55,
+  "lp_ts2_kW": 71.324
+ },
+ {
+  "key": "cassegrain_fd0.35_subkildal_H2",
+  "case": "R 24.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   7.4
+  ],
+  "design_kW": 92.51,
+  "trade_kW": 92.524,
+  "matrix_F2_kW": 92.524,
+  "ts2_common_kW": 92.553,
+  "lp_ts2_kW": 87.335
+ },
+ {
+  "key": "cassegrain_fd0.35_subkildal_H2",
+  "case": "R 24.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   7.4
+  ],
+  "design_kW": 100.946,
+  "trade_kW": 100.961,
+  "matrix_F2_kW": 100.961,
+  "ts2_common_kW": 100.946,
+  "lp_ts2_kW": 95.299
+ },
+ {
+  "key": "cassegrain_fd0.45_subkildal_H2",
+  "case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   -30.2
+  ],
+  "design_kW": 119.921,
+  "trade_kW": 119.924,
+  "matrix_F2_kW": 119.924,
+  "ts2_common_kW": 119.921,
+  "lp_ts2_kW": 113.213
+ },
+ {
+  "key": "cassegrain_fd0.45_subkildal_H2",
+  "case": "R 15.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   -21.2
+  ],
+  "design_kW": 90.992,
+  "trade_kW": 90.997,
+  "matrix_F2_kW": 90.997,
+  "ts2_common_kW": 90.992,
+  "lp_ts2_kW": 85.902
+ },
+ {
+  "key": "cassegrain_fd0.45_subkildal_H2",
+  "case": "R 20.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   11.4
+  ],
+  "design_kW": 68.992,
+  "trade_kW": 68.984,
+  "matrix_F2_kW": 68.984,
+  "ts2_common_kW": 68.992,
+  "lp_ts2_kW": 65.132
+ },
+ {
+  "key": "cassegrain_fd0.45_subkildal_H2",
+  "case": "R 20.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   11.4
+  ],
+  "design_kW": 73.07,
+  "trade_kW": 73.063,
+  "matrix_F2_kW": 73.063,
+  "ts2_common_kW": 73.07,
+  "lp_ts2_kW": 68.983
+ },
+ {
+  "key": "cassegrain_fd0.45_subkildal_H2",
+  "case": "R 24.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   8.4
+  ],
+  "design_kW": 89.222,
+  "trade_kW": 89.207,
+  "matrix_F2_kW": 89.207,
+  "ts2_common_kW": 89.222,
+  "lp_ts2_kW": 84.231
+ },
+ {
+  "key": "cassegrain_fd0.45_subkildal_H2",
+  "case": "R 24.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   8.4
+  ],
+  "design_kW": 97.079,
+  "trade_kW": 97.063,
+  "matrix_F2_kW": 97.063,
+  "ts2_common_kW": 97.079,
+  "lp_ts2_kW": 91.648
+ },
+ {
+  "key": "offset_cassegrain_H2",
+  "case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   -449.54,
+   151.28
+  ],
+  "design_kW": 69.549,
+  "trade_kW": 69.549,
+  "matrix_F2_kW": 69.844,
+  "ts2_common_kW": 69.549,
+  "lp_ts2_kW": 65.658
+ },
+ {
+  "key": "offset_cassegrain_H2",
+  "case": "R 15.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   -349.85,
+   120.6
+  ],
+  "design_kW": 60.438,
+  "trade_kW": 60.438,
+  "matrix_F2_kW": 60.646,
+  "ts2_common_kW": 60.438,
+  "lp_ts2_kW": 57.057
+ },
+ {
+  "key": "offset_cassegrain_H2",
+  "case": "R 20.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   -102.68,
+   38.4
+  ],
+  "design_kW": 67.377,
+  "trade_kW": 67.377,
+  "matrix_F2_kW": 67.377,
+  "ts2_common_kW": 67.377,
+  "lp_ts2_kW": 63.608
+ },
+ {
+  "key": "offset_cassegrain_H2",
+  "case": "R 20.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   -94.29,
+   35.26
+  ],
+  "design_kW": 70.963,
+  "trade_kW": 70.963,
+  "matrix_F2_kW": 70.963,
+  "ts2_common_kW": 70.963,
+  "lp_ts2_kW": 66.994
+ },
+ {
+  "key": "offset_cassegrain_H2",
+  "case": "R 24.0 km / psi 0.0 deg / phi 0 deg",
+  "setting_mm": [
+   -65.27,
+   24.41
+  ],
+  "design_kW": 86.429,
+  "trade_kW": 86.429,
+  "matrix_F2_kW": 86.429,
+  "ts2_common_kW": 86.429,
+  "lp_ts2_kW": 81.595
+ },
+ {
+  "key": "offset_cassegrain_H2",
+  "case": "R 24.0 km / psi 30.0 deg / phi 0 deg",
+  "setting_mm": [
+   -70.91,
+   26.52
+  ],
+  "design_kW": 93.8,
+  "trade_kW": 93.8,
+  "matrix_F2_kW": 93.775,
+  "ts2_common_kW": 93.8,
+  "lp_ts2_kW": 88.553
+ }
+]

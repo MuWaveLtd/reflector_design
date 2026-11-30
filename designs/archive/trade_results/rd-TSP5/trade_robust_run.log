@@ -1,0 +1,24 @@
+  cassegrain_fd0.40_sub2.0m_H2  matrix: 301 settings x 140 cases in 152 s
+cassegrain_fd0.40_sub2.0m_H2: robust matrix 301 settings x 140 cases, 156 s
+  cassegrain_fd0.35_subkildal_H2  matrix: 301 settings x 140 cases in 307 s
+cassegrain_fd0.35_subkildal_H2: robust matrix 301 settings x 140 cases, 308 s
+  cassegrain_fd0.45_subkildal_H2  matrix: 301 settings x 140 cases in 280 s
+cassegrain_fd0.45_subkildal_H2: robust matrix 301 settings x 140 cases, 283 s
+D:\rd-TSP5\beamdesign\horn.py:474: UserWarning: horn input guide radius 0.0222 m passes TM01 (fc 5.166 GHz < 5.800 GHz); harmless only while the feed chain stays axisymmetric
+  warnings.warn("horn input guide radius %.4f m passes TM01 (fc %.3f GHz < %.3f GHz); harmless only while the "
+D:\rd-TSP5\beamdesign\horn.py:474: UserWarning: horn input guide radius 0.0222 m passes TM01 (fc 5.166 GHz < 5.800 GHz); harmless only while the feed chain stays axisymmetric
+  warnings.warn("horn input guide radius %.4f m passes TM01 (fc %.3f GHz < %.3f GHz); harmless only while the "
+D:\rd-TSP5\beamdesign\horn.py:474: UserWarning: horn input guide radius 0.0222 m passes TM01 (fc 5.166 GHz < 5.800 GHz); harmless only while the feed chain stays axisymmetric
+  warnings.warn("horn input guide radius %.4f m passes TM01 (fc %.3f GHz < %.3f GHz); harmless only while the "
+  offset_gregorian_H2  matrix: 2484 settings x 140 cases in 5448 s
+  offset_gregorian_H2  refine: 140 per-case optima, 27 new settings, 201 s
+offset_gregorian_H2: robust matrix 2511 settings x 140 cases, 5658 s
+D:\rd-TSP5\beamdesign\horn.py:474: UserWarning: horn input guide radius 0.0222 m passes TM01 (fc 5.166 GHz < 5.800 GHz); harmless only while the feed chain stays axisymmetric
+  warnings.warn("horn input guide radius %.4f m passes TM01 (fc %.3f GHz < %.3f GHz); harmless only while the "
+D:\rd-TSP5\beamdesign\horn.py:474: UserWarning: horn input guide radius 0.0222 m passes TM01 (fc 5.166 GHz < 5.800 GHz); harmless only while the feed chain stays axisymmetric
+  warnings.warn("horn input guide radius %.4f m passes TM01 (fc %.3f GHz < %.3f GHz); harmless only while the "
+D:\rd-TSP5\beamdesign\horn.py:474: UserWarning: horn input guide radius 0.0222 m passes TM01 (fc 5.166 GHz < 5.800 GHz); harmless only while the feed chain stays axisymmetric
+  warnings.warn("horn input guide radius %.4f m passes TM01 (fc %.3f GHz < %.3f GHz); harmless only while the "
+  offset_cassegrain_H2  matrix: 3717 settings x 140 cases in 7757 s
+  offset_cassegrain_H2  refine: 140 per-case optima, 45 new settings, 209 s
+offset_cassegrain_H2: robust matrix 3762 settings x 140 cases, 7979 s

@@ -1,0 +1,618 @@
+{
+ "type": {
+  "offset_cassegrain_rank": {
+   "h0": 83.0631,
+   "h90": 86.3738,
+   "horn": [
+    18.0862,
+    11.2435,
+    0.05
+   ],
+   "n_under": 29,
+   "n": 30
+  },
+  "offset_gregorian_rank": {
+   "h0": 83.6687,
+   "h90": 86.6735,
+   "horn": [
+    26.4974,
+    11.5529,
+    0.0623
+   ],
+   "n_under": 29,
+   "n": 30
+  },
+  "cassegrain_rank": {
+   "h0": 87.57589999999999,
+   "h90": 90.2864,
+   "horn": [
+    "kildal",
+    2.0,
+    35.9784,
+    14.5298,
+    0.053
+   ],
+   "n_under": 28,
+   "n": 30
+  },
+  "gregorian_rank": {
+   "h0": 87.5651,
+   "h90": 90.2621,
+   "horn": [
+    "equal_blockage",
+    42.7455,
+    14.3866
+   ],
+   "n_under": 28,
+   "n": 30
+  },
+  "offset_cassegrain_robust": {
+   "h0": 133.9496,
+   "h90": 103.848,
+   "horn": [
+    18.0862,
+    11.2435,
+    0.05
+   ],
+   "n_under": 23,
+   "n": 30
+  },
+  "offset_gregorian_robust": {
+   "h0": 103.3309,
+   "h90": 91.7992,
+   "horn": [
+    26.4974,
+    11.5529,
+    0.0623
+   ],
+   "n_under": 23,
+   "n": 30
+  },
+  "cassegrain_robust": {
+   "h0": 133.45420000000001,
+   "h90": 134.9242,
+   "horn": [
+    "kildal",
+    2.0,
+    35.9784,
+    14.5298,
+    0.053
+   ],
+   "n_under": 12,
+   "n": 30
+  },
+  "gregorian_robust": {
+   "h0": 126.0822,
+   "h90": 126.6297,
+   "horn": [
+    "equal_blockage",
+    42.7455,
+    14.3866
+   ],
+   "n_under": 12,
+   "n": 30
+  }
+ },
+ "diameter": [
+  {
+   "antenna": "offset_cassegrain",
+   "objective": "rank",
+   "D": 30.0,
+   "worst_kW": 109.2745,
+   "h0": 106.3364,
+   "h90": 109.2745,
+   "horn": [
+    18.0844,
+    12.3313,
+    0.0505,
+    18
+   ]
+  },
+  {
+   "antenna": "offset_cassegrain",
+   "objective": "rank",
+   "D": 32.5,
+   "worst_kW": 96.4231,
+   "h0": 93.2952,
+   "h90": 96.4231,
+   "horn": [
+    18.5734,
+    11.9546,
+    0.0549,
+    18
+   ]
+  },
+  {
+   "antenna": "offset_cassegrain",
+   "objective": "rank",
+   "D": 35.0,
+   "worst_kW": 86.3738,
+   "h0": 83.0631,
+   "h90": 86.3738,
+   "horn": [
+    18.0862,
+    11.2435,
+    0.05,
+    18
+   ]
+  },
+  {
+   "antenna": "offset_cassegrain",
+   "objective": "rank",
+   "D": 37.5,
+   "worst_kW": 78.6377,
+   "h0": 75.303,
+   "h90": 78.6377,
+   "horn": [
+    18.378,
+    12.0533,
+    0.0501,
+    18
+   ]
+  },
+  {
+   "antenna": "offset_cassegrain",
+   "objective": "rank",
+   "D": 40.0,
+   "worst_kW": 72.43289999999999,
+   "h0": 68.9496,
+   "h90": 72.43289999999999,
+   "horn": [
+    18.3274,
+    11.4084,
+    0.0502,
+    18
+   ]
+  },
+  {
+   "antenna": "offset_gregorian",
+   "objective": "rank",
+   "D": 30.0,
+   "worst_kW": 108.6695,
+   "h0": 105.9132,
+   "h90": 108.6695,
+   "horn": [
+    18.6377,
+    11.505,
+    0.0501
+   ]
+  },
+  {
+   "antenna": "offset_gregorian",
+   "objective": "rank",
+   "D": 32.5,
+   "worst_kW": 95.9092,
+   "h0": 93.07130000000001,
+   "h90": 95.9092,
+   "horn": [
+    18.6377,
+    11.505,
+    0.0501
+   ]
+  },
+  {
+   "antenna": "offset_gregorian",
+   "objective": "rank",
+   "D": 35.0,
+   "worst_kW": 86.6735,
+   "h0": 83.6687,
+   "h90": 86.6735,
+   "horn": [
+    26.4974,
+    11.5529,
+    0.0623
+   ]
+  },
+  {
+   "antenna": "offset_gregorian",
+   "objective": "rank",
+   "D": 40.0,
+   "worst_kW": 73.82260000000001,
+   "h0": 73.82260000000001,
+   "h90": 71.8053,
+   "horn": [
+    18.5717,
+    11.8733,
+    0.0538
+   ]
+  },
+  {
+   "antenna": "cassegrain",
+   "objective": "rank",
+   "D": 30.0,
+   "worst_kW": 112.7686,
+   "h0": 110.1018,
+   "h90": 112.7686,
+   "horn": [
+    "kildal",
+    1.0,
+    43.2613,
+    10.7695,
+    0.0503
+   ]
+  },
+  {
+   "antenna": "cassegrain",
+   "objective": "rank",
+   "D": 32.5,
+   "worst_kW": 99.404,
+   "h0": 96.6298,
+   "h90": 99.404,
+   "horn": [
+    "kildal",
+    2.0,
+    38.7856,
+    10.8732,
+    0.051
+   ]
+  },
+  {
+   "antenna": "cassegrain",
+   "objective": "rank",
+   "D": 35.0,
+   "worst_kW": 90.2864,
+   "h0": 87.57589999999999,
+   "h90": 90.2864,
+   "horn": [
+    "kildal",
+    2.0,
+    35.9784,
+    14.5298,
+    0.053
+   ]
+  },
+  {
+   "antenna": "cassegrain",
+   "objective": "rank",
+   "D": 37.5,
+   "worst_kW": 85.4071,
+   "h0": 82.681,
+   "h90": 85.4071,
+   "horn": [
+    "kildal",
+    0.0,
+    39.1513,
+    17.6849,
+    0.0646
+   ]
+  },
+  {
+   "antenna": "cassegrain",
+   "objective": "rank",
+   "D": 40.0,
+   "worst_kW": 83.3401,
+   "h0": 80.53739999999999,
+   "h90": 83.3401,
+   "horn": [
+    "kildal",
+    1.0,
+    34.3229,
+    21.1466,
+    0.1067
+   ]
+  },
+  {
+   "antenna": "gregorian",
+   "objective": "rank",
+   "D": 30.0,
+   "worst_kW": 113.1071,
+   "h0": 110.48530000000001,
+   "h90": 113.1071,
+   "horn": [
+    "kildal",
+    43.3903,
+    11.8564,
+    0.0507
+   ]
+  },
+  {
+   "antenna": "gregorian",
+   "objective": "rank",
+   "D": 32.5,
+   "worst_kW": 99.3597,
+   "h0": 96.653,
+   "h90": 99.3597,
+   "horn": [
+    "kildal",
+    43.3903,
+    11.8564,
+    0.0507
+   ]
+  },
+  {
+   "antenna": "gregorian",
+   "objective": "rank",
+   "D": 35.0,
+   "worst_kW": 90.2621,
+   "h0": 87.5651,
+   "h90": 90.2621,
+   "horn": [
+    "equal_blockage",
+    42.7455,
+    14.3866,
+    0.0527
+   ]
+  },
+  {
+   "antenna": "gregorian",
+   "objective": "rank",
+   "D": 37.5,
+   "worst_kW": 85.9909,
+   "h0": 83.24210000000001,
+   "h90": 85.9909,
+   "horn": [
+    "equal_blockage",
+    37.3231,
+    18.3344,
+    0.0671
+   ]
+  },
+  {
+   "antenna": "gregorian",
+   "objective": "rank",
+   "D": 40.0,
+   "worst_kW": 83.01469999999999,
+   "h0": 80.19789999999999,
+   "h90": 83.01469999999999,
+   "horn": [
+    "equal_blockage",
+    36.2009,
+    21.4023,
+    0.0952
+   ]
+  },
+  {
+   "antenna": "offset_cassegrain",
+   "objective": "robust",
+   "D": 30.0,
+   "worst_kW": 144.6592,
+   "h0": 144.6592,
+   "h90": 133.278,
+   "horn": [
+    18.0844,
+    12.3313,
+    0.0505,
+    18
+   ]
+  },
+  {
+   "antenna": "offset_cassegrain",
+   "objective": "robust",
+   "D": 35.0,
+   "worst_kW": 133.9496,
+   "h0": 133.9496,
+   "h90": 103.848,
+   "horn": [
+    18.0862,
+    11.2435,
+    0.05,
+    18
+   ]
+  },
+  {
+   "antenna": "offset_cassegrain",
+   "objective": "robust",
+   "D": 37.5,
+   "worst_kW": 86.81639999999999,
+   "h0": 86.5252,
+   "h90": 86.81639999999999,
+   "horn": [
+    18.378,
+    12.0533,
+    0.0501,
+    18
+   ]
+  },
+  {
+   "antenna": "offset_cassegrain",
+   "objective": "robust",
+   "D": 40.0,
+   "worst_kW": 88.3921,
+   "h0": 81.6484,
+   "h90": 88.3921,
+   "horn": [
+    18.3274,
+    11.4084,
+    0.0502,
+    18
+   ]
+  },
+  {
+   "antenna": "offset_gregorian",
+   "objective": "robust",
+   "D": 30.0,
+   "worst_kW": 115.096,
+   "h0": 112.2117,
+   "h90": 115.096,
+   "horn": [
+    18.6377,
+    11.505,
+    0.0501
+   ]
+  },
+  {
+   "antenna": "offset_gregorian",
+   "objective": "robust",
+   "D": 32.5,
+   "worst_kW": 121.59219999999999,
+   "h0": 121.59219999999999,
+   "h90": 101.59089999999999,
+   "horn": [
+    18.6377,
+    11.505,
+    0.0501
+   ]
+  },
+  {
+   "antenna": "offset_gregorian",
+   "objective": "robust",
+   "D": 35.0,
+   "worst_kW": 103.3309,
+   "h0": 103.3309,
+   "h90": 91.7992,
+   "horn": [
+    26.4974,
+    11.5529,
+    0.0623
+   ]
+  },
+  {
+   "antenna": "offset_gregorian",
+   "objective": "robust",
+   "D": 37.5,
+   "worst_kW": 98.465,
+   "h0": 98.465,
+   "h90": 83.29310000000001,
+   "horn": [
+    20.465,
+    12.439,
+    0.0594
+   ]
+  },
+  {
+   "antenna": "cassegrain",
+   "objective": "robust",
+   "D": 30.0,
+   "worst_kW": 139.5781,
+   "h0": 139.5781,
+   "h90": 139.5781,
+   "horn": [
+    "kildal",
+    1.0,
+    43.2613,
+    10.7695,
+    0.0503
+   ]
+  },
+  {
+   "antenna": "cassegrain",
+   "objective": "robust",
+   "D": 32.5,
+   "worst_kW": 165.2003,
+   "h0": 165.2003,
+   "h90": 165.2003,
+   "horn": [
+    "kildal",
+    2.0,
+    38.7856,
+    10.8732,
+    0.051
+   ]
+  },
+  {
+   "antenna": "cassegrain",
+   "objective": "robust",
+   "D": 35.0,
+   "worst_kW": 134.9242,
+   "h0": 133.45420000000001,
+   "h90": 134.9242,
+   "horn": [
+    "kildal",
+    2.0,
+    35.9784,
+    14.5298,
+    0.053
+   ]
+  },
+  {
+   "antenna": "cassegrain",
+   "objective": "robust",
+   "D": 37.5,
+   "worst_kW": 119.5877,
+   "h0": 114.74119999999999,
+   "h90": 119.5877,
+   "horn": [
+    "kildal",
+    0.0,
+    39.1513,
+    17.6849,
+    0.0646
+   ]
+  },
+  {
+   "antenna": "cassegrain",
+   "objective": "robust",
+   "D": 40.0,
+   "worst_kW": 111.1058,
+   "h0": 104.4974,
+   "h90": 111.1058,
+   "horn": [
+    "kildal",
+    1.0,
+    34.3229,
+    21.1466,
+    0.1067
+   ]
+  },
+  {
+   "antenna": "gregorian",
+   "objective": "robust",
+   "D": 30.0,
+   "worst_kW": 119.8091,
+   "h0": 119.1786,
+   "h90": 119.8091,
+   "horn": [
+    "kildal",
+    43.3903,
+    11.8564,
+    0.0507
+   ]
+  },
+  {
+   "antenna": "gregorian",
+   "objective": "robust",
+   "D": 32.5,
+   "worst_kW": 141.1626,
+   "h0": 141.1626,
+   "h90": 141.1626,
+   "horn": [
+    "kildal",
+    43.3903,
+    11.8564,
+    0.0507
+   ]
+  },
+  {
+   "antenna": "gregorian",
+   "objective": "robust",
+   "D": 35.0,
+   "worst_kW": 126.6297,
+   "h0": 126.0822,
+   "h90": 126.6297,
+   "horn": [
+    "equal_blockage",
+    42.7455,
+    14.3866,
+    0.0527
+   ]
+  },
+  {
+   "antenna": "gregorian",
+   "objective": "robust",
+   "D": 37.5,
+   "worst_kW": 118.0305,
+   "h0": 114.27189999999999,
+   "h90": 118.0305,
+   "horn": [
+    "equal_blockage",
+    37.3231,
+    18.3344,
+    0.0671
+   ]
+  },
+  {
+   "antenna": "gregorian",
+   "objective": "robust",
+   "D": 40.0,
+   "worst_kW": 111.0232,
+   "h0": 105.0004,
+   "h90": 111.0232,
+   "horn": [
+    "equal_blockage",
+    36.2009,
+    21.4023,
+    0.0952
+   ]
+  }
+ ]
+}

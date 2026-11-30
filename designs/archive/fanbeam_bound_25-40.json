@@ -1,0 +1,21 @@
+{
+ "band": [
+  25.0,
+  40.0
+ ],
+ "target": 80.0,
+ "rows": [
+  {
+   "L": 45.0,
+   "square_W": 54205.1,
+   "shaped_W": 34120.9,
+   "ratio": 0.629,
+   "shaped": {
+    "Lx_span": 45.0,
+    "Ly_chord": 45.0,
+    "taper_span": 20.0,
+    "taper_chord": 8.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "point": {
+  "antenna": "cassegrain",
+  "horn": "H2",
+  "fd": 0.3,
+  "sub": "kildal",
+  "key": "cassegrain_fd0.30_subkildal_H2"
+ },
+ "n_candidates": 20,
+ "rows": [
+  {
+   "choice": [
+    "kildal",
+    1.0,
+    38.0,
+    14.0,
+    0.05
+   ],
+   "worst_W": 100428.5,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    1.0,
+    38.0,
+    14.0,
+    0.08
+   ],
+   "worst_W": 100853.2,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    1.0,
+    38.0,
+    16.0,
+    0.12
+   ],
+   "worst_W": 100891.4,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    1.0,
+    38.0,
+    14.0,
+    0.12
+   ],
+   "worst_W": 101730.5,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    2.0,
+    26.0,
+    18.0,
+    0.12
+   ],
+   "worst_W": 102794.4,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    0.0,
+    32.0,
+    18.0,
+    0.12
+   ],
+   "worst_W": 103322.2,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    0.0,
+    38.0,
+    18.0,
+    0.12
+   ],
+   "worst_W": 104318.6,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    0.0,
+    44.0,
+    18.0,
+    0.12
+   ],
+   "worst_W": 105963.5,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    2.0,
+    44.0,
+    14.0,
+    0.12
+   ],
+   "worst_W": 107093.7,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    1.0,
+    32.0,
+    14.0,
+    0.12
+   ],
+   "worst_W": 108155.3,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    2.0,
+    26.0,
+    22.0,
+    0.12
+   ],
+   "worst_W": 112015.4,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    2.0,
+    32.0,
+    22.0,
+    0.12
+   ],
+   "worst_W": 112985.9,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    2.0,
+    38.0,
+    22.0,
+    0.12
+   ],
+   "worst_W": 114737.7,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    1.0,
+    26.0,
+    14.0,
+    0.12
+   ],
+   "worst_W": 114822.0,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    2.0,
+    44.0,
+    22.0,
+    0.12
+   ],
+   "worst_W": 117634.8,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    2.0,
+    38.0,
+    12.0,
+    0.12
+   ],
+   "worst_W": 135387.6,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    2.0,
+    44.0,
+    10.0,
+    0.12
+   ],
+   "worst_W": 156221.6,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    1.0,
+    26.0,
+    10.0,
+    0.12
+   ],
+   "worst_W": 166695.4,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    1.0,
+    38.0,
+    10.0,
+    0.12
+   ],
+   "worst_W": 169724.0,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    "kildal",
+    1.0,
+    32.0,
+    10.0,
+    0.12
+   ],
+   "worst_W": 180641.3,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  }
+ ],
+ "time_s": 200.4,
+ "horn_grid": {
+  "theta0": [
+   26.0,
+   32.0,
+   38.0,
+   44.0
+  ],
+  "taper": [
+   10.0,
+   14.0,
+   18.0,
+   22.0
+  ],
+  "S": [
+   0.05,
+   0.08,
+   0.12
+  ]
+ }
+}

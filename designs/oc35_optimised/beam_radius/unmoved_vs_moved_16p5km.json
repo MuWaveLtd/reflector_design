@@ -1,0 +1,24 @@
+{
+ "sub not moved": {
+  "half_width_3dB_m": [
+   14.25,
+   14.25
+  ],
+  "peak_density_per_W": 0.0009101525744828426,
+  "peak_at_m": [
+   0.0,
+   0.0
+  ]
+ },
+ "sub moved to focus (dx -167, dz 66 mm)": {
+  "half_width_3dB_m": [
+   14.375,
+   14.25
+  ],
+  "peak_density_per_W": 0.0009677639836987706,
+  "peak_at_m": [
+   -2.0,
+   0.0
+  ]
+ }
+}

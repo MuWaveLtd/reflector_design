@@ -1,0 +1,510 @@
+{
+ "cassegrain_fd0.40_sub2.0m_H2": {
+  "grid": {
+   "theta0": [
+    26.0,
+    32.0,
+    38.0,
+    44.0
+   ],
+   "taper": [
+    10.0,
+    14.0,
+    18.0,
+    22.0
+   ],
+   "S": [
+    0.05,
+    0.08,
+    0.12,
+    0.16,
+    0.2,
+    0.25
+   ]
+  },
+  "before": {
+   "choice": [
+    "equal_blockage",
+    0.0,
+    38.0,
+    16.0,
+    0.12
+   ],
+   "worst_kW": 100.952,
+   "n_feasible": 119,
+   "short_kW": 87.47
+  },
+  "choice": [
+   "equal_blockage",
+   0.0,
+   38.0,
+   16.0,
+   0.03
+  ],
+  "edge": {
+   "theta0": false,
+   "taper": false,
+   "S": true
+  },
+  "after": {
+   "worst_kW": 99.244,
+   "n_feasible": 119,
+   "short_kW": 86.219,
+   "worst_case": "R 24.0 km / psi 30.0 deg / phi 90 deg"
+  },
+  "search_n": 23,
+  "search_s": 112.0,
+  "time_s": 2875.0,
+  "rescored": [
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     14.0,
+     0.12
+    ],
+    "worst_kW": 102.426,
+    "n_feasible": 111,
+    "short_kW": 102.426
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     2.0,
+     44.0,
+     14.0,
+     0.12
+    ],
+    "worst_kW": 101.273,
+    "n_feasible": 111,
+    "short_kW": 101.273
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     14.0,
+     0.16
+    ],
+    "worst_kW": 103.658,
+    "n_feasible": 111,
+    "short_kW": 103.658
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     16.0,
+     0.16
+    ],
+    "worst_kW": 102.376,
+    "n_feasible": 116,
+    "short_kW": 88.494
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     16.0,
+     0.2
+    ],
+    "worst_kW": 104.161,
+    "n_feasible": 110,
+    "short_kW": 89.76
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     16.0,
+     0.12
+    ],
+    "worst_kW": 100.952,
+    "n_feasible": 119,
+    "short_kW": 87.47
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     16.0,
+     0.08
+    ],
+    "worst_kW": 99.936,
+    "n_feasible": 119,
+    "short_kW": 86.729
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     16.0,
+     0.05
+    ],
+    "worst_kW": 99.445,
+    "n_feasible": 119,
+    "short_kW": 86.367
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     16.0,
+     0.04
+    ],
+    "worst_kW": 99.332,
+    "n_feasible": 119,
+    "short_kW": 86.284
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     16.0,
+     0.03
+    ],
+    "worst_kW": 99.244,
+    "n_feasible": 119,
+    "short_kW": 86.219
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     14.0,
+     0.08
+    ],
+    "worst_kW": 101.546,
+    "n_feasible": 116,
+    "short_kW": 101.546
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     18.0,
+     0.08
+    ],
+    "worst_kW": 103.197,
+    "n_feasible": 116,
+    "short_kW": 81.483
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     32.0,
+     16.0,
+     0.08
+    ],
+    "worst_kW": 99.048,
+    "n_feasible": 118,
+    "short_kW": 93.838
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     44.0,
+     16.0,
+     0.08
+    ],
+    "worst_kW": 101.192,
+    "n_feasible": 119,
+    "short_kW": 85.148
+   }
+  ],
+  "search_top": [
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     14.0,
+     0.12
+    ],
+    "worst_W": 98658.9,
+    "n_feasible": 7,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     2.0,
+     44.0,
+     14.0,
+     0.12
+    ],
+    "worst_W": 99808.5,
+    "n_feasible": 7,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     14.0,
+     0.16
+    ],
+    "worst_W": 99955.1,
+    "n_feasible": 5,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     16.0,
+     0.12
+    ],
+    "worst_W": 100945.5,
+    "n_feasible": 7,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     14.0,
+     0.2
+    ],
+    "worst_W": 101589.0,
+    "n_feasible": 5,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     1.0,
+     26.0,
+     18.0,
+     0.12
+    ],
+    "worst_W": 102626.3,
+    "n_feasible": 7,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     32.0,
+     18.0,
+     0.12
+    ],
+    "worst_W": 103242.3,
+    "n_feasible": 8,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     "equal_blockage",
+     0.0,
+     38.0,
+     14.0,
+     0.05
+    ],
+    "worst_W": 103687.8,
+    "n_feasible": 7,
+    "worst_inband_pct": 80.0
+   }
+  ]
+ },
+ "offset_gregorian_H2": {
+  "grid": {
+   "theta0": [
+    14.0,
+    17.0,
+    20.0,
+    23.0,
+    26.0,
+    32.0,
+    38.0
+   ],
+   "taper": [
+    10.0,
+    14.0,
+    18.0,
+    22.0
+   ],
+   "S": [
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.08,
+    0.12
+   ]
+  },
+  "before": {
+   "choice": [
+    20.0,
+    14.0,
+    0.05
+   ],
+   "worst_kW": 93.172,
+   "n_feasible": 132,
+   "short_kW": 88.493
+  },
+  "choice": [
+   23.0,
+   14.0,
+   0.04
+  ],
+  "edge": {
+   "theta0": false,
+   "taper": false,
+   "S": false
+  },
+  "after": {
+   "worst_kW": 93.59,
+   "n_feasible": 133,
+   "short_kW": 87.55,
+   "worst_case": "R 24.0 km / psi 30.0 deg / phi 90 deg"
+  },
+  "search_n": 77,
+  "search_s": 812.1,
+  "time_s": 14173.4,
+  "rescored": [
+   {
+    "choice": [
+     20.0,
+     14.0,
+     0.05
+    ],
+    "worst_kW": 93.172,
+    "n_feasible": 132,
+    "short_kW": 88.493
+   },
+   {
+    "choice": [
+     23.0,
+     14.0,
+     0.05
+    ],
+    "worst_kW": 93.68,
+    "n_feasible": 133,
+    "short_kW": 87.624
+   },
+   {
+    "choice": [
+     26.0,
+     14.0,
+     0.05
+    ],
+    "worst_kW": 94.107,
+    "n_feasible": 133,
+    "short_kW": 86.914
+   },
+   {
+    "choice": [
+     23.0,
+     14.0,
+     0.04
+    ],
+    "worst_kW": 93.59,
+    "n_feasible": 133,
+    "short_kW": 87.55
+   }
+  ],
+  "search_top": [
+   {
+    "choice": [
+     20.0,
+     14.0,
+     0.05
+    ],
+    "worst_W": 97647.8,
+    "n_feasible": 8,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     20.0,
+     14.0,
+     0.08
+    ],
+    "worst_W": 98004.6,
+    "n_feasible": 8,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     20.0,
+     14.0,
+     0.12
+    ],
+    "worst_W": 98762.6,
+    "n_feasible": 5,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     23.0,
+     14.0,
+     0.12
+    ],
+    "worst_W": 99029.7,
+    "n_feasible": 6,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     20.0,
+     16.0,
+     0.12
+    ],
+    "worst_W": 100802.4,
+    "n_feasible": 6,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     14.0,
+     18.0,
+     0.12,
+     6
+    ],
+    "worst_W": 102354.0,
+    "n_feasible": 6,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     14.0,
+     18.0,
+     0.12,
+     5
+    ],
+    "worst_W": 102356.5,
+    "n_feasible": 6,
+    "worst_inband_pct": 80.0
+   },
+   {
+    "choice": [
+     17.0,
+     18.0,
+     0.12,
+     6
+    ],
+    "worst_W": 102881.2,
+    "n_feasible": 6,
+    "worst_inband_pct": 80.0
+   }
+  ]
+ }
+}

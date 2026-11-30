@@ -1,0 +1,86 @@
+{
+ "rows": [
+  {
+   "label": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+   "rank_source_kW": 57.1289,
+   "lp_at_T7_setting_kW": 57.128887497855324,
+   "setting_mm": [
+    -367.68,
+    120.67
+   ]
+  },
+  {
+   "label": "R 15.0 km / psi 15.0 deg / phi 0 deg",
+   "rank_source_kW": 54.3015,
+   "lp_at_T7_setting_kW": 54.301495806262835,
+   "setting_mm": [
+    -332.03,
+    114.19
+   ]
+  },
+  {
+   "label": "R 15.0 km / psi 30.0 deg / phi 0 deg",
+   "rank_source_kW": 46.969,
+   "lp_at_T7_setting_kW": 46.9690015043259,
+   "setting_mm": [
+    -155.06,
+    55.12
+   ]
+  },
+  {
+   "label": "R 20.0 km / psi 0.0 deg / phi 0 deg",
+   "rank_source_kW": 63.5781,
+   "lp_at_T7_setting_kW": 63.578119056612756,
+   "setting_mm": [
+    -89.62,
+    33.52
+   ]
+  },
+  {
+   "label": "R 20.0 km / psi 15.0 deg / phi 0 deg",
+   "rank_source_kW": 64.2169,
+   "lp_at_T7_setting_kW": 64.21686654541477,
+   "setting_mm": [
+    -98.97,
+    37.02
+   ]
+  },
+  {
+   "label": "R 20.0 km / psi 30.0 deg / phi 0 deg",
+   "rank_source_kW": 66.9935,
+   "lp_at_T7_setting_kW": 66.9935443489401,
+   "setting_mm": [
+    -94.29,
+    35.26
+   ]
+  },
+  {
+   "label": "R 24.0 km / psi 0.0 deg / phi 0 deg",
+   "rank_source_kW": 81.5946,
+   "lp_at_T7_setting_kW": 81.59463261658763,
+   "setting_mm": [
+    -65.27,
+    24.41
+   ]
+  },
+  {
+   "label": "R 24.0 km / psi 15.0 deg / phi 0 deg",
+   "rank_source_kW": 83.088,
+   "lp_at_T7_setting_kW": 83.0880424746751,
+   "setting_mm": [
+    -64.31,
+    24.05
+   ]
+  },
+  {
+   "label": "R 24.0 km / psi 30.0 deg / phi 0 deg",
+   "rank_source_kW": 88.5531,
+   "lp_at_T7_setting_kW": 88.5531407974335,
+   "setting_mm": [
+    -70.91,
+    26.52
+   ]
+  }
+ ],
+ "wall_s": 147.75432515144348
+}

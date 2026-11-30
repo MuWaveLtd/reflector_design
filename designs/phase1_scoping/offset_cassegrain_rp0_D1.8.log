@@ -1,0 +1,60 @@
+D:\rd-phase1\beamdesign\po_dual.py:357: RuntimeWarning: invalid value encountered in divide
+  E = E * (np.exp(-1j * k * R) / R)[..., None]
+[beamdesign] tau ceiling: the least source power any of the candidate dishes could use is 42.9 W (D = 1.8 m, worst case 30 m)
+[beamdesign] offset_cassegrain @ 5.79 GHz, 150 W, 5 case(s): evaluating 11 candidate(s) (horn search, stage 1)...
+[beamdesign] evaluated 1/11 candidates
+[beamdesign] evaluated 2/11 candidates
+[beamdesign] evaluated 3/11 candidates
+[beamdesign] evaluated 4/11 candidates
+[beamdesign] evaluated 5/11 candidates
+[beamdesign] evaluated 6/11 candidates
+[beamdesign] evaluated 7/11 candidates
+[beamdesign] evaluated 8/11 candidates
+[beamdesign] evaluated 9/11 candidates
+[beamdesign] evaluated 10/11 candidates
+[beamdesign] evaluated 11/11 candidates
+[beamdesign] horn search, stage 2: 11 candidate(s)...
+[beamdesign] evaluated 1/11 candidates
+[beamdesign] evaluated 2/11 candidates
+[beamdesign] evaluated 3/11 candidates
+[beamdesign] evaluated 4/11 candidates
+[beamdesign] evaluated 5/11 candidates
+[beamdesign] evaluated 6/11 candidates
+[beamdesign] evaluated 7/11 candidates
+[beamdesign] evaluated 8/11 candidates
+[beamdesign] evaluated 9/11 candidates
+[beamdesign] evaluated 10/11 candidates
+[beamdesign] evaluated 11/11 candidates
+[beamdesign] horn search, stage 3: 13 candidate(s)...
+[beamdesign] evaluated 1/13 candidates
+[beamdesign] evaluated 2/13 candidates
+[beamdesign] evaluated 3/13 candidates
+[beamdesign] evaluated 4/13 candidates
+[beamdesign] evaluated 5/13 candidates
+[beamdesign] evaluated 6/13 candidates
+[beamdesign] evaluated 7/13 candidates
+[beamdesign] evaluated 8/13 candidates
+[beamdesign] evaluated 9/13 candidates
+[beamdesign] evaluated 10/13 candidates
+[beamdesign] evaluated 11/13 candidates
+[beamdesign] evaluated 12/13 candidates
+[beamdesign] evaluated 13/13 candidates
+[beamdesign]   D = 1.80 m, candidate [18.0, 22.0, 0.12] skipped (infeasible: horn 18 deg / 22 dB / S 0.12: no offset Cassegrain geometry without blockage of the ray bundles)
+[beamdesign]   D = 1.80 m, candidate [22.0, 10.0, 0.12] skipped (infeasible: float division by zero)
+[beamdesign]   D = 1.80 m, candidate [22.0, 14.0, 0.12] skipped (infeasible: horn 22 deg / 14 dB / S 0.12: no offset Cassegrain geometry without blockage of the ray bundles (no Mizugutch offset Cassegrain with a 22.0 deg feed cone for D = 1.80 m))
+[beamdesign]   D = 1.80 m, candidate [22.0, 18.0, 0.12] skipped (infeasible: horn 22 deg / 18 dB / S 0.12: no offset Cassegrain geometry without blockage of the ray bundles (no Mizugutch offset Cassegrain with a 22.0 deg feed cone for D = 1.80 m))
+[beamdesign]   D = 1.80 m, candidate [22.0, 22.0, 0.12] skipped (infeasible: horn 22 deg / 22 dB / S 0.12: no offset Cassegrain geometry without blockage of the ray bundles (no Mizugutch offset Cassegrain with a 22.0 deg feed cone for D = 1.80 m))
+[beamdesign]   D = 1.80 m, candidate [18.0, 18.0, 0.2, 7] skipped (infeasible: horn 18 deg / 18 dB / S 0.20: no offset Cassegrain geometry without blockage of the ray bundles)
+[beamdesign]   D = 1.80 m, candidate [18.0, 22.0, 0.12, 7] skipped (infeasible: horn 18 deg / 22 dB / S 0.12: no offset Cassegrain geometry without blockage of the ray bundles)
+[beamdesign]   D = 1.80 m, candidate [18.0, 22.0, 0.2, 7] skipped (infeasible: horn 18 deg / 22 dB / S 0.20: no offset Cassegrain geometry without blockage of the ray bundles)
+[beamdesign] settings search 'global' on 1 finalist(s)...
+[beamdesign] horn optimiser (cma) on D = 1.8 m from [18.0, 10.0, 0.12]...
+[beamdesign] horn search D = 1.8 m: 9 evaluations, best 17.50 deg / 13.79 dB / S 0.090: misses target (worst 31.0 %)
+[beamdesign] horn search D = 1.8 m: 17 evaluations, best 19.46 deg / 11.12 dB / S 0.083: misses target (worst 32.0 %)
+[beamdesign] horn search D = 1.8 m: 25 evaluations, best 19.46 deg / 11.12 dB / S 0.083: misses target (worst 32.0 %)
+[beamdesign] horn search D = 1.8 m: 33 evaluations, best 19.46 deg / 11.12 dB / S 0.083: misses target (worst 32.0 %)
+[beamdesign] horn search D = 1.8 m: 41 evaluations, best 19.46 deg / 11.12 dB / S 0.083: misses target (worst 32.0 %)
+[beamdesign]   D = 1.8 m: optimised horn [19.461, 11.12, 0.083] beats the grid horn (41 evaluations, 1715 s)
+[beamdesign] sizing done; best mean in band 43.7%, chose D = 1.80 m; final evaluation with maps...
+[beamdesign] chose D = 1.80 m: mean in-band 43.7%, efficiency 59.2% (1960 s)
+[beamdesign] wrote D:/rd-phase1-out/offset_cassegrain_rp0_D1.8/HFSS_BUILD.md, design.json, operating_table.csv, hfss_variables.csv

@@ -1,0 +1,25 @@
+{
+ "case": "R 24.0 km / psi 30.0 deg / phi 90 deg",
+ "heading_deg": 90,
+ "setting_mm": [
+  -13.1,
+  17.78
+ ],
+ "matrix_kW": 93.172,
+ "go_kW": 93.172,
+ "po_kW": 93.564,
+ "po_over_go_power": 1.0042,
+ "po_inband_at_go_power_pct": 79.23,
+ "po_best_inband_pct": 100.0,
+ "go_best_inband_pct": 100.0,
+ "mean_density_ratio_po_go": 0.9905,
+ "peak_ratio_po_go": 0.9864,
+ "rms_diff_pct": 1.08,
+ "n_cells": 11634,
+ "po_samples": {
+  "n_sub": 93012,
+  "n_main": 3242952
+ },
+ "diffraction_item_dB": 0.1223,
+ "time_s": 3086.9
+}

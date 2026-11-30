@@ -1,0 +1,18 @@
+offset_gregorian_H2 WC175 retune: r1 31.588 -> 31.526 mm, Lp 98.066 -> 92.691 mm, TM11/TE11 [0.4715, 7.46] target [0.475, 7.13] (err 0.0002, 49 solves, 1885 s)
+  gain_dbic                20.009
+  taper_co_db              -14.037
+  taper_E_db               -13.815
+  taper_H_db               -14.264
+  pc_mm                    19.38
+  pc_lam                   0.375
+  pel                      0.99996
+  xpol_peak_cone_db        -44.36
+  xpol_frac_cone           6.3e-05
+  spill_beyond_theta0      0.03359
+  feed_efficiency_within   0.96641
+  power_frac               {'TE11': 0.85921, 'TM11': 0.13899, 'TE12': 0.00168, 'TM12': 5e-05, 'TE13': 5e-05, 'TM13': 0.0, 'TE14': 1e-05}
+  tm11_te11_cyl            [0.4715, 7.46]
+  s11_db                   -28.25
+  refl_power               0.001498
+  gain_ap_dbi              19.991
+  tm01                     0.0

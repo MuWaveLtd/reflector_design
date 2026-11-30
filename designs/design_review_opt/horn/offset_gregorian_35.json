@@ -1,0 +1,1 @@
+{"antenna": "offset_gregorian", "D": 35.0, "evaluations": 34, "secs": 881.2, "best": {"D": 35.0, "choice": [26.4974, 11.5529, 0.0623], "horn": [26.4974, 11.5529, 0.0623], "required_source_W": 87670.0, "worst_inband_pct": 80.0, "meets_target": true, "value": 4.942851006554338}}

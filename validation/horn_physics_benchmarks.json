@@ -1,0 +1,5039 @@
+{
+ "cases": [
+  {
+   "group": "Wade2006",
+   "case": "D1.5l_f0.8",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 12.0,
+    "bw10_co": 85,
+    "phase_centre_lam_inside": -0.16
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 12.274,
+     "hpbw_E": 41.5717,
+     "hpbw_H": 47.8047,
+     "hpbw_co": 44.2703,
+     "bw10_E": 80.7016,
+     "bw10_H": 89.3975,
+     "bw10_co": 82.874,
+     "bw20_E": NaN,
+     "bw20_H": 132.8326,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -18.604,
+     "ar3db_half_deg": 30.0,
+     "phase_centre_m": -0.00535,
+     "phase_centre_lam": -0.1784
+    },
+    "full": {
+     "directivity_dbi": 12.0831,
+     "hpbw_E": 45.2666,
+     "hpbw_H": 47.6785,
+     "hpbw_co": 46.2818,
+     "bw10_E": 88.0603,
+     "bw10_H": 89.1218,
+     "bw10_co": 86.9821,
+     "bw20_E": 150.5954,
+     "bw20_H": 132.2625,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -21.1256,
+     "ar3db_half_deg": 35.0,
+     "phase_centre_m": -0.00408,
+     "phase_centre_lam": -0.1362
+    },
+    "mm": {
+     "directivity_dbi": 12.0972,
+     "hpbw_E": 45.3799,
+     "hpbw_H": 47.5926,
+     "hpbw_co": 46.3198,
+     "bw10_E": 87.8972,
+     "bw10_H": 88.8669,
+     "bw10_co": 86.9661,
+     "bw20_E": 150.0576,
+     "bw20_H": 131.4437,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -21.6476,
+     "ar3db_half_deg": 36.0,
+     "phase_centre_m": -0.0041,
+     "phase_centre_lam": -0.138,
+     "s11_db": -24.48,
+     "gain_ap_dbi": 11.957,
+     "tm11_te11": 0.3819,
+     "tm11_te11_phase_deg": -45.4
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.5l_f0.9",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 11.5,
+    "bw10_co": 94,
+    "phase_centre_lam_inside": -0.03
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 12.0476,
+     "hpbw_E": 45.9861,
+     "hpbw_H": 47.7717,
+     "hpbw_co": 46.7842,
+     "bw10_E": 88.4483,
+     "bw10_H": 89.3158,
+     "bw10_co": 88.0915,
+     "bw20_E": 148.6764,
+     "bw20_H": 132.6208,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -24.1835,
+     "ar3db_half_deg": 41.75,
+     "phase_centre_m": -0.00277,
+     "phase_centre_lam": -0.0925
+    },
+    "full": {
+     "directivity_dbi": 11.9032,
+     "hpbw_E": 48.9614,
+     "hpbw_H": 47.6261,
+     "hpbw_co": 48.2588,
+     "bw10_E": 92.5053,
+     "bw10_H": 88.9895,
+     "bw10_co": 90.5447,
+     "bw20_E": 139.2842,
+     "bw20_H": 131.9062,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -30.259,
+     "ar3db_half_deg": 59.25,
+     "phase_centre_m": -0.00099,
+     "phase_centre_lam": -0.0332
+    },
+    "mm": {
+     "directivity_dbi": 11.9103,
+     "hpbw_E": 49.0225,
+     "hpbw_H": 47.5571,
+     "hpbw_co": 48.2599,
+     "bw10_E": 92.5275,
+     "bw10_H": 88.7811,
+     "bw10_co": 90.5023,
+     "bw20_E": 139.1936,
+     "bw20_H": 131.2303,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -31.4531,
+     "ar3db_half_deg": 62.5,
+     "phase_centre_m": -0.001,
+     "phase_centre_lam": -0.033,
+     "s11_db": -24.41,
+     "gain_ap_dbi": 11.888,
+     "tm11_te11": 0.4024,
+     "tm11_te11_phase_deg": -11.1
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.5l_f1.0",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 11.5,
+    "bw10_co": 95,
+    "phase_centre_lam_inside": 0.1
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 11.9337,
+     "hpbw_E": 48.0684,
+     "hpbw_H": 47.7317,
+     "hpbw_co": 47.8985,
+     "bw10_E": 91.3665,
+     "bw10_H": 89.2161,
+     "bw10_co": 90.2582,
+     "bw20_E": 142.7928,
+     "bw20_H": 132.3602,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -38.226,
+     "ar3db_half_deg": 76.75,
+     "phase_centre_m": 0.00042,
+     "phase_centre_lam": 0.0139
+    },
+    "full": {
+     "directivity_dbi": 11.8696,
+     "hpbw_E": 48.9778,
+     "hpbw_H": 47.5744,
+     "hpbw_co": 48.2161,
+     "bw10_E": 93.4056,
+     "bw10_H": 88.8577,
+     "bw10_co": 90.7196,
+     "bw20_E": 144.6018,
+     "bw20_H": 131.5473,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -27.5304,
+     "ar3db_half_deg": 51.25,
+     "phase_centre_m": 0.00246,
+     "phase_centre_lam": 0.0821
+    },
+    "mm": {
+     "directivity_dbi": 11.8691,
+     "hpbw_E": 48.986,
+     "hpbw_H": 47.5361,
+     "hpbw_co": 48.1887,
+     "bw10_E": 93.599,
+     "bw10_H": 88.7308,
+     "bw10_co": 90.6595,
+     "bw20_E": 145.1396,
+     "bw20_H": 131.1056,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -26.6525,
+     "ar3db_half_deg": 48.75,
+     "phase_centre_m": 0.0024,
+     "phase_centre_lam": 0.079,
+     "s11_db": -24.16,
+     "gain_ap_dbi": 11.815,
+     "tm11_te11": 0.4226,
+     "tm11_te11_phase_deg": 22.9
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.5l_f1.1",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 10.7,
+    "bw10_co": 107,
+    "phase_centre_lam_inside": 0.21
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 11.9659,
+     "hpbw_E": 46.4802,
+     "hpbw_H": 47.6977,
+     "hpbw_co": 46.9944,
+     "bw10_E": 90.4991,
+     "bw10_H": 89.1308,
+     "bw10_co": 88.8737,
+     "bw20_E": 159.2265,
+     "bw20_H": 132.133,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -23.9069,
+     "ar3db_half_deg": 41.25,
+     "phase_centre_m": 0.00364,
+     "phase_centre_lam": 0.1213
+    },
+    "full": {
+     "directivity_dbi": 12.033,
+     "hpbw_E": 44.7737,
+     "hpbw_H": 47.541,
+     "hpbw_co": 45.9162,
+     "bw10_E": 89.461,
+     "bw10_H": 88.7715,
+     "bw10_co": 86.808,
+     "bw20_E": 166.8989,
+     "bw20_H": 131.3058,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -19.9132,
+     "ar3db_half_deg": 32.75,
+     "phase_centre_m": 0.00566,
+     "phase_centre_lam": 0.1889
+    },
+    "mm": {
+     "directivity_dbi": 12.0247,
+     "hpbw_E": 44.7736,
+     "hpbw_H": 47.5378,
+     "hpbw_co": 45.8997,
+     "bw10_E": 89.81,
+     "bw10_H": 88.7371,
+     "bw10_co": 86.7735,
+     "bw20_E": 167.2058,
+     "bw20_H": 131.1252,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -19.6192,
+     "ar3db_half_deg": 32.25,
+     "phase_centre_m": 0.0057,
+     "phase_centre_lam": 0.191,
+     "s11_db": -24.6,
+     "gain_ap_dbi": 11.798,
+     "tm11_te11": 0.4273,
+     "tm11_te11_phase_deg": 56.1
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.6l_f0.8",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 12.3,
+    "bw10_co": 84,
+    "phase_centre_lam_inside": -0.18
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 12.7528,
+     "hpbw_E": 39.4073,
+     "hpbw_H": 45.0654,
+     "hpbw_co": 41.8467,
+     "bw10_E": 76.566,
+     "bw10_H": 83.5225,
+     "bw10_co": 77.8322,
+     "bw20_E": 172.8825,
+     "bw20_H": 121.0145,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -18.3185,
+     "ar3db_half_deg": 28.0,
+     "phase_centre_m": -0.006,
+     "phase_centre_lam": -0.2
+    },
+    "full": {
+     "directivity_dbi": 12.7367,
+     "hpbw_E": 41.0123,
+     "hpbw_H": 44.9755,
+     "hpbw_co": 42.7346,
+     "bw10_E": 79.0902,
+     "bw10_H": 83.3391,
+     "bw10_co": 79.475,
+     "bw20_E": 146.6063,
+     "bw20_H": 120.7199,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -19.8295,
+     "ar3db_half_deg": 30.5,
+     "phase_centre_m": -0.00502,
+     "phase_centre_lam": -0.1676
+    },
+    "mm": {
+     "directivity_dbi": 12.7755,
+     "hpbw_E": 41.1418,
+     "hpbw_H": 44.7328,
+     "hpbw_co": 42.7185,
+     "bw10_E": 78.8699,
+     "bw10_H": 82.6938,
+     "bw10_co": 79.2899,
+     "bw20_E": 146.1473,
+     "bw20_H": 119.012,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -20.4306,
+     "ar3db_half_deg": 31.5,
+     "phase_centre_m": -0.005,
+     "phase_centre_lam": -0.166,
+     "s11_db": -25.36,
+     "gain_ap_dbi": 12.624,
+     "tm11_te11": 0.376,
+     "tm11_te11_phase_deg": -53.4
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.6l_f0.9",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 12.1,
+    "bw10_co": 87,
+    "phase_centre_lam_inside": -0.13
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 12.5418,
+     "hpbw_E": 43.8349,
+     "hpbw_H": 45.0174,
+     "hpbw_co": 44.3362,
+     "bw10_E": 83.9964,
+     "bw10_H": 83.4053,
+     "bw10_co": 82.8647,
+     "bw20_E": 138.3431,
+     "bw20_H": 120.7373,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -23.7873,
+     "ar3db_half_deg": 38.5,
+     "phase_centre_m": -0.00304,
+     "phase_centre_lam": -0.1013
+    },
+    "full": {
+     "directivity_dbi": 12.5514,
+     "hpbw_E": 44.9243,
+     "hpbw_H": 44.9101,
+     "hpbw_co": 44.8769,
+     "bw10_E": 84.4835,
+     "bw10_H": 83.1795,
+     "bw10_co": 83.4803,
+     "bw20_E": 126.8815,
+     "bw20_H": 120.336,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -27.5384,
+     "ar3db_half_deg": 46.75,
+     "phase_centre_m": -0.00168,
+     "phase_centre_lam": -0.056
+    },
+    "mm": {
+     "directivity_dbi": 12.5828,
+     "hpbw_E": 44.9859,
+     "hpbw_H": 44.6788,
+     "hpbw_co": 44.8029,
+     "bw10_E": 84.4272,
+     "bw10_H": 82.5644,
+     "bw10_co": 83.2319,
+     "bw20_E": 126.436,
+     "bw20_H": 118.7086,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -28.8306,
+     "ar3db_half_deg": 49.25,
+     "phase_centre_m": -0.0016,
+     "phase_centre_lam": -0.054,
+     "s11_db": -24.71,
+     "gain_ap_dbi": 12.547,
+     "tm11_te11": 0.4018,
+     "tm11_te11_phase_deg": -17.3
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.6l_f1.0",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 11.9,
+    "bw10_co": 91,
+    "phase_centre_lam_inside": 0.07
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 12.4139,
+     "hpbw_E": 46.0499,
+     "hpbw_H": 44.9584,
+     "hpbw_co": 45.4932,
+     "bw10_E": 87.0904,
+     "bw10_H": 83.2614,
+     "bw10_co": 85.0972,
+     "bw20_E": 133.608,
+     "bw20_H": 120.3922,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -34.3937,
+     "ar3db_half_deg": 61.5,
+     "phase_centre_m": 0.00069,
+     "phase_centre_lam": 0.0231
+    },
+    "full": {
+     "directivity_dbi": 12.4618,
+     "hpbw_E": 45.9437,
+     "hpbw_H": 44.8427,
+     "hpbw_co": 45.3684,
+     "bw10_E": 86.4571,
+     "bw10_H": 83.0135,
+     "bw10_co": 84.5742,
+     "bw20_E": 130.0382,
+     "bw20_H": 119.9274,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -31.3586,
+     "ar3db_half_deg": 56.5,
+     "phase_centre_m": 0.0021,
+     "phase_centre_lam": 0.0701
+    },
+    "mm": {
+     "directivity_dbi": 12.4826,
+     "hpbw_E": 45.938,
+     "hpbw_H": 44.6529,
+     "hpbw_co": 45.2587,
+     "bw10_E": 86.5774,
+     "bw10_H": 82.5031,
+     "bw10_co": 84.2987,
+     "bw20_E": 130.4843,
+     "bw20_H": 118.5611,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -29.5716,
+     "ar3db_half_deg": 52.0,
+     "phase_centre_m": 0.0022,
+     "phase_centre_lam": 0.072,
+     "s11_db": -24.7,
+     "gain_ap_dbi": 12.447,
+     "tm11_te11": 0.432,
+     "tm11_te11_phase_deg": 16.0
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.6l_f1.1",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 11.9,
+    "bw10_co": 92,
+    "phase_centre_lam_inside": 0.14
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 12.4071,
+     "hpbw_E": 44.6136,
+     "hpbw_H": 44.9072,
+     "hpbw_co": 44.6611,
+     "bw10_E": 87.1277,
+     "bw10_H": 83.1354,
+     "bw10_co": 84.0377,
+     "bw20_E": 152.0279,
+     "bw20_H": 120.0817,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -23.3748,
+     "ar3db_half_deg": 38.0,
+     "phase_centre_m": 0.00453,
+     "phase_centre_lam": 0.1511
+    },
+    "full": {
+     "directivity_dbi": 12.518,
+     "hpbw_E": 43.0579,
+     "hpbw_H": 44.7901,
+     "hpbw_co": 43.7508,
+     "bw10_E": 84.8959,
+     "bw10_H": 82.8818,
+     "bw10_co": 82.1329,
+     "bw20_E": 154.4165,
+     "bw20_H": 119.5939,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -20.91,
+     "ar3db_half_deg": 32.75,
+     "phase_centre_m": 0.00597,
+     "phase_centre_lam": 0.1992
+    },
+    "mm": {
+     "directivity_dbi": 12.5255,
+     "hpbw_E": 43.0407,
+     "hpbw_H": 44.6646,
+     "hpbw_co": 43.6645,
+     "bw10_E": 85.2041,
+     "bw10_H": 82.5335,
+     "bw10_co": 81.8998,
+     "bw20_E": 155.012,
+     "bw20_H": 118.6297,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -20.4733,
+     "ar3db_half_deg": 32.0,
+     "phase_centre_m": 0.0059,
+     "phase_centre_lam": 0.198,
+     "s11_db": -24.55,
+     "gain_ap_dbi": 12.374,
+     "tm11_te11": 0.4523,
+     "tm11_te11_phase_deg": 49.4
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.7l_f0.8",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 12.9,
+    "bw10_co": 75,
+    "phase_centre_lam_inside": -0.04
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 13.2274,
+     "hpbw_E": 37.4158,
+     "hpbw_H": 42.6175,
+     "hpbw_co": 39.6514,
+     "bw10_E": 72.5574,
+     "bw10_H": 78.4076,
+     "bw10_co": 73.3047,
+     "bw20_E": 158.9305,
+     "bw20_H": 111.6571,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -18.1387,
+     "ar3db_half_deg": 26.25,
+     "phase_centre_m": -0.006,
+     "phase_centre_lam": -0.2
+    },
+    "full": {
+     "directivity_dbi": 13.3576,
+     "hpbw_E": 37.661,
+     "hpbw_H": 42.544,
+     "hpbw_co": 39.7935,
+     "bw10_E": 71.3336,
+     "bw10_H": 78.2618,
+     "bw10_co": 73.2247,
+     "bw20_E": 139.1921,
+     "bw20_H": 111.4417,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -19.2744,
+     "ar3db_half_deg": 27.75,
+     "phase_centre_m": -0.00546,
+     "phase_centre_lam": -0.1822
+    },
+    "mm": {
+     "directivity_dbi": 13.4339,
+     "hpbw_E": 37.8097,
+     "hpbw_H": 42.0169,
+     "hpbw_co": 39.669,
+     "bw10_E": 71.1426,
+     "bw10_H": 77.0341,
+     "bw10_co": 72.7822,
+     "bw20_E": 138.6898,
+     "bw20_H": 108.8445,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -20.0383,
+     "ar3db_half_deg": 28.75,
+     "phase_centre_m": -0.0054,
+     "phase_centre_lam": -0.18,
+     "s11_db": -24.65,
+     "gain_ap_dbi": 13.293,
+     "tm11_te11": 0.354,
+     "tm11_te11_phase_deg": -57.9
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.7l_f0.9",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 12.9,
+    "bw10_co": 77,
+    "phase_centre_lam_inside": -0.07
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 13.0245,
+     "hpbw_E": 41.7776,
+     "hpbw_H": 42.5556,
+     "hpbw_co": 42.0791,
+     "bw10_E": 79.6808,
+     "bw10_H": 78.2593,
+     "bw10_co": 78.1193,
+     "bw20_E": 128.4617,
+     "bw20_H": 111.3262,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -23.4803,
+     "ar3db_half_deg": 36.0,
+     "phase_centre_m": -0.00323,
+     "phase_centre_lam": -0.1078
+    },
+    "full": {
+     "directivity_dbi": 13.1295,
+     "hpbw_E": 41.6814,
+     "hpbw_H": 42.4786,
+     "hpbw_co": 42.0217,
+     "bw10_E": 78.1018,
+     "bw10_H": 78.1047,
+     "bw10_co": 77.6083,
+     "bw20_E": 117.6641,
+     "bw20_H": 111.0868,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -25.481,
+     "ar3db_half_deg": 39.25,
+     "phase_centre_m": -0.00235,
+     "phase_centre_lam": -0.0783
+    },
+    "mm": {
+     "directivity_dbi": 13.2038,
+     "hpbw_E": 41.7386,
+     "hpbw_H": 41.9232,
+     "hpbw_co": 41.7901,
+     "bw10_E": 77.9365,
+     "bw10_H": 76.826,
+     "bw10_co": 77.0048,
+     "bw20_E": 116.6131,
+     "bw20_H": 108.4454,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -26.7443,
+     "ar3db_half_deg": 41.25,
+     "phase_centre_m": -0.0022,
+     "phase_centre_lam": -0.075,
+     "s11_db": -24.95,
+     "gain_ap_dbi": 13.159,
+     "tm11_te11": 0.4033,
+     "tm11_te11_phase_deg": -22.3
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.7l_f1.0",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 12.6,
+    "bw10_co": 83,
+    "phase_centre_lam_inside": 0.02
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 12.879,
+     "hpbw_E": 44.0871,
+     "hpbw_H": 42.4796,
+     "hpbw_co": 43.2596,
+     "bw10_E": 82.9588,
+     "bw10_H": 78.0762,
+     "bw10_co": 80.3992,
+     "bw20_E": 125.268,
+     "bw20_H": 110.9086,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -32.1911,
+     "ar3db_half_deg": 53.5,
+     "phase_centre_m": 0.00103,
+     "phase_centre_lam": 0.0342
+    },
+    "full": {
+     "directivity_dbi": 13.0136,
+     "hpbw_E": 43.2586,
+     "hpbw_H": 42.3988,
+     "hpbw_co": 42.8191,
+     "bw10_E": 80.6278,
+     "bw10_H": 77.912,
+     "bw10_co": 79.2127,
+     "bw20_E": 118.5125,
+     "bw20_H": 110.6411,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -35.7491,
+     "ar3db_half_deg": 58.75,
+     "phase_centre_m": 0.00176,
+     "phase_centre_lam": 0.0585
+    },
+    "mm": {
+     "directivity_dbi": 13.0777,
+     "hpbw_E": 43.2203,
+     "hpbw_H": 41.8741,
+     "hpbw_co": 42.525,
+     "bw10_E": 80.6041,
+     "bw10_H": 76.7137,
+     "bw10_co": 78.5398,
+     "bw20_E": 118.5518,
+     "bw20_H": 108.2127,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -32.25,
+     "ar3db_half_deg": 52.25,
+     "phase_centre_m": 0.0017,
+     "phase_centre_lam": 0.058,
+     "s11_db": -24.73,
+     "gain_ap_dbi": 13.05,
+     "tm11_te11": 0.4395,
+     "tm11_te11_phase_deg": 10.4
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.7l_f1.1",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 12.5,
+    "bw10_co": 86,
+    "phase_centre_lam_inside": 0.21
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 12.8337,
+     "hpbw_E": 42.8413,
+     "hpbw_H": 42.4119,
+     "hpbw_co": 42.517,
+     "bw10_E": 83.8275,
+     "bw10_H": 77.9119,
+     "bw10_co": 79.6557,
+     "bw20_E": 143.8823,
+     "bw20_H": 110.5213,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -22.9356,
+     "ar3db_half_deg": 35.25,
+     "phase_centre_m": 0.0055,
+     "phase_centre_lam": 0.1835
+    },
+    "full": {
+     "directivity_dbi": 12.9748,
+     "hpbw_E": 41.7077,
+     "hpbw_H": 42.3311,
+     "hpbw_co": 41.9012,
+     "bw10_E": 81.0521,
+     "bw10_H": 77.7459,
+     "bw10_co": 78.1531,
+     "bw20_E": 139.1329,
+     "bw20_H": 110.2446,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -22.2863,
+     "ar3db_half_deg": 33.5,
+     "phase_centre_m": 0.00607,
+     "phase_centre_lam": 0.2024
+    },
+    "mm": {
+     "directivity_dbi": 13.0226,
+     "hpbw_E": 41.6462,
+     "hpbw_H": 41.8858,
+     "hpbw_co": 41.6333,
+     "bw10_E": 81.1853,
+     "bw10_H": 76.7366,
+     "bw10_co": 77.5094,
+     "bw20_E": 139.7337,
+     "bw20_H": 108.2381,
+     "sll_E": -Infinity,
+     "sll_H": -57.4241,
+     "xpol_peak_db": -21.6748,
+     "ar3db_half_deg": 32.5,
+     "phase_centre_m": 0.0059,
+     "phase_centre_lam": 0.198,
+     "s11_db": -24.32,
+     "gain_ap_dbi": 12.927,
+     "tm11_te11": 0.4754,
+     "tm11_te11_phase_deg": 41.7
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.8l_f0.8",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 14.0,
+    "bw10_co": 78,
+    "phase_centre_lam_inside": -0.13
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 13.698,
+     "hpbw_E": 35.4858,
+     "hpbw_H": 40.418,
+     "hpbw_co": 37.5988,
+     "bw10_E": 68.5743,
+     "bw10_H": 73.9108,
+     "bw10_co": 69.1162,
+     "bw20_E": 145.8736,
+     "bw20_H": 103.9577,
+     "sll_E": -Infinity,
+     "sll_H": -36.171,
+     "xpol_peak_db": -17.9342,
+     "ar3db_half_deg": 24.75,
+     "phase_centre_m": -0.006,
+     "phase_centre_lam": -0.2
+    },
+    "full": {
+     "directivity_dbi": 13.879,
+     "hpbw_E": 35.4251,
+     "hpbw_H": 40.3515,
+     "hpbw_co": 37.578,
+     "bw10_E": 66.3642,
+     "bw10_H": 73.7801,
+     "bw10_co": 68.6531,
+     "bw20_E": 129.5184,
+     "bw20_H": 103.7649,
+     "sll_E": -Infinity,
+     "sll_H": -36.2461,
+     "xpol_peak_db": -19.1598,
+     "ar3db_half_deg": 26.0,
+     "phase_centre_m": -0.00573,
+     "phase_centre_lam": -0.191
+    },
+    "mm": {
+     "directivity_dbi": 13.8586,
+     "hpbw_E": 35.6244,
+     "hpbw_H": 40.498,
+     "hpbw_co": 37.7651,
+     "bw10_E": 66.3932,
+     "bw10_H": 74.0631,
+     "bw10_co": 68.9347,
+     "bw20_E": 129.7946,
+     "bw20_H": 104.1069,
+     "sll_E": -Infinity,
+     "sll_H": -38.2531,
+     "xpol_peak_db": -19.4975,
+     "ar3db_half_deg": 26.75,
+     "phase_centre_m": -0.0054,
+     "phase_centre_lam": -0.18,
+     "s11_db": -26.34,
+     "gain_ap_dbi": 13.743,
+     "tm11_te11": 0.3462,
+     "tm11_te11_phase_deg": -57.6
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.8l_f0.9",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 13.5,
+    "bw10_co": 74,
+    "phase_centre_lam_inside": -0.03
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 13.4916,
+     "hpbw_E": 39.8033,
+     "hpbw_H": 40.3441,
+     "hpbw_co": 39.9864,
+     "bw10_E": 75.5761,
+     "bw10_H": 73.7376,
+     "bw10_co": 73.7951,
+     "bw20_E": 119.7511,
+     "bw20_H": 103.5869,
+     "sll_E": -Infinity,
+     "sll_H": -35.9904,
+     "xpol_peak_db": -23.152,
+     "ar3db_half_deg": 33.5,
+     "phase_centre_m": -0.00345,
+     "phase_centre_lam": -0.1151
+    },
+    "full": {
+     "directivity_dbi": 13.7,
+     "hpbw_E": 38.7695,
+     "hpbw_H": 40.2812,
+     "hpbw_co": 39.4567,
+     "bw10_E": 72.0553,
+     "bw10_H": 73.6134,
+     "bw10_co": 72.3431,
+     "bw20_E": 107.4892,
+     "bw20_H": 103.3966,
+     "sll_E": -Infinity,
+     "sll_H": -36.1214,
+     "xpol_peak_db": -24.8212,
+     "ar3db_half_deg": 35.5,
+     "phase_centre_m": -0.00257,
+     "phase_centre_lam": -0.0859
+    },
+    "mm": {
+     "directivity_dbi": 13.6811,
+     "hpbw_E": 38.9282,
+     "hpbw_H": 40.3982,
+     "hpbw_co": 39.6041,
+     "bw10_E": 72.1407,
+     "bw10_H": 73.844,
+     "bw10_co": 72.5828,
+     "bw20_E": 106.8697,
+     "bw20_H": 103.6985,
+     "sll_E": -Infinity,
+     "sll_H": -37.8272,
+     "xpol_peak_db": -25.5474,
+     "ar3db_half_deg": 37.0,
+     "phase_centre_m": -0.0022,
+     "phase_centre_lam": -0.075,
+     "s11_db": -26.1,
+     "gain_ap_dbi": 13.636,
+     "tm11_te11": 0.3902,
+     "tm11_te11_phase_deg": -23.9
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.8l_f1.0",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 13.5,
+    "bw10_co": 74,
+    "phase_centre_lam_inside": 0.11
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 13.3241,
+     "hpbw_E": 42.2202,
+     "hpbw_H": 40.2523,
+     "hpbw_co": 41.2011,
+     "bw10_E": 79.0687,
+     "bw10_H": 73.52,
+     "bw10_co": 76.145,
+     "bw20_E": 117.8266,
+     "bw20_H": 103.1072,
+     "sll_E": -Infinity,
+     "sll_H": -35.8287,
+     "xpol_peak_db": -30.7194,
+     "ar3db_half_deg": 48.0,
+     "phase_centre_m": 0.00141,
+     "phase_centre_lam": 0.0471
+    },
+    "full": {
+     "directivity_dbi": 13.5534,
+     "hpbw_E": 40.5922,
+     "hpbw_H": 40.192,
+     "hpbw_co": 40.3892,
+     "bw10_E": 75.13,
+     "bw10_H": 73.4002,
+     "bw10_co": 74.2359,
+     "bw20_E": 108.8536,
+     "bw20_H": 102.9218,
+     "sll_E": -Infinity,
+     "sll_H": -35.9743,
+     "xpol_peak_db": -37.8,
+     "ar3db_half_deg": 56.25,
+     "phase_centre_m": 0.00197,
+     "phase_centre_lam": 0.0656
+    },
+    "mm": {
+     "directivity_dbi": 13.5355,
+     "hpbw_E": 40.6487,
+     "hpbw_H": 40.2679,
+     "hpbw_co": 40.454,
+     "bw10_E": 75.3366,
+     "bw10_H": 73.5474,
+     "bw10_co": 74.3981,
+     "bw20_E": 109.454,
+     "bw20_H": 103.1015,
+     "sll_E": -Infinity,
+     "sll_H": -37.409,
+     "xpol_peak_db": -36.8003,
+     "ar3db_half_deg": 55.25,
+     "phase_centre_m": 0.0022,
+     "phase_centre_lam": 0.072,
+     "s11_db": -25.75,
+     "gain_ap_dbi": 13.507,
+     "tm11_te11": 0.439,
+     "tm11_te11_phase_deg": 9.3
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D1.8l_f1.1",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 13.0,
+    "bw10_co": 80,
+    "phase_centre_lam_inside": 0.34
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 13.2449,
+     "hpbw_E": 41.1393,
+     "hpbw_H": 40.1697,
+     "hpbw_co": 40.5296,
+     "bw10_E": 80.6582,
+     "bw10_H": 73.32,
+     "bw10_co": 75.6616,
+     "bw20_E": 136.0165,
+     "bw20_H": 102.6486,
+     "sll_E": -Infinity,
+     "sll_H": -35.7914,
+     "xpol_peak_db": -22.4869,
+     "ar3db_half_deg": 33.0,
+     "phase_centre_m": 0.00657,
+     "phase_centre_lam": 0.2192
+    },
+    "full": {
+     "directivity_dbi": 13.5192,
+     "hpbw_E": 39.231,
+     "hpbw_H": 40.1167,
+     "hpbw_co": 39.5813,
+     "bw10_E": 75.2188,
+     "bw10_H": 73.2164,
+     "bw10_co": 73.2844,
+     "bw20_E": 126.5508,
+     "bw20_H": 102.4928,
+     "sll_E": -Infinity,
+     "sll_H": -35.9814,
+     "xpol_peak_db": -23.0097,
+     "ar3db_half_deg": 32.75,
+     "phase_centre_m": 0.00662,
+     "phase_centre_lam": 0.2208
+    },
+    "mm": {
+     "directivity_dbi": 13.4992,
+     "hpbw_E": 39.2073,
+     "hpbw_H": 40.1688,
+     "hpbw_co": 39.5849,
+     "bw10_E": 75.5586,
+     "bw10_H": 73.3146,
+     "bw10_co": 73.3813,
+     "bw20_E": 128.1145,
+     "bw20_H": 102.6017,
+     "sll_E": -Infinity,
+     "sll_H": -37.2172,
+     "xpol_peak_db": -22.5475,
+     "ar3db_half_deg": 32.0,
+     "phase_centre_m": 0.0068,
+     "phase_centre_lam": 0.226,
+     "s11_db": -25.85,
+     "gain_ap_dbi": 13.423,
+     "tm11_te11": 0.4698,
+     "tm11_te11_phase_deg": 40.1
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D2l_f0.8",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 14.7,
+    "bw10_co": 64,
+    "phase_centre_lam_inside": -0.13
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 14.608,
+     "hpbw_E": 32.1265,
+     "hpbw_H": 36.6345,
+     "hpbw_co": 34.0522,
+     "bw10_E": 61.4534,
+     "bw10_H": 66.3806,
+     "bw10_co": 61.986,
+     "bw20_E": 123.9861,
+     "bw20_H": 91.9309,
+     "sll_E": -Infinity,
+     "sll_H": -30.8121,
+     "xpol_peak_db": -17.7099,
+     "ar3db_half_deg": 22.25,
+     "phase_centre_m": -0.006,
+     "phase_centre_lam": -0.2
+    },
+    "full": {
+     "directivity_dbi": 14.8988,
+     "hpbw_E": 31.0131,
+     "hpbw_H": 36.5729,
+     "hpbw_co": 33.4143,
+     "bw10_E": 56.7571,
+     "bw10_H": 66.2526,
+     "bw10_co": 60.2189,
+     "bw20_E": 117.3738,
+     "bw20_H": 91.7063,
+     "sll_E": -Infinity,
+     "sll_H": -30.8674,
+     "xpol_peak_db": -18.3597,
+     "ar3db_half_deg": 22.5,
+     "phase_centre_m": -0.00629,
+     "phase_centre_lam": -0.21
+    },
+    "mm": {
+     "directivity_dbi": 14.8896,
+     "hpbw_E": 31.195,
+     "hpbw_H": 36.6188,
+     "hpbw_co": 33.5577,
+     "bw10_E": 56.8195,
+     "bw10_H": 66.2772,
+     "bw10_co": 60.4332,
+     "bw20_E": 119.0164,
+     "bw20_H": 91.3797,
+     "sll_E": -Infinity,
+     "sll_H": -31.5185,
+     "xpol_peak_db": -18.8762,
+     "ar3db_half_deg": 23.25,
+     "phase_centre_m": -0.0064,
+     "phase_centre_lam": -0.215,
+     "s11_db": -25.48,
+     "gain_ap_dbi": 14.779,
+     "tm11_te11": 0.311,
+     "tm11_te11_phase_deg": -64.4
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D2l_f0.9",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 14.7,
+    "bw10_co": 65,
+    "phase_centre_lam_inside": 0
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 14.3689,
+     "hpbw_E": 36.2581,
+     "hpbw_H": 36.5425,
+     "hpbw_co": 36.3138,
+     "bw10_E": 68.2206,
+     "bw10_H": 66.1684,
+     "bw10_co": 66.361,
+     "bw20_E": 104.8799,
+     "bw20_H": 91.4977,
+     "sll_E": -Infinity,
+     "sll_H": -30.6097,
+     "xpol_peak_db": -22.7156,
+     "ar3db_half_deg": 29.75,
+     "phase_centre_m": -0.00366,
+     "phase_centre_lam": -0.1221
+    },
+    "full": {
+     "directivity_dbi": 14.6552,
+     "hpbw_E": 34.5065,
+     "hpbw_H": 36.5007,
+     "hpbw_co": 35.4151,
+     "bw10_E": 63.5288,
+     "bw10_H": 66.0845,
+     "bw10_co": 64.2745,
+     "bw20_E": 94.0367,
+     "bw20_H": 91.3533,
+     "sll_E": -Infinity,
+     "sll_H": -30.724,
+     "xpol_peak_db": -23.5817,
+     "ar3db_half_deg": 30.0,
+     "phase_centre_m": -0.00303,
+     "phase_centre_lam": -0.101
+    },
+    "mm": {
+     "directivity_dbi": 14.6503,
+     "hpbw_E": 34.6603,
+     "hpbw_H": 36.5227,
+     "hpbw_co": 35.5215,
+     "bw10_E": 63.5949,
+     "bw10_H": 66.0732,
+     "bw10_co": 64.4255,
+     "bw20_E": 93.2846,
+     "bw20_H": 91.0441,
+     "sll_E": -Infinity,
+     "sll_H": -31.2054,
+     "xpol_peak_db": -24.6277,
+     "ar3db_half_deg": 31.5,
+     "phase_centre_m": -0.0031,
+     "phase_centre_lam": -0.103,
+     "s11_db": -25.81,
+     "gain_ap_dbi": 14.606,
+     "tm11_te11": 0.3873,
+     "tm11_te11_phase_deg": -26.2
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D2l_f1.0",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 14.3,
+    "bw10_co": 67,
+    "phase_centre_lam_inside": 0.17
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 14.1509,
+     "hpbw_E": 38.8203,
+     "hpbw_H": 36.4237,
+     "hpbw_co": 37.567,
+     "bw10_E": 72.1017,
+     "bw10_H": 65.8921,
+     "bw10_co": 68.8081,
+     "bw20_E": 105.3286,
+     "bw20_H": 90.9109,
+     "sll_E": -Infinity,
+     "sll_H": -30.3868,
+     "xpol_peak_db": -28.8459,
+     "ar3db_half_deg": 40.25,
+     "phase_centre_m": 0.00238,
+     "phase_centre_lam": 0.0792
+    },
+    "full": {
+     "directivity_dbi": 14.4855,
+     "hpbw_E": 36.4805,
+     "hpbw_H": 36.3973,
+     "hpbw_co": 36.4383,
+     "bw10_E": 66.8299,
+     "bw10_H": 65.8431,
+     "bw10_co": 66.32,
+     "bw20_E": 94.8335,
+     "bw20_H": 90.832,
+     "sll_E": -Infinity,
+     "sll_H": -30.549,
+     "xpol_peak_db": -36.3193,
+     "ar3db_half_deg": 48.5,
+     "phase_centre_m": 0.00214,
+     "phase_centre_lam": 0.0714
+    },
+    "mm": {
+     "directivity_dbi": 14.4827,
+     "hpbw_E": 36.5449,
+     "hpbw_H": 36.3848,
+     "hpbw_co": 36.4644,
+     "bw10_E": 66.9947,
+     "bw10_H": 65.7648,
+     "bw10_co": 66.3619,
+     "bw20_E": 95.1864,
+     "bw20_H": 90.4543,
+     "sll_E": -47.0792,
+     "sll_H": -30.8314,
+     "xpol_peak_db": -36.151,
+     "ar3db_half_deg": 48.5,
+     "phase_centre_m": 0.0022,
+     "phase_centre_lam": 0.072,
+     "s11_db": -25.41,
+     "gain_ap_dbi": 14.459,
+     "tm11_te11": 0.4472,
+     "tm11_te11_phase_deg": 5.5
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D2l_f1.1",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 14.3,
+    "bw10_co": 67,
+    "phase_centre_lam_inside": 0.37
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 14.0174,
+     "hpbw_E": 38.1035,
+     "hpbw_H": 36.3124,
+     "hpbw_co": 37.0503,
+     "bw10_E": 74.9068,
+     "bw10_H": 65.6276,
+     "bw10_co": 68.8008,
+     "bw20_E": 121.6252,
+     "bw20_H": 90.3169,
+     "sll_E": -Infinity,
+     "sll_H": -30.2392,
+     "xpol_peak_db": -21.8154,
+     "ar3db_half_deg": 29.0,
+     "phase_centre_m": 0.00899,
+     "phase_centre_lam": 0.2999
+    },
+    "full": {
+     "directivity_dbi": 14.3595,
+     "hpbw_E": 36.1908,
+     "hpbw_H": 36.2997,
+     "hpbw_co": 36.1819,
+     "bw10_E": 68.6283,
+     "bw10_H": 65.6109,
+     "bw10_co": 66.4551,
+     "bw20_E": 110.0603,
+     "bw20_H": 90.3082,
+     "sll_E": -Infinity,
+     "sll_H": -30.4249,
+     "xpol_peak_db": -24.2833,
+     "ar3db_half_deg": 31.75,
+     "phase_centre_m": 0.0079,
+     "phase_centre_lam": 0.2635
+    },
+    "mm": {
+     "directivity_dbi": 14.3513,
+     "hpbw_E": 36.1715,
+     "hpbw_H": 36.29,
+     "hpbw_co": 36.1543,
+     "bw10_E": 68.9431,
+     "bw10_H": 65.5466,
+     "bw10_co": 66.4356,
+     "bw20_E": 111.1625,
+     "bw20_H": 89.9984,
+     "sll_E": -Infinity,
+     "sll_H": -30.6419,
+     "xpol_peak_db": -23.4683,
+     "ar3db_half_deg": 30.5,
+     "phase_centre_m": 0.0078,
+     "phase_centre_lam": 0.261,
+     "s11_db": -25.16,
+     "gain_ap_dbi": 14.3,
+     "tm11_te11": 0.5036,
+     "tm11_te11_phase_deg": 34.8
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D2.3l_f0.8",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 15.9,
+    "bw10_co": 55,
+    "phase_centre_lam_inside": -0.13
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 15.8556,
+     "hpbw_E": 27.9937,
+     "hpbw_H": 32.1299,
+     "hpbw_co": 29.757,
+     "bw10_E": 52.5915,
+     "bw10_H": 57.716,
+     "bw10_co": 53.5473,
+     "bw20_E": 101.325,
+     "bw20_H": 79.1448,
+     "sll_E": -35.0991,
+     "sll_H": -28.1556,
+     "xpol_peak_db": -17.5403,
+     "ar3db_half_deg": 19.25,
+     "phase_centre_m": -0.006,
+     "phase_centre_lam": -0.2
+    },
+    "full": {
+     "directivity_dbi": 16.225,
+     "hpbw_E": 26.5319,
+     "hpbw_H": 32.0512,
+     "hpbw_co": 28.8957,
+     "bw10_E": 47.3563,
+     "bw10_H": 57.5422,
+     "bw10_co": 51.3795,
+     "bw20_E": 97.6817,
+     "bw20_H": 78.792,
+     "sll_E": -36.3531,
+     "sll_H": -28.1218,
+     "xpol_peak_db": -18.0996,
+     "ar3db_half_deg": 19.25,
+     "phase_centre_m": -0.00562,
+     "phase_centre_lam": -0.1875
+    },
+    "mm": {
+     "directivity_dbi": 16.2512,
+     "hpbw_E": 26.4984,
+     "hpbw_H": 32.0894,
+     "hpbw_co": 28.9051,
+     "bw10_E": 47.1895,
+     "bw10_H": 57.5508,
+     "bw10_co": 51.4467,
+     "bw20_E": 96.5387,
+     "bw20_H": 78.3838,
+     "sll_E": -18.573,
+     "sll_H": -28.9745,
+     "xpol_peak_db": -18.5507,
+     "ar3db_half_deg": 19.75,
+     "phase_centre_m": -0.0058,
+     "phase_centre_lam": -0.194,
+     "s11_db": -26.86,
+     "gain_ap_dbi": 16.086,
+     "tm11_te11": 0.2558,
+     "tm11_te11_phase_deg": -66.1
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D2.3l_f0.9",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 15.9,
+    "bw10_co": 56,
+    "phase_centre_lam_inside": 0
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 15.5519,
+     "hpbw_E": 31.8085,
+     "hpbw_H": 32.0199,
+     "hpbw_co": 31.8329,
+     "bw10_E": 59.1336,
+     "bw10_H": 57.4683,
+     "bw10_co": 57.5481,
+     "bw20_E": 88.037,
+     "bw20_H": 78.6534,
+     "sll_E": -39.2586,
+     "sll_H": -27.966,
+     "xpol_peak_db": -22.3102,
+     "ar3db_half_deg": 25.5,
+     "phase_centre_m": -0.00355,
+     "phase_centre_lam": -0.1183
+    },
+    "full": {
+     "directivity_dbi": 15.9547,
+     "hpbw_E": 29.4644,
+     "hpbw_H": 31.9801,
+     "hpbw_co": 30.6148,
+     "bw10_E": 53.3503,
+     "bw10_H": 57.3775,
+     "bw10_co": 54.9028,
+     "bw20_E": 76.4007,
+     "bw20_H": 78.4393,
+     "sll_E": -40.966,
+     "sll_H": -28.0469,
+     "xpol_peak_db": -22.941,
+     "ar3db_half_deg": 25.0,
+     "phase_centre_m": -0.00255,
+     "phase_centre_lam": -0.085
+    },
+    "mm": {
+     "directivity_dbi": 15.956,
+     "hpbw_E": 29.4889,
+     "hpbw_H": 32.0293,
+     "hpbw_co": 30.6622,
+     "bw10_E": 53.3385,
+     "bw10_H": 57.4371,
+     "bw10_co": 55.0316,
+     "bw20_E": 76.1075,
+     "bw20_H": 78.2693,
+     "sll_E": -41.9899,
+     "sll_H": -28.7309,
+     "xpol_peak_db": -23.829,
+     "ar3db_half_deg": 26.0,
+     "phase_centre_m": -0.0027,
+     "phase_centre_lam": -0.089,
+     "s11_db": -27.3,
+     "gain_ap_dbi": 15.899,
+     "tm11_te11": 0.358,
+     "tm11_te11_phase_deg": -25.4
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D2.3l_f1.0",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 15.6,
+    "bw10_co": 58,
+    "phase_centre_lam_inside": 0.23
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 15.2588,
+     "hpbw_E": 34.5165,
+     "hpbw_H": 31.8696,
+     "hpbw_co": 33.1185,
+     "bw10_E": 63.5098,
+     "bw10_H": 57.1257,
+     "bw10_co": 60.1064,
+     "bw20_E": 91.0637,
+     "bw20_H": 77.9389,
+     "sll_E": -Infinity,
+     "sll_H": -27.7455,
+     "xpol_peak_db": -27.2708,
+     "ar3db_half_deg": 33.25,
+     "phase_centre_m": 0.00436,
+     "phase_centre_lam": 0.1454
+    },
+    "full": {
+     "directivity_dbi": 15.7425,
+     "hpbw_E": 31.3921,
+     "hpbw_H": 31.8646,
+     "hpbw_co": 31.6255,
+     "bw10_E": 56.8497,
+     "bw10_H": 57.1111,
+     "bw10_co": 56.9677,
+     "bw20_E": 79.1016,
+     "bw20_H": 77.8598,
+     "sll_E": -Infinity,
+     "sll_H": -27.9173,
+     "xpol_peak_db": -35.0355,
+     "ar3db_half_deg": 40.5,
+     "phase_centre_m": 0.00357,
+     "phase_centre_lam": 0.1191
+    },
+    "mm": {
+     "directivity_dbi": 15.7379,
+     "hpbw_E": 31.4579,
+     "hpbw_H": 31.8657,
+     "hpbw_co": 31.6607,
+     "bw10_E": 57.0083,
+     "bw10_H": 57.0775,
+     "bw10_co": 57.0412,
+     "bw20_E": 79.4215,
+     "bw20_H": 77.6048,
+     "sll_E": -52.3935,
+     "sll_H": -28.2776,
+     "xpol_peak_db": -35.0089,
+     "ar3db_half_deg": 41.75,
+     "phase_centre_m": 0.0036,
+     "phase_centre_lam": 0.121,
+     "s11_db": -26.71,
+     "gain_ap_dbi": 15.721,
+     "tm11_te11": 0.4407,
+     "tm11_te11_phase_deg": 5.2
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D2.3l_f1.1",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 15.4,
+    "bw10_co": 59,
+    "phase_centre_lam_inside": 0.5
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 15.0617,
+     "hpbw_E": 34.3104,
+     "hpbw_H": 31.7216,
+     "hpbw_co": 32.8096,
+     "bw10_E": 67.6421,
+     "bw10_H": 56.7772,
+     "bw10_co": 60.6671,
+     "bw20_E": 104.7027,
+     "bw20_H": 77.1532,
+     "sll_E": -Infinity,
+     "sll_H": -27.6007,
+     "xpol_peak_db": -21.0756,
+     "ar3db_half_deg": 24.5,
+     "phase_centre_m": 0.01338,
+     "phase_centre_lam": 0.4462
+    },
+    "full": {
+     "directivity_dbi": 15.581,
+     "hpbw_E": 31.5955,
+     "hpbw_H": 31.7486,
+     "hpbw_co": 31.6326,
+     "bw10_E": 59.0678,
+     "bw10_H": 56.8369,
+     "bw10_co": 57.5395,
+     "bw20_E": 92.0158,
+     "bw20_H": 77.2356,
+     "sll_E": -Infinity,
+     "sll_H": -27.8202,
+     "xpol_peak_db": -25.6785,
+     "ar3db_half_deg": 29.5,
+     "phase_centre_m": 0.01077,
+     "phase_centre_lam": 0.3592
+    },
+    "mm": {
+     "directivity_dbi": 15.5715,
+     "hpbw_E": 31.6934,
+     "hpbw_H": 31.7553,
+     "hpbw_co": 31.6718,
+     "bw10_E": 59.4196,
+     "bw10_H": 56.8155,
+     "bw10_co": 57.5951,
+     "bw20_E": 91.8056,
+     "bw20_H": 77.0108,
+     "sll_E": -45.0536,
+     "sll_H": -28.1501,
+     "xpol_peak_db": -24.6346,
+     "ar3db_half_deg": 28.0,
+     "phase_centre_m": 0.0108,
+     "phase_centre_lam": 0.359,
+     "s11_db": -26.58,
+     "gain_ap_dbi": 15.532,
+     "tm11_te11": 0.5132,
+     "tm11_te11_phase_deg": 32.5
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D2.8l_f0.8",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 17.7,
+    "bw10_co": 44,
+    "phase_centre_lam_inside": 0
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 17.418,
+     "hpbw_E": 23.3332,
+     "hpbw_H": 27.153,
+     "hpbw_co": 24.9631,
+     "bw10_E": 42.7375,
+     "bw10_H": 48.4812,
+     "bw10_co": 44.3867,
+     "bw20_E": 78.9977,
+     "bw20_H": 66.6219,
+     "sll_E": -26.7073,
+     "sll_H": -25.9391,
+     "xpol_peak_db": -17.4936,
+     "ar3db_half_deg": 16.0,
+     "phase_centre_m": -0.006,
+     "phase_centre_lam": -0.2
+    },
+    "full": {
+     "directivity_dbi": 17.7869,
+     "hpbw_E": 22.0999,
+     "hpbw_H": 27.0482,
+     "hpbw_co": 24.2104,
+     "bw10_E": 38.7106,
+     "bw10_H": 48.2456,
+     "bw10_co": 42.6102,
+     "bw20_E": 53.8772,
+     "bw20_H": 66.1309,
+     "sll_E": -19.7159,
+     "sll_H": -25.8815,
+     "xpol_peak_db": -18.1859,
+     "ar3db_half_deg": 16.25,
+     "phase_centre_m": -0.00236,
+     "phase_centre_lam": -0.0789
+    },
+    "mm": {
+     "directivity_dbi": 17.8032,
+     "hpbw_E": 22.1609,
+     "hpbw_H": 27.054,
+     "hpbw_co": 24.2599,
+     "bw10_E": 38.75,
+     "bw10_H": 48.1969,
+     "bw10_co": 42.7015,
+     "bw20_E": 52.9133,
+     "bw20_H": 65.5067,
+     "sll_E": -19.945,
+     "sll_H": -27.2596,
+     "xpol_peak_db": -18.6132,
+     "ar3db_half_deg": 16.5,
+     "phase_centre_m": -0.0027,
+     "phase_centre_lam": -0.089,
+     "s11_db": -26.64,
+     "gain_ap_dbi": 17.706,
+     "tm11_te11": 0.1932,
+     "tm11_te11_phase_deg": -59.4
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D2.8l_f0.9",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 17.4,
+    "bw10_co": 47,
+    "phase_centre_lam_inside": 0.15
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 17.077,
+     "hpbw_E": 26.6869,
+     "hpbw_H": 27.031,
+     "hpbw_co": 26.7878,
+     "bw10_E": 48.9099,
+     "bw10_H": 48.2106,
+     "bw10_co": 47.9384,
+     "bw20_E": 70.5564,
+     "bw20_H": 66.0899,
+     "sll_E": -32.0363,
+     "sll_H": -25.8166,
+     "xpol_peak_db": -22.0334,
+     "ar3db_half_deg": 21.0,
+     "phase_centre_m": -0.00206,
+     "phase_centre_lam": -0.0686
+    },
+    "full": {
+     "directivity_dbi": 17.5656,
+     "hpbw_E": 24.1852,
+     "hpbw_H": 26.9814,
+     "hpbw_co": 25.4549,
+     "bw10_E": 43.0643,
+     "bw10_H": 48.0826,
+     "bw10_co": 45.1627,
+     "bw20_E": 59.2516,
+     "bw20_H": 65.6962,
+     "sll_E": -30.8907,
+     "sll_H": -25.9789,
+     "xpol_peak_db": -22.2172,
+     "ar3db_half_deg": 20.0,
+     "phase_centre_m": -0.00019,
+     "phase_centre_lam": -0.0062
+    },
+    "mm": {
+     "directivity_dbi": 17.5586,
+     "hpbw_E": 24.2706,
+     "hpbw_H": 27.0527,
+     "hpbw_co": 25.5422,
+     "bw10_E": 43.1481,
+     "bw10_H": 48.2138,
+     "bw10_co": 45.3391,
+     "bw20_E": 59.0375,
+     "bw20_H": 65.6095,
+     "sll_E": -31.0528,
+     "sll_H": -27.3245,
+     "xpol_peak_db": -22.8821,
+     "ar3db_half_deg": 20.75,
+     "phase_centre_m": -0.0001,
+     "phase_centre_lam": -0.005,
+     "s11_db": -26.68,
+     "gain_ap_dbi": 17.514,
+     "tm11_te11": 0.318,
+     "tm11_te11_phase_deg": -22.5
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D2.8l_f1.0",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 17.0,
+    "bw10_co": 49,
+    "phase_centre_lam_inside": 0.46
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 16.6947,
+     "hpbw_E": 29.5024,
+     "hpbw_H": 26.8496,
+     "hpbw_co": 28.0894,
+     "bw10_E": 53.8111,
+     "bw10_H": 47.8034,
+     "bw10_co": 50.5992,
+     "bw20_E": 76.132,
+     "bw20_H": 65.2272,
+     "sll_E": -Infinity,
+     "sll_H": -25.6512,
+     "xpol_peak_db": -26.0284,
+     "ar3db_half_deg": 26.5,
+     "phase_centre_m": 0.0087,
+     "phase_centre_lam": 0.2903
+    },
+    "full": {
+     "directivity_dbi": 17.2748,
+     "hpbw_E": 26.2514,
+     "hpbw_H": 26.8581,
+     "hpbw_co": 26.5491,
+     "bw10_E": 47.125,
+     "bw10_H": 47.8003,
+     "bw10_co": 47.4367,
+     "bw20_E": 64.7875,
+     "bw20_H": 65.0587,
+     "sll_E": -39.343,
+     "sll_H": -25.9229,
+     "xpol_peak_db": -33.3293,
+     "ar3db_half_deg": 31.75,
+     "phase_centre_m": 0.00711,
+     "phase_centre_lam": 0.2371
+    },
+    "mm": {
+     "directivity_dbi": 17.2759,
+     "hpbw_E": 26.3337,
+     "hpbw_H": 26.8262,
+     "hpbw_co": 26.5773,
+     "bw10_E": 47.2759,
+     "bw10_H": 47.7401,
+     "bw10_co": 47.498,
+     "bw20_E": 64.9802,
+     "bw20_H": 64.8421,
+     "sll_E": -39.0777,
+     "sll_H": -26.6323,
+     "xpol_peak_db": -34.1013,
+     "ar3db_half_deg": 33.0,
+     "phase_centre_m": 0.0074,
+     "phase_centre_lam": 0.247,
+     "s11_db": -26.65,
+     "gain_ap_dbi": 17.259,
+     "tm11_te11": 0.4495,
+     "tm11_te11_phase_deg": 5.8
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D3l_f0.8",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 18.4,
+    "bw10_co": 40,
+    "phase_centre_lam_inside": 0.2
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 18.1884,
+     "hpbw_E": 21.307,
+     "hpbw_H": 25.0175,
+     "hpbw_co": 22.8883,
+     "bw10_E": 38.5697,
+     "bw10_H": 44.6139,
+     "bw10_co": 40.5136,
+     "bw20_E": 69.8303,
+     "bw20_H": 61.7624,
+     "sll_E": -25.6025,
+     "sll_H": -40.3041,
+     "xpol_peak_db": -17.4975,
+     "ar3db_half_deg": 14.75,
+     "phase_centre_m": -0.006,
+     "phase_centre_lam": -0.2
+    },
+    "full": {
+     "directivity_dbi": 18.5434,
+     "hpbw_E": 20.1094,
+     "hpbw_H": 24.9006,
+     "hpbw_co": 22.1394,
+     "bw10_E": 34.9603,
+     "bw10_H": 44.3522,
+     "bw10_co": 38.8173,
+     "bw20_E": 46.659,
+     "bw20_H": 61.1887,
+     "sll_E": -19.8527,
+     "sll_H": -40.1725,
+     "xpol_peak_db": -17.9779,
+     "ar3db_half_deg": 14.75,
+     "phase_centre_m": 0.0004,
+     "phase_centre_lam": 0.0133
+    },
+    "mm": {
+     "directivity_dbi": 18.5548,
+     "hpbw_E": 20.2136,
+     "hpbw_H": 24.9423,
+     "hpbw_co": 22.2294,
+     "bw10_E": 35.0816,
+     "bw10_H": 44.3067,
+     "bw10_co": 38.9536,
+     "bw20_E": 46.3474,
+     "bw20_H": 60.2354,
+     "sll_E": -19.8593,
+     "sll_H": -25.9528,
+     "xpol_peak_db": -18.3998,
+     "ar3db_half_deg": 15.0,
+     "phase_centre_m": -0.0006,
+     "phase_centre_lam": -0.019,
+     "s11_db": -26.79,
+     "gain_ap_dbi": 18.476,
+     "tm11_te11": 0.1588,
+     "tm11_te11_phase_deg": -58.8
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D3l_f0.9",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 18.2,
+    "bw10_co": 42,
+    "phase_centre_lam_inside": 0.25
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 17.8229,
+     "hpbw_E": 24.438,
+     "hpbw_H": 24.893,
+     "hpbw_co": 24.5995,
+     "bw10_E": 44.5128,
+     "bw10_H": 44.3436,
+     "bw10_co": 43.8657,
+     "bw20_E": 63.4329,
+     "bw20_H": 61.2274,
+     "sll_E": -30.9812,
+     "sll_H": -40.0609,
+     "xpol_peak_db": -21.9542,
+     "ar3db_half_deg": 19.25,
+     "phase_centre_m": -0.00045,
+     "phase_centre_lam": -0.0151
+    },
+    "full": {
+     "directivity_dbi": 18.3093,
+     "hpbw_E": 22.1593,
+     "hpbw_H": 24.8338,
+     "hpbw_co": 23.3728,
+     "bw10_E": 39.2466,
+     "bw10_H": 44.1901,
+     "bw10_co": 41.347,
+     "bw20_E": 53.1559,
+     "bw20_H": 60.7312,
+     "sll_E": -29.8816,
+     "sll_H": -40.172,
+     "xpol_peak_db": -22.2683,
+     "ar3db_half_deg": 18.5,
+     "phase_centre_m": 0.00246,
+     "phase_centre_lam": 0.0822
+    },
+    "mm": {
+     "directivity_dbi": 18.2834,
+     "hpbw_E": 22.2483,
+     "hpbw_H": 24.9898,
+     "hpbw_co": 23.4987,
+     "bw10_E": 39.3612,
+     "bw10_H": 44.4342,
+     "bw10_co": 41.5883,
+     "bw20_E": 53.0739,
+     "bw20_H": 60.5941,
+     "sll_E": -29.8049,
+     "sll_H": -25.9822,
+     "xpol_peak_db": -22.8763,
+     "ar3db_half_deg": 19.0,
+     "phase_centre_m": 0.0019,
+     "phase_centre_lam": 0.065,
+     "s11_db": -27.15,
+     "gain_ap_dbi": 18.246,
+     "tm11_te11": 0.3111,
+     "tm11_te11_phase_deg": -18.2
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D3l_f1.0",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 17.9,
+    "bw10_co": 44,
+    "phase_centre_lam_inside": 0.7
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 17.3899,
+     "hpbw_E": 27.2812,
+     "hpbw_H": 24.7009,
+     "hpbw_co": 25.9033,
+     "bw10_E": 49.6162,
+     "bw10_H": 43.9138,
+     "bw10_co": 46.5658,
+     "bw20_E": 69.988,
+     "bw20_H": 60.3018,
+     "sll_E": -Infinity,
+     "sll_H": -24.6501,
+     "xpol_peak_db": -25.6055,
+     "ar3db_half_deg": 24.0,
+     "phase_centre_m": 0.01201,
+     "phase_centre_lam": 0.4007
+    },
+    "full": {
+     "directivity_dbi": 17.9993,
+     "hpbw_E": 24.1085,
+     "hpbw_H": 24.7018,
+     "hpbw_co": 24.3999,
+     "bw10_E": 43.1822,
+     "bw10_H": 43.8858,
+     "bw10_co": 43.5165,
+     "bw20_E": 59.3785,
+     "bw20_H": 60.0103,
+     "sll_E": -38.7155,
+     "sll_H": -24.9825,
+     "xpol_peak_db": -33.0075,
+     "ar3db_half_deg": 29.5,
+     "phase_centre_m": 0.01097,
+     "phase_centre_lam": 0.3659
+    },
+    "mm": {
+     "directivity_dbi": 17.9769,
+     "hpbw_E": 24.188,
+     "hpbw_H": 24.7776,
+     "hpbw_co": 24.4802,
+     "bw10_E": 43.3603,
+     "bw10_H": 43.9969,
+     "bw10_co": 43.6745,
+     "bw20_E": 59.7044,
+     "bw20_H": 59.9195,
+     "sll_E": -37.7152,
+     "sll_H": -25.3491,
+     "xpol_peak_db": -33.065,
+     "ar3db_half_deg": 30.75,
+     "phase_centre_m": 0.011,
+     "phase_centre_lam": 0.366,
+     "s11_db": -26.83,
+     "gain_ap_dbi": 17.962,
+     "tm11_te11": 0.458,
+     "tm11_te11_phase_deg": 8.7
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D4l_f0.8",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 20.8,
+    "bw10_co": 30,
+    "phase_centre_lam_inside": 1
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 20.6634,
+     "hpbw_E": 15.8136,
+     "hpbw_H": 19.132,
+     "hpbw_co": 17.2216,
+     "bw10_E": 27.7362,
+     "bw10_H": 34.3179,
+     "bw10_co": 30.2511,
+     "bw20_E": 38.0846,
+     "bw20_H": 52.2489,
+     "sll_E": -23.8799,
+     "sll_H": -34.8072,
+     "xpol_peak_db": -17.8565,
+     "ar3db_half_deg": 11.25,
+     "phase_centre_m": 0.00898,
+     "phase_centre_lam": 0.2994
+    },
+    "full": {
+     "directivity_dbi": 20.8992,
+     "hpbw_E": 15.0376,
+     "hpbw_H": 18.9842,
+     "hpbw_co": 16.693,
+     "bw10_E": 25.8228,
+     "bw10_H": 33.9887,
+     "bw10_co": 29.2139,
+     "bw20_E": 32.9297,
+     "bw20_H": 51.8322,
+     "sll_E": -21.2334,
+     "sll_H": -34.5634,
+     "xpol_peak_db": -18.1032,
+     "ar3db_half_deg": 11.25,
+     "phase_centre_m": 0.0261,
+     "phase_centre_lam": 0.8706
+    },
+    "mm": {
+     "directivity_dbi": 20.9329,
+     "hpbw_E": 15.1275,
+     "hpbw_H": 18.956,
+     "hpbw_co": 16.7479,
+     "bw10_E": 25.9623,
+     "bw10_H": 33.7588,
+     "bw10_co": 29.2653,
+     "bw20_E": 33.0588,
+     "bw20_H": 48.6726,
+     "sll_E": -20.6343,
+     "sll_H": -35.3069,
+     "xpol_peak_db": -18.5205,
+     "ar3db_half_deg": 11.5,
+     "phase_centre_m": 0.024,
+     "phase_centre_lam": 0.8,
+     "s11_db": -27.72,
+     "gain_ap_dbi": 20.872,
+     "tm11_te11": 0.0798,
+     "tm11_te11_phase_deg": 4.3
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D4l_f0.9",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 20.6,
+    "bw10_co": 32,
+    "phase_centre_lam_inside": 0.9
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 20.2325,
+     "hpbw_E": 18.1972,
+     "hpbw_H": 19.0222,
+     "hpbw_co": 18.5559,
+     "bw10_E": 32.599,
+     "bw10_H": 34.0742,
+     "bw10_co": 32.9418,
+     "bw20_E": 45.0175,
+     "bw20_H": 51.7783,
+     "sll_E": -29.3838,
+     "sll_H": -34.681,
+     "xpol_peak_db": -22.0978,
+     "ar3db_half_deg": 14.5,
+     "phase_centre_m": 0.01502,
+     "phase_centre_lam": 0.5009
+    },
+    "full": {
+     "directivity_dbi": 20.7116,
+     "hpbw_E": 16.473,
+     "hpbw_H": 18.9176,
+     "hpbw_co": 17.573,
+     "bw10_E": 28.8145,
+     "bw10_H": 33.798,
+     "bw10_co": 31.0115,
+     "bw20_E": 37.9227,
+     "bw20_H": 50.5469,
+     "sll_E": -28.248,
+     "sll_H": -34.7332,
+     "xpol_peak_db": -22.3542,
+     "ar3db_half_deg": 14.0,
+     "phase_centre_m": 0.02486,
+     "phase_centre_lam": 0.8291
+    },
+    "mm": {
+     "directivity_dbi": 20.6901,
+     "hpbw_E": 16.5459,
+     "hpbw_H": 19.0466,
+     "hpbw_co": 17.6736,
+     "bw10_E": 28.9402,
+     "bw10_H": 33.9598,
+     "bw10_co": 31.1969,
+     "bw20_E": 38.0799,
+     "bw20_H": 48.9655,
+     "sll_E": -27.9717,
+     "sll_H": -35.8284,
+     "xpol_peak_db": -22.7773,
+     "ar3db_half_deg": 14.25,
+     "phase_centre_m": 0.0234,
+     "phase_centre_lam": 0.779,
+     "s11_db": -27.22,
+     "gain_ap_dbi": 20.661,
+     "tm11_te11": 0.2839,
+     "tm11_te11_phase_deg": 3.0
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D4l_f1.0",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 20.2,
+    "bw10_co": 33,
+    "phase_centre_lam_inside": 1.2
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 19.6273,
+     "hpbw_E": 21.001,
+     "hpbw_H": 18.81,
+     "hpbw_co": 19.8229,
+     "bw10_E": 38.0792,
+     "bw10_H": 33.6056,
+     "bw10_co": 35.6872,
+     "bw20_E": 54.0988,
+     "bw20_H": 50.9806,
+     "sll_E": -61.3206,
+     "sll_H": -34.3576,
+     "xpol_peak_db": -24.6675,
+     "ar3db_half_deg": 17.75,
+     "phase_centre_m": 0.03279,
+     "phase_centre_lam": 1.0936
+    },
+    "full": {
+     "directivity_dbi": 20.3443,
+     "hpbw_E": 18.1002,
+     "hpbw_H": 18.7834,
+     "hpbw_co": 18.4342,
+     "bw10_E": 32.3597,
+     "bw10_H": 33.4741,
+     "bw10_co": 32.8999,
+     "bw20_E": 45.302,
+     "bw20_H": 49.3473,
+     "sll_E": -37.537,
+     "sll_H": -34.6654,
+     "xpol_peak_db": -31.791,
+     "ar3db_half_deg": 22.25,
+     "phase_centre_m": 0.03435,
+     "phase_centre_lam": 1.1459
+    },
+    "mm": {
+     "directivity_dbi": 20.3058,
+     "hpbw_E": 18.1844,
+     "hpbw_H": 18.8887,
+     "hpbw_co": 18.5299,
+     "bw10_E": 32.5406,
+     "bw10_H": 33.6646,
+     "bw10_co": 33.0951,
+     "bw20_E": 45.6588,
+     "bw20_H": 49.1714,
+     "sll_E": -36.6861,
+     "sll_H": -35.457,
+     "xpol_peak_db": -32.5077,
+     "ar3db_half_deg": 23.5,
+     "phase_centre_m": 0.0341,
+     "phase_centre_lam": 1.136,
+     "s11_db": -27.26,
+     "gain_ap_dbi": 20.295,
+     "tm11_te11": 0.4782,
+     "tm11_te11_phase_deg": 16.4
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D5l_f0.8",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 22.2,
+    "bw10_co": 25,
+    "phase_centre_lam_inside": 3.5
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 22.4109,
+     "hpbw_E": 12.597,
+     "hpbw_H": 15.6284,
+     "hpbw_co": 13.8735,
+     "bw10_E": 21.8511,
+     "bw10_H": 28.56,
+     "bw10_co": 24.5158,
+     "bw20_E": 28.4072,
+     "bw20_H": 48.6922,
+     "sll_E": -23.2488,
+     "sll_H": -41.2126,
+     "xpol_peak_db": -18.3061,
+     "ar3db_half_deg": 9.25,
+     "phase_centre_m": 0.05154,
+     "phase_centre_lam": 1.7191
+    },
+    "full": {
+     "directivity_dbi": 22.4864,
+     "hpbw_E": 12.166,
+     "hpbw_H": 15.4606,
+     "hpbw_co": 13.5496,
+     "bw10_E": 21.0441,
+     "bw10_H": 28.2239,
+     "bw10_co": 24.0613,
+     "bw20_E": 28.0178,
+     "bw20_H": 49.0923,
+     "sll_E": -20.4337,
+     "sll_H": -40.7752,
+     "xpol_peak_db": -18.6058,
+     "ar3db_half_deg": 9.25,
+     "phase_centre_m": 0.08315,
+     "phase_centre_lam": 2.7736
+    },
+    "mm": {
+     "directivity_dbi": 22.5518,
+     "hpbw_E": 12.2343,
+     "hpbw_H": 15.3674,
+     "hpbw_co": 13.5652,
+     "bw10_E": 21.1755,
+     "bw10_H": 27.7929,
+     "bw10_co": 24.0202,
+     "bw20_E": 28.3648,
+     "bw20_H": 47.1772,
+     "sll_E": -20.0831,
+     "sll_H": -32.0813,
+     "xpol_peak_db": -19.0561,
+     "ar3db_half_deg": 9.5,
+     "phase_centre_m": 0.0796,
+     "phase_centre_lam": 2.655,
+     "s11_db": -28.59,
+     "gain_ap_dbi": 22.501,
+     "tm11_te11": 0.1927,
+     "tm11_te11_phase_deg": 56.7
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D5l_f0.9",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 22.3,
+    "bw10_co": 26,
+    "phase_centre_lam_inside": 2.8
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 21.9783,
+     "hpbw_E": 14.483,
+     "hpbw_H": 15.5452,
+     "hpbw_co": 14.9605,
+     "bw10_E": 25.8094,
+     "bw10_H": 28.3555,
+     "bw10_co": 26.7457,
+     "bw20_E": 35.624,
+     "bw20_H": 48.3251,
+     "sll_E": -29.0817,
+     "sll_H": -41.1078,
+     "xpol_peak_db": -22.4595,
+     "ar3db_half_deg": 12.0,
+     "phase_centre_m": 0.04969,
+     "phase_centre_lam": 1.6576
+    },
+    "full": {
+     "directivity_dbi": 22.3555,
+     "hpbw_E": 13.3042,
+     "hpbw_H": 15.3992,
+     "hpbw_co": 14.2469,
+     "bw10_E": 23.4033,
+     "bw10_H": 27.9823,
+     "bw10_co": 25.4547,
+     "bw20_E": 31.9438,
+     "bw20_H": 48.1384,
+     "sll_E": -28.3707,
+     "sll_H": -41.0186,
+     "xpol_peak_db": -23.1032,
+     "ar3db_half_deg": 11.75,
+     "phase_centre_m": 0.07247,
+     "phase_centre_lam": 2.4172
+    },
+    "mm": {
+     "directivity_dbi": 22.3515,
+     "hpbw_E": 13.3819,
+     "hpbw_H": 15.4954,
+     "hpbw_co": 14.3355,
+     "bw10_E": 23.5534,
+     "bw10_H": 28.0186,
+     "bw10_co": 25.5902,
+     "bw20_E": 32.1635,
+     "bw20_H": 46.1075,
+     "sll_E": -28.4273,
+     "sll_H": -33.0903,
+     "xpol_peak_db": -23.4446,
+     "ar3db_half_deg": 12.0,
+     "phase_centre_m": 0.0687,
+     "phase_centre_lam": 2.291,
+     "s11_db": -27.74,
+     "gain_ap_dbi": 22.328,
+     "tm11_te11": 0.333,
+     "tm11_te11_phase_deg": 24.2
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D5l_f1.0",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 21.7,
+    "bw10_co": 28,
+    "phase_centre_lam_inside": 3.4
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 21.2478,
+     "hpbw_E": 17.174,
+     "hpbw_H": 15.3411,
+     "hpbw_co": 16.1874,
+     "bw10_E": 31.3163,
+     "bw10_H": 27.9107,
+     "bw10_co": 29.4926,
+     "bw20_E": 45.5888,
+     "bw20_H": 48.2991,
+     "sll_E": -63.2506,
+     "sll_H": -31.5336,
+     "xpol_peak_db": -24.2043,
+     "ar3db_half_deg": 14.25,
+     "phase_centre_m": 0.06814,
+     "phase_centre_lam": 2.2728
+    },
+    "full": {
+     "directivity_dbi": 21.986,
+     "hpbw_E": 14.6718,
+     "hpbw_H": 15.2682,
+     "hpbw_co": 14.9644,
+     "bw10_E": 26.538,
+     "bw10_H": 27.6222,
+     "bw10_co": 27.0659,
+     "bw20_E": 39.6211,
+     "bw20_H": 47.4672,
+     "sll_E": -37.8102,
+     "sll_H": -31.965,
+     "xpol_peak_db": -30.995,
+     "ar3db_half_deg": 19.0,
+     "phase_centre_m": 0.07779,
+     "phase_centre_lam": 2.5946
+    },
+    "mm": {
+     "directivity_dbi": 21.9409,
+     "hpbw_E": 14.7464,
+     "hpbw_H": 15.3859,
+     "hpbw_co": 15.0596,
+     "bw10_E": 26.7205,
+     "bw10_H": 27.8484,
+     "bw10_co": 27.2766,
+     "bw20_E": 39.7878,
+     "bw20_H": 46.8794,
+     "sll_E": -35.7078,
+     "sll_H": -32.935,
+     "xpol_peak_db": -31.5506,
+     "ar3db_half_deg": 20.0,
+     "phase_centre_m": 0.0767,
+     "phase_centre_lam": 2.557,
+     "s11_db": -27.39,
+     "gain_ap_dbi": 21.932,
+     "tm11_te11": 0.5256,
+     "tm11_te11_phase_deg": 24.0
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D6l_f0.8",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 23.1,
+    "bw10_co": 23,
+    "phase_centre_lam_inside": 7
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 23.6291,
+     "hpbw_E": 10.5376,
+     "hpbw_H": 13.3439,
+     "hpbw_co": 11.7089,
+     "bw10_E": 18.3836,
+     "bw10_H": 25.1996,
+     "bw10_co": 21.1154,
+     "bw20_E": 24.6875,
+     "bw20_H": 43.6858,
+     "sll_E": -22.9876,
+     "sll_H": -38.4525,
+     "xpol_peak_db": -18.7234,
+     "ar3db_half_deg": 8.0,
+     "phase_centre_m": 0.08994,
+     "phase_centre_lam": 3.0
+    },
+    "full": {
+     "directivity_dbi": 23.454,
+     "hpbw_E": 10.4772,
+     "hpbw_H": 13.1608,
+     "hpbw_co": 11.6189,
+     "bw10_E": 18.8735,
+     "bw10_H": 25.0094,
+     "bw10_co": 21.5602,
+     "bw20_E": 35.5527,
+     "bw20_H": 44.2127,
+     "sll_E": -22.5049,
+     "sll_H": -37.6733,
+     "xpol_peak_db": -19.6408,
+     "ar3db_half_deg": 8.25,
+     "phase_centre_m": 0.1826,
+     "phase_centre_lam": 6.0908
+    },
+    "mm": {
+     "directivity_dbi": 23.5274,
+     "hpbw_E": 10.5659,
+     "hpbw_H": 13.0637,
+     "hpbw_co": 11.642,
+     "bw10_E": 19.0634,
+     "bw10_H": 24.3954,
+     "bw10_co": 21.438,
+     "bw20_E": 36.251,
+     "bw20_H": 43.0341,
+     "sll_E": -22.2044,
+     "sll_H": -38.5503,
+     "xpol_peak_db": -19.9924,
+     "ar3db_half_deg": 8.5,
+     "phase_centre_m": 0.1765,
+     "phase_centre_lam": 5.889,
+     "s11_db": -30.55,
+     "gain_ap_dbi": 23.49,
+     "tm11_te11": 0.3836,
+     "tm11_te11_phase_deg": 64.1
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D6l_f0.9",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 23.1,
+    "bw10_co": 24,
+    "phase_centre_lam_inside": 6
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 23.2582,
+     "hpbw_E": 12.0766,
+     "hpbw_H": 13.289,
+     "hpbw_co": 12.6244,
+     "bw10_E": 21.641,
+     "bw10_H": 25.0015,
+     "bw10_co": 22.9799,
+     "bw20_E": 31.1363,
+     "bw20_H": 43.176,
+     "sll_E": -33.151,
+     "sll_H": -38.6122,
+     "xpol_peak_db": -22.8727,
+     "ar3db_half_deg": 10.5,
+     "phase_centre_m": 0.08994,
+     "phase_centre_lam": 3.0
+    },
+    "full": {
+     "directivity_dbi": 23.4603,
+     "hpbw_E": 11.3158,
+     "hpbw_H": 13.0837,
+     "hpbw_co": 12.1179,
+     "bw10_E": 20.5137,
+     "bw10_H": 24.5377,
+     "bw10_co": 22.3747,
+     "bw20_E": 34.0576,
+     "bw20_H": 43.2437,
+     "sll_E": -28.4568,
+     "sll_H": -38.3218,
+     "xpol_peak_db": -24.3775,
+     "ar3db_half_deg": 10.75,
+     "phase_centre_m": 0.15583,
+     "phase_centre_lam": 5.1979
+    },
+    "mm": {
+     "directivity_dbi": 23.4662,
+     "hpbw_E": 11.3996,
+     "hpbw_H": 13.1786,
+     "hpbw_co": 12.2074,
+     "bw10_E": 20.6962,
+     "bw10_H": 24.474,
+     "bw10_co": 22.4682,
+     "bw20_E": 34.204,
+     "bw20_H": 42.0712,
+     "sll_E": -28.3035,
+     "sll_H": -39.8261,
+     "xpol_peak_db": -24.2942,
+     "ar3db_half_deg": 10.75,
+     "phase_centre_m": 0.1484,
+     "phase_centre_lam": 4.951,
+     "s11_db": -30.69,
+     "gain_ap_dbi": 23.447,
+     "tm11_te11": 0.4424,
+     "tm11_te11_phase_deg": 40.9
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Wade2006",
+   "case": "D6l_f1.0",
+   "solver": "HFSS",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi": 22.3,
+    "bw10_co": 25,
+    "phase_centre_lam_inside": 6
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 22.4494,
+     "hpbw_E": 14.6533,
+     "hpbw_H": 13.1108,
+     "hpbw_co": 13.8234,
+     "bw10_E": 27.0183,
+     "bw10_H": 24.6291,
+     "bw10_co": 25.7061,
+     "bw20_E": 40.4558,
+     "bw20_H": 42.9775,
+     "sll_E": -60.9211,
+     "sll_H": -38.3003,
+     "xpol_peak_db": -23.8984,
+     "ar3db_half_deg": 12.0,
+     "phase_centre_m": 0.08994,
+     "phase_centre_lam": 3.0
+    },
+    "full": {
+     "directivity_dbi": 23.1358,
+     "hpbw_E": 12.4366,
+     "hpbw_H": 12.9309,
+     "hpbw_co": 12.6778,
+     "bw10_E": 23.4528,
+     "bw10_H": 24.0288,
+     "bw10_co": 23.7418,
+     "bw20_E": 37.3691,
+     "bw20_H": 42.5948,
+     "sll_E": -32.4009,
+     "sll_H": -38.4959,
+     "xpol_peak_db": -31.5891,
+     "ar3db_half_deg": 18.5,
+     "phase_centre_m": 0.15676,
+     "phase_centre_lam": 5.2291
+    },
+    "mm": {
+     "directivity_dbi": 23.072,
+     "hpbw_E": 12.5101,
+     "hpbw_H": 13.0671,
+     "hpbw_co": 12.78,
+     "bw10_E": 23.6774,
+     "bw10_H": 24.3244,
+     "bw10_co": 23.9966,
+     "bw20_E": 37.4405,
+     "bw20_H": 42.3734,
+     "sll_E": -31.9072,
+     "sll_H": -39.4753,
+     "xpol_peak_db": -32.0047,
+     "ar3db_half_deg": 19.0,
+     "phase_centre_m": 0.1545,
+     "phase_centre_lam": 5.154,
+     "s11_db": -30.31,
+     "gain_ap_dbi": 23.061,
+     "tm11_te11": 0.6068,
+     "tm11_te11_phase_deg": 35.5
+    }
+   },
+   "assumptions": [
+    "1.016-lambda guide 0.5 lambda long, pure TE11",
+    "flare length axial",
+    "PEC",
+    "phase centre over the -10 dB half-width (Wade's definition not stated)"
+   ]
+  },
+  {
+   "group": "Topal2026",
+   "case": "r10.25",
+   "solver": "HFSS / CST",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi_HFSS": 16.43,
+    "gain_dbi_CST": 14.8,
+    "hpbw_HFSS": 30.0,
+    "hpbw_CST": 29.6,
+    "ar3db_half_deg_HFSS": 18.0
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 16.3895,
+     "hpbw_E": 24.5084,
+     "hpbw_H": 30.1138,
+     "hpbw_co": 26.9194,
+     "bw10_E": 44.7796,
+     "bw10_H": 54.5275,
+     "bw10_co": 48.954,
+     "bw20_E": 103.2613,
+     "bw20_H": 81.6387,
+     "sll_E": -28.4087,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -18.5223,
+     "ar3db_half_deg": 18.25,
+     "phase_centre_m": 0.02514,
+     "phase_centre_lam": 0.8385
+    },
+    "full": {
+     "directivity_dbi": 16.3247,
+     "hpbw_E": 24.5572,
+     "hpbw_H": 30.1094,
+     "hpbw_co": 26.9484,
+     "bw10_E": 45.2,
+     "bw10_H": 54.6198,
+     "bw10_co": 49.1991,
+     "bw20_E": 104.0868,
+     "bw20_H": 83.6488,
+     "sll_E": -28.1446,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -18.4895,
+     "ar3db_half_deg": 18.25,
+     "phase_centre_m": 0.02645,
+     "phase_centre_lam": 0.8821
+    },
+    "mm": {
+     "directivity_dbi": 16.2731,
+     "hpbw_E": 25.4058,
+     "hpbw_H": 30.2821,
+     "hpbw_co": 27.5308,
+     "bw10_E": 47.387,
+     "bw10_H": 54.6652,
+     "bw10_co": 50.1982,
+     "bw20_E": 103.631,
+     "bw20_H": 78.6069,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -18.7732,
+     "ar3db_half_deg": 18.75,
+     "phase_centre_m": 0.0242,
+     "phase_centre_lam": 0.807,
+     "s11_db": -21.96,
+     "gain_ap_dbi": 16.111,
+     "tm11_te11": 0.4193,
+     "tm11_te11_phase_deg": 77.1
+    }
+   },
+   "assumptions": [
+    "feed r = 10.25 mm (BY89 inner), 22.5 deg cone, axial length 63.9 mm",
+    "20 mm feed guide, pure TE11 (CP = two TE11 in quadrature)",
+    "PEC, no flange",
+    "HPBW plane not stated: compared with the co-pol (CP) HPBW"
+   ]
+  },
+  {
+   "group": "Topal2026",
+   "case": "l60",
+   "solver": "HFSS / CST",
+   "freq_GHz": 10,
+   "ref": {
+    "gain_dbi_HFSS": 16.43,
+    "gain_dbi_CST": 14.8,
+    "hpbw_HFSS": 30.0,
+    "hpbw_CST": 29.6,
+    "ar3db_half_deg_HFSS": 18.0
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 16.3921,
+     "hpbw_E": 24.5057,
+     "hpbw_H": 30.113,
+     "hpbw_co": 26.9174,
+     "bw10_E": 44.7616,
+     "bw10_H": 54.5222,
+     "bw10_co": 48.9427,
+     "bw20_E": 103.2361,
+     "bw20_H": 81.5704,
+     "sll_E": -28.4215,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -18.5234,
+     "ar3db_half_deg": 18.25,
+     "phase_centre_m": 0.02509,
+     "phase_centre_lam": 0.8371
+    },
+    "full": {
+     "directivity_dbi": 16.3278,
+     "hpbw_E": 24.5542,
+     "hpbw_H": 30.1086,
+     "hpbw_co": 26.9462,
+     "bw10_E": 45.1775,
+     "bw10_H": 54.6135,
+     "bw10_co": 49.1854,
+     "bw20_E": 104.0569,
+     "bw20_H": 83.5494,
+     "sll_E": -28.159,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -18.4909,
+     "ar3db_half_deg": 18.25,
+     "phase_centre_m": 0.0264,
+     "phase_centre_lam": 0.8805
+    },
+    "mm": {
+     "directivity_dbi": 16.2792,
+     "hpbw_E": 25.3214,
+     "hpbw_H": 30.2779,
+     "hpbw_co": 27.4768,
+     "bw10_E": 47.1812,
+     "bw10_H": 54.6483,
+     "bw10_co": 50.0722,
+     "bw20_E": 103.9238,
+     "bw20_H": 78.4965,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -18.6408,
+     "ar3db_half_deg": 18.75,
+     "phase_centre_m": 0.0242,
+     "phase_centre_lam": 0.807,
+     "s11_db": -31.64,
+     "gain_ap_dbi": 16.114,
+     "tm11_te11": 0.4182,
+     "tm11_te11_phase_deg": 78.1
+    }
+   },
+   "assumptions": [
+    "feed r = 11.9 mm, stated axial length 60 mm",
+    "20 mm feed guide, pure TE11 (CP = two TE11 in quadrature)",
+    "PEC, no flange",
+    "HPBW plane not stated: compared with the co-pol (CP) HPBW"
+   ]
+  },
+  {
+   "group": "ANSYS_Potter",
+   "case": "13 dBi",
+   "solver": "HFSS",
+   "freq_GHz": 31,
+   "ref": {
+    "gain_dbi_target": 13,
+    "bw10_co": 79.2,
+    "xpol_db": -38
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 13.3688,
+     "hpbw_E": 38.9644,
+     "hpbw_H": 43.8218,
+     "hpbw_co": 41.2139,
+     "bw10_E": 70.7089,
+     "bw10_H": 80.8447,
+     "bw10_co": 75.5172,
+     "bw20_E": 97.9126,
+     "bw20_H": 115.7256,
+     "sll_E": -34.7231,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -26.229,
+     "ar3db_half_deg": 39.5,
+     "phase_centre_m": 4e-05,
+     "phase_centre_lam": 0.0039
+    },
+    "full": {
+     "directivity_dbi": 13.0874,
+     "hpbw_E": 40.4267,
+     "hpbw_H": 43.7467,
+     "hpbw_co": 41.9484,
+     "bw10_E": 75.5171,
+     "bw10_H": 80.6939,
+     "bw10_co": 77.4468,
+     "bw20_E": 119.1767,
+     "bw20_H": 115.4882,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -23.3484,
+     "ar3db_half_deg": 35.5,
+     "phase_centre_m": -0.00123,
+     "phase_centre_lam": -0.1271
+    },
+    "mm": {
+     "directivity_dbi": 13.0916,
+     "hpbw_E": 40.4332,
+     "hpbw_H": 43.7204,
+     "hpbw_co": 41.9417,
+     "bw10_E": 75.5037,
+     "bw10_H": 80.6262,
+     "bw10_co": 77.4236,
+     "bw20_E": 119.0334,
+     "bw20_H": 115.3226,
+     "sll_E": -Infinity,
+     "sll_H": -Infinity,
+     "xpol_peak_db": -23.4529,
+     "ar3db_half_deg": 35.5,
+     "phase_centre_m": -0.0012,
+     "phase_centre_lam": -0.124,
+     "s11_db": -29.51,
+     "gain_ap_dbi": 13.001,
+     "tm11_te11": 0.3332,
+     "tm11_te11_phase_deg": -39.4
+    }
+   },
+   "assumptions": [
+    "lambda_c = c/31 GHz",
+    "rX = radius at the end of section X, hX its axial length",
+    "B is a taper rA->rB, the step rB->rC at the B/C interface, C a cylinder",
+    "PEC",
+    "legacy: TM11 in phase at the aperture (no phasing model)"
+   ]
+  },
+  {
+   "group": "ANSYS_Potter",
+   "case": "15 dBi",
+   "solver": "HFSS",
+   "freq_GHz": 31,
+   "ref": {
+    "gain_dbi_target": 15,
+    "bw10_co": 60.2,
+    "xpol_db": -36
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 15.2759,
+     "hpbw_E": 31.328,
+     "hpbw_H": 35.695,
+     "hpbw_co": 33.3313,
+     "bw10_E": 55.7099,
+     "bw10_H": 64.3739,
+     "bw10_co": 59.7994,
+     "bw20_E": 74.5427,
+     "bw20_H": 88.0374,
+     "sll_E": -28.1775,
+     "sll_H": -30.7366,
+     "xpol_peak_db": -24.9148,
+     "ar3db_half_deg": 29.5,
+     "phase_centre_m": 0.00015,
+     "phase_centre_lam": 0.0155
+    },
+    "full": {
+     "directivity_dbi": 15.1316,
+     "hpbw_E": 32.3745,
+     "hpbw_H": 35.6647,
+     "hpbw_co": 33.9177,
+     "bw10_E": 58.0846,
+     "bw10_H": 64.3191,
+     "bw10_co": 61.0641,
+     "bw20_E": 79.4295,
+     "bw20_H": 87.9697,
+     "sll_E": -29.9534,
+     "sll_H": -30.835,
+     "xpol_peak_db": -27.1209,
+     "ar3db_half_deg": 33.25,
+     "phase_centre_m": 0.0007,
+     "phase_centre_lam": 0.0725
+    },
+    "mm": {
+     "directivity_dbi": 15.4248,
+     "hpbw_E": 32.2282,
+     "hpbw_H": 33.5241,
+     "hpbw_co": 32.8525,
+     "bw10_E": 57.7302,
+     "bw10_H": 59.5528,
+     "bw10_co": 58.5515,
+     "bw20_E": 78.6282,
+     "bw20_H": 79.4347,
+     "sll_E": -29.6429,
+     "sll_H": -23.9265,
+     "xpol_peak_db": -29.8253,
+     "ar3db_half_deg": 34.75,
+     "phase_centre_m": 0.0002,
+     "phase_centre_lam": 0.023,
+     "s11_db": -27.8,
+     "gain_ap_dbi": 15.338,
+     "tm11_te11": 0.2795,
+     "tm11_te11_phase_deg": 15.6
+    }
+   },
+   "assumptions": [
+    "lambda_c = c/31 GHz",
+    "rX = radius at the end of section X, hX its axial length",
+    "B is a taper rA->rB, the step rB->rC at the B/C interface, C a cylinder",
+    "PEC",
+    "legacy: TM11 in phase at the aperture (no phasing model)"
+   ]
+  },
+  {
+   "group": "ANSYS_Potter",
+   "case": "20 dBi",
+   "solver": "HFSS",
+   "freq_GHz": 31,
+   "ref": {
+    "gain_dbi_target": 20,
+    "bw10_co": 33.6,
+    "xpol_db": -37.5
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 20.7226,
+     "hpbw_E": 16.5454,
+     "hpbw_H": 18.8732,
+     "hpbw_co": 17.6106,
+     "bw10_E": 29.1556,
+     "bw10_H": 33.216,
+     "bw10_co": 31.0755,
+     "bw20_E": 42.0227,
+     "bw20_H": 44.7472,
+     "sll_E": -28.575,
+     "sll_H": -24.5283,
+     "xpol_peak_db": -23.9233,
+     "ar3db_half_deg": 14.75,
+     "phase_centre_m": 0.01084,
+     "phase_centre_lam": 1.1208
+    },
+    "full": {
+     "directivity_dbi": 20.6519,
+     "hpbw_E": 17.0116,
+     "hpbw_H": 19.0126,
+     "hpbw_co": 17.9226,
+     "bw10_E": 29.9234,
+     "bw10_H": 33.5115,
+     "bw10_co": 31.4723,
+     "bw20_E": 40.1151,
+     "bw20_H": 45.2902,
+     "sll_E": -28.9047,
+     "sll_H": -24.8566,
+     "xpol_peak_db": -22.6264,
+     "ar3db_half_deg": 14.25,
+     "phase_centre_m": 0.00119,
+     "phase_centre_lam": 0.1236
+    },
+    "mm": {
+     "directivity_dbi": 20.7198,
+     "hpbw_E": 17.2428,
+     "hpbw_H": 18.7954,
+     "hpbw_co": 17.9761,
+     "bw10_E": 30.122,
+     "bw10_H": 32.9016,
+     "bw10_co": 31.4475,
+     "bw20_E": 39.7673,
+     "bw20_H": 43.2036,
+     "sll_E": -24.0137,
+     "sll_H": -26.5599,
+     "xpol_peak_db": -27.1582,
+     "ar3db_half_deg": 17.0,
+     "phase_centre_m": -0.0037,
+     "phase_centre_lam": -0.383,
+     "s11_db": -23.49,
+     "gain_ap_dbi": 20.702,
+     "tm11_te11": 0.3202,
+     "tm11_te11_phase_deg": -18.0
+    }
+   },
+   "assumptions": [
+    "lambda_c = c/31 GHz",
+    "rX = radius at the end of section X, hX its axial length",
+    "B is a taper rA->rB, the step rB->rC at the B/C interface, C a cylinder",
+    "PEC",
+    "legacy: TM11 in phase at the aperture (no phasing model)"
+   ]
+  },
+  {
+   "group": "Pereira2022",
+   "case": "conical 5.8 GHz",
+   "solver": "CST",
+   "freq_GHz": 5.8,
+   "ref": {
+    "gain_dbi_CST": 19.0
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 19.8359,
+     "hpbw_E": 15.173,
+     "hpbw_H": 17.911,
+     "hpbw_co": 16.3643,
+     "bw10_E": 41.4951,
+     "bw10_H": 33.2011,
+     "bw10_co": 32.9697,
+     "bw20_E": 61.9433,
+     "bw20_H": 61.8857,
+     "sll_E": -19.586,
+     "sll_H": -40.0969,
+     "xpol_peak_db": -17.6846,
+     "ar3db_half_deg": 10.5,
+     "phase_centre_m": 0.15507,
+     "phase_centre_lam": 3.0
+    },
+    "full": {
+     "directivity_dbi": 19.6852,
+     "hpbw_E": 15.2712,
+     "hpbw_H": 17.9299,
+     "hpbw_co": 16.4283,
+     "bw10_E": 43.0722,
+     "bw10_H": 33.4955,
+     "bw10_co": 34.0252,
+     "bw20_E": 80.5162,
+     "bw20_H": 62.8593,
+     "sll_E": -19.2481,
+     "sll_H": -39.8405,
+     "xpol_peak_db": -17.5915,
+     "ar3db_half_deg": 10.5,
+     "phase_centre_m": 0.22591,
+     "phase_centre_lam": 4.3705
+    },
+    "mm": {
+     "directivity_dbi": 19.8089,
+     "hpbw_E": 15.4236,
+     "hpbw_H": 18.0623,
+     "hpbw_co": 16.5728,
+     "bw10_E": 41.5365,
+     "bw10_H": 33.4244,
+     "bw10_co": 33.2099,
+     "bw20_E": 62.0991,
+     "bw20_H": 61.4218,
+     "sll_E": -20.8751,
+     "sll_H": -42.6846,
+     "xpol_peak_db": -17.7526,
+     "ar3db_half_deg": 10.75,
+     "phase_centre_m": 0.2081,
+     "phase_centre_lam": 4.027,
+     "s11_db": -22.44,
+     "gain_ap_dbi": 19.738,
+     "tm11_te11": 0.6857,
+     "tm11_te11_phase_deg": 77.4
+    }
+   },
+   "assumptions": [
+    "Rh = apex slant (sqrt(Rh^2 - a^2) = Lh exactly)",
+    "feed guide radius 17.7 mm (not given: the package's f/fc = 1.17 guide), length lw = 52.24 mm",
+    "PEC"
+   ]
+  },
+  {
+   "group": "Cheng2016",
+   "case": "conical 8.5 GHz",
+   "solver": "FEKO MLFMM (+ measured HPBW)",
+   "freq_GHz": 8.5,
+   "ref": {
+    "gain_dbi": 24.19,
+    "hpbw_E": 9.1,
+    "hpbw_H": 10.6,
+    "sll_E": -19.3,
+    "sll_H": -38.7,
+    "meas_hpbw_E": 9.1,
+    "meas_hpbw_H": 10.4
+   },
+   "models": {
+    "legacy": {
+     "directivity_dbi": 24.294,
+     "hpbw_E": 9.1044,
+     "hpbw_H": 10.7936,
+     "hpbw_co": 9.8384,
+     "bw10_E": 24.5664,
+     "bw10_H": 19.8264,
+     "bw10_co": 19.5374,
+     "bw20_E": 36.2599,
+     "bw20_H": 36.3091,
+     "sll_E": -19.1767,
+     "sll_H": -37.3757,
+     "xpol_peak_db": -17.616,
+     "ar3db_half_deg": 6.5,
+     "phase_centre_m": 0.10581,
+     "phase_centre_lam": 3.0
+    },
+    "full": {
+     "directivity_dbi": 24.2472,
+     "hpbw_E": 9.1221,
+     "hpbw_H": 10.7973,
+     "hpbw_co": 9.8503,
+     "bw10_E": 24.909,
+     "bw10_H": 19.8791,
+     "bw10_co": 19.7172,
+     "bw20_E": 36.6074,
+     "bw20_H": 36.4861,
+     "sll_E": -19.0728,
+     "sll_H": -37.2949,
+     "xpol_peak_db": -17.5876,
+     "ar3db_half_deg": 6.5,
+     "phase_centre_m": 0.41373,
+     "phase_centre_lam": 11.7306
+    },
+    "mm": {
+     "directivity_dbi": 24.3258,
+     "hpbw_E": 9.2238,
+     "hpbw_H": 10.8676,
+     "hpbw_co": 9.9438,
+     "bw10_E": 23.4602,
+     "bw10_H": 19.9856,
+     "bw10_co": 19.5749,
+     "bw20_E": 36.0771,
+     "bw20_H": 36.2085,
+     "sll_E": -19.7002,
+     "sll_H": -37.9916,
+     "xpol_peak_db": -18.0915,
+     "ar3db_half_deg": 6.5,
+     "phase_centre_m": 0.3921,
+     "phase_centre_lam": 11.118,
+     "s11_db": -37.97,
+     "gain_ap_dbi": 24.284,
+     "tm11_te11": 0.6613,
+     "tm11_te11_phase_deg": 77.0
+    }
+   },
+   "assumptions": [
+    "30 mm r = 14 mm feed guide, pure TE11 (FEKO initial design: waveguide port)",
+    "PEC, thin wall",
+    "E/H labels per the note (E = 9.1 deg / -19.3 dB)"
+   ]
+  },
+  {
+   "group": "Reitzig1968",
+   "case": "step b/a = 0.77, 8.2 GHz",
+   "solver": "analytic + measured",
+   "freq_GHz": 8.2,
+   "ref": {
+    "tm11_te11_needed": 0.38,
+    "beat_length_mm_measured": 73.0
+   },
+   "models": {
+    "legacy": {
+     "tm11_te11": 0.42
+    },
+    "mm": {
+     "tm11_te11": 0.375,
+     "s11_db": -23.08
+    },
+    "beat": {
+     "beat_length_mm": 69.68
+    }
+   },
+   "assumptions": [
+    "step only (the horn-reflector is not reproducible)",
+    "ratio taken 1 lambda after the step"
+   ]
+  },
+  {
+   "group": "DeMiguel2019",
+   "case": "A=0, 10 GHz",
+   "solver": "CST FEM",
+   "freq_GHz": 10.0,
+   "ref": {
+    "rl_db": -24,
+    "sll_db": -12.4,
+    "xpol_db": -17.1
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 20.4889,
+     "hpbw_E": 15.3275,
+     "hpbw_H": 18.6699,
+     "hpbw_co": 16.772,
+     "bw10_E": 28.0085,
+     "bw10_H": 33.2364,
+     "bw10_co": 30.2067,
+     "bw20_E": 59.2926,
+     "bw20_H": 49.4162,
+     "sll_E": -23.6778,
+     "sll_H": -34.6176,
+     "xpol_peak_db": -18.4346,
+     "ar3db_half_deg": 11.25,
+     "phase_centre_m": 0.0699,
+     "phase_centre_lam": 2.333,
+     "s11_db": -20.65,
+     "gain_ap_dbi": 20.425,
+     "tm11_te11": 0.4269,
+     "tm11_te11_phase_deg": 79.7
+    },
+    "legacy": {
+     "directivity_dbi": 20.5126,
+     "hpbw_E": 15.1058,
+     "hpbw_H": 18.5854,
+     "hpbw_co": 16.6005,
+     "bw10_E": 27.5076,
+     "bw10_H": 33.1143,
+     "bw10_co": 29.8911,
+     "bw20_E": 59.1865,
+     "bw20_H": 50.6836,
+     "sll_E": -22.7995,
+     "sll_H": -33.6685,
+     "xpol_peak_db": -18.1703,
+     "ar3db_half_deg": 11.0,
+     "phase_centre_m": 0.07224,
+     "phase_centre_lam": 2.4096
+    },
+    "full": {
+     "directivity_dbi": 20.4859,
+     "hpbw_E": 15.1178,
+     "hpbw_H": 18.5865,
+     "hpbw_co": 16.6083,
+     "bw10_E": 27.6215,
+     "bw10_H": 33.1428,
+     "bw10_co": 29.957,
+     "bw20_E": 59.3177,
+     "bw20_H": 51.6101,
+     "sll_E": -22.7395,
+     "sll_H": -33.595,
+     "xpol_peak_db": -18.1554,
+     "ar3db_half_deg": 11.0,
+     "phase_centre_m": 0.07341,
+     "phase_centre_lam": 2.4487
+    }
+   },
+   "assumptions": [
+    "20 mm r = 10 mm feed guide, pure TE11 (TM11 propagates there at 20 GHz but is not excited)",
+    "PEC, thin wall, no flange; SLL = worst first sidelobe of E/H; XP = peak 45-deg cross-pol",
+    "mode-matching RL is the throat/flare reflection only (matched mouth)"
+   ]
+  },
+  {
+   "group": "DeMiguel2019",
+   "case": "A=0, 15 GHz",
+   "solver": "CST FEM",
+   "freq_GHz": 15.0,
+   "ref": {
+    "rl_db": -38,
+    "sll_db": -19.0,
+    "xpol_db": -17.4
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 22.9422,
+     "hpbw_E": 10.9604,
+     "hpbw_H": 12.6866,
+     "hpbw_co": 11.7187,
+     "bw10_E": 27.8209,
+     "bw10_H": 23.3713,
+     "bw10_co": 23.294,
+     "bw20_E": 41.6669,
+     "bw20_H": 42.4316,
+     "sll_E": -20.1561,
+     "sll_H": -38.585,
+     "xpol_peak_db": -18.4479,
+     "ar3db_half_deg": 7.75,
+     "phase_centre_m": 0.1606,
+     "phase_centre_lam": 8.038,
+     "s11_db": -51.96,
+     "gain_ap_dbi": 22.899,
+     "tm11_te11": 0.6793,
+     "tm11_te11_phase_deg": 74.0
+    },
+    "legacy": {
+     "directivity_dbi": 22.9923,
+     "hpbw_E": 10.5996,
+     "hpbw_H": 12.5815,
+     "hpbw_co": 11.4619,
+     "bw10_E": 28.365,
+     "bw10_H": 23.1017,
+     "bw10_co": 22.6656,
+     "bw20_E": 42.1744,
+     "bw20_H": 42.4075,
+     "sll_E": -19.3761,
+     "sll_H": -37.8352,
+     "xpol_peak_db": -17.6489,
+     "ar3db_half_deg": 7.5,
+     "phase_centre_m": 0.05996,
+     "phase_centre_lam": 3.0
+    },
+    "full": {
+     "directivity_dbi": 22.93,
+     "hpbw_E": 10.6267,
+     "hpbw_H": 12.5869,
+     "hpbw_co": 11.4802,
+     "bw10_E": 28.9459,
+     "bw10_H": 23.1821,
+     "bw10_co": 22.9295,
+     "bw20_E": 42.5981,
+     "bw20_H": 42.6872,
+     "sll_E": -19.2367,
+     "sll_H": -37.7298,
+     "xpol_peak_db": -17.6109,
+     "ar3db_half_deg": 7.5,
+     "phase_centre_m": 0.17032,
+     "phase_centre_lam": 8.5221
+    }
+   },
+   "assumptions": [
+    "20 mm r = 10 mm feed guide, pure TE11 (TM11 propagates there at 20 GHz but is not excited)",
+    "PEC, thin wall, no flange; SLL = worst first sidelobe of E/H; XP = peak 45-deg cross-pol",
+    "mode-matching RL is the throat/flare reflection only (matched mouth)"
+   ]
+  },
+  {
+   "group": "DeMiguel2019",
+   "case": "A=0, 20 GHz",
+   "solver": "CST FEM",
+   "freq_GHz": 20.0,
+   "ref": {
+    "rl_db": -31.5,
+    "sll_db": -14.7,
+    "xpol_db": -18.4
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 24.4174,
+     "hpbw_E": 8.0623,
+     "hpbw_H": 9.7236,
+     "hpbw_co": 8.7675,
+     "bw10_E": 24.6859,
+     "bw10_H": 19.1525,
+     "bw10_co": 21.2569,
+     "bw20_E": 43.6159,
+     "bw20_H": 34.1492,
+     "sll_E": -15.6121,
+     "sll_H": -34.9417,
+     "xpol_peak_db": -16.0925,
+     "ar3db_half_deg": 5.25,
+     "phase_centre_m": 0.257,
+     "phase_centre_lam": 17.145,
+     "s11_db": -43.31,
+     "gain_ap_dbi": 24.374,
+     "tm11_te11": 0.8361,
+     "tm11_te11_phase_deg": 83.7
+    },
+    "legacy": {
+     "directivity_dbi": 23.9868,
+     "hpbw_E": 8.8928,
+     "hpbw_H": 9.7043,
+     "hpbw_co": 9.2132,
+     "bw10_E": 25.4565,
+     "bw10_H": 19.7604,
+     "bw10_co": 23.2636,
+     "bw20_E": 43.3724,
+     "bw20_H": 34.9814,
+     "sll_E": -15.5156,
+     "sll_H": -33.5103,
+     "xpol_peak_db": -16.9737,
+     "ar3db_half_deg": 5.5,
+     "phase_centre_m": 0.04497,
+     "phase_centre_lam": 3.0
+    },
+    "full": {
+     "directivity_dbi": 23.8681,
+     "hpbw_E": 8.9787,
+     "hpbw_H": 9.7202,
+     "hpbw_co": 9.2608,
+     "bw10_E": 25.6916,
+     "bw10_H": 20.0865,
+     "bw10_co": 23.6578,
+     "bw20_E": 43.5538,
+     "bw20_H": 35.3112,
+     "sll_E": -15.2597,
+     "sll_H": -33.2856,
+     "xpol_peak_db": -16.8982,
+     "ar3db_half_deg": 5.5,
+     "phase_centre_m": 0.22927,
+     "phase_centre_lam": 15.2951
+    }
+   },
+   "assumptions": [
+    "20 mm r = 10 mm feed guide, pure TE11 (TM11 propagates there at 20 GHz but is not excited)",
+    "PEC, thin wall, no flange; SLL = worst first sidelobe of E/H; XP = peak 45-deg cross-pol",
+    "mode-matching RL is the throat/flare reflection only (matched mouth)"
+   ]
+  },
+  {
+   "group": "DeMiguel2019",
+   "case": "A=0.3, 10 GHz",
+   "solver": "CST FEM",
+   "freq_GHz": 10.0,
+   "ref": {
+    "rl_db": -26,
+    "sll_db": -12.1,
+    "xpol_db": -17.5
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 20.5265,
+     "hpbw_E": 14.9699,
+     "hpbw_H": 18.0973,
+     "hpbw_co": 16.3211,
+     "bw10_E": 27.8791,
+     "bw10_H": 31.9815,
+     "bw10_co": 29.4116,
+     "bw20_E": 59.5068,
+     "bw20_H": 47.9592,
+     "sll_E": -12.1067,
+     "sll_H": -33.4449,
+     "xpol_peak_db": -17.8602,
+     "ar3db_half_deg": 10.75,
+     "phase_centre_m": 0.0773,
+     "phase_centre_lam": 2.578,
+     "s11_db": -22.58,
+     "gain_ap_dbi": 20.441,
+     "tm11_te11": 0.4879,
+     "tm11_te11_phase_deg": 87.4
+    }
+   },
+   "assumptions": [
+    "20 mm r = 10 mm feed guide, pure TE11 (TM11 propagates there at 20 GHz but is not excited)",
+    "PEC, thin wall, no flange; SLL = worst first sidelobe of E/H; XP = peak 45-deg cross-pol",
+    "mode-matching RL is the throat/flare reflection only (matched mouth)"
+   ]
+  },
+  {
+   "group": "DeMiguel2019",
+   "case": "A=0.3, 15 GHz",
+   "solver": "CST FEM",
+   "freq_GHz": 15.0,
+   "ref": {
+    "rl_db": -36,
+    "sll_db": -17.2,
+    "xpol_db": -17.4
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 22.7705,
+     "hpbw_E": 10.7912,
+     "hpbw_H": 12.0974,
+     "hpbw_co": 11.362,
+     "bw10_E": 31.0003,
+     "bw10_H": 22.3251,
+     "bw10_co": 24.2347,
+     "bw20_E": 42.2729,
+     "bw20_H": 43.6387,
+     "sll_E": -18.6994,
+     "sll_H": -27.8895,
+     "xpol_peak_db": -18.0229,
+     "ar3db_half_deg": 7.5,
+     "phase_centre_m": 0.1903,
+     "phase_centre_lam": 9.522,
+     "s11_db": -54.74,
+     "gain_ap_dbi": 22.714,
+     "tm11_te11": 0.7876,
+     "tm11_te11_phase_deg": 78.8
+    }
+   },
+   "assumptions": [
+    "20 mm r = 10 mm feed guide, pure TE11 (TM11 propagates there at 20 GHz but is not excited)",
+    "PEC, thin wall, no flange; SLL = worst first sidelobe of E/H; XP = peak 45-deg cross-pol",
+    "mode-matching RL is the throat/flare reflection only (matched mouth)"
+   ]
+  },
+  {
+   "group": "DeMiguel2019",
+   "case": "A=0.3, 20 GHz",
+   "solver": "CST FEM",
+   "freq_GHz": 20.0,
+   "ref": {
+    "rl_db": -31,
+    "sll_db": -14.2,
+    "xpol_db": -18.4
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 23.9693,
+     "hpbw_E": 8.7076,
+     "hpbw_H": 9.4556,
+     "hpbw_co": 9.0218,
+     "bw10_E": 25.04,
+     "bw10_H": 21.8509,
+     "bw10_co": 24.0375,
+     "bw20_E": 43.1449,
+     "bw20_H": 35.6335,
+     "sll_E": -15.6779,
+     "sll_H": -32.7188,
+     "xpol_peak_db": -18.5065,
+     "ar3db_half_deg": 6.0,
+     "phase_centre_m": 0.2297,
+     "phase_centre_lam": 15.325,
+     "s11_db": -44.97,
+     "gain_ap_dbi": 23.925,
+     "tm11_te11": 0.9634,
+     "tm11_te11_phase_deg": 74.7
+    }
+   },
+   "assumptions": [
+    "20 mm r = 10 mm feed guide, pure TE11 (TM11 propagates there at 20 GHz but is not excited)",
+    "PEC, thin wall, no flange; SLL = worst first sidelobe of E/H; XP = peak 45-deg cross-pol",
+    "mode-matching RL is the throat/flare reflection only (matched mouth)"
+   ]
+  },
+  {
+   "group": "DeMiguel2019",
+   "case": "A=0.5, 10 GHz",
+   "solver": "CST FEM",
+   "freq_GHz": 10.0,
+   "ref": {
+    "rl_db": -25,
+    "sll_db": -11.4,
+    "xpol_db": -17.6
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 20.5413,
+     "hpbw_E": 14.8209,
+     "hpbw_H": 17.7403,
+     "hpbw_co": 16.089,
+     "bw10_E": 28.0179,
+     "bw10_H": 31.2201,
+     "bw10_co": 29.0135,
+     "bw20_E": 59.28,
+     "bw20_H": 58.1314,
+     "sll_E": -11.5534,
+     "sll_H": -19.6348,
+     "xpol_peak_db": -17.766,
+     "ar3db_half_deg": 10.75,
+     "phase_centre_m": 0.083,
+     "phase_centre_lam": 2.767,
+     "s11_db": -24.47,
+     "gain_ap_dbi": 20.44,
+     "tm11_te11": 0.524,
+     "tm11_te11_phase_deg": 89.9
+    }
+   },
+   "assumptions": [
+    "20 mm r = 10 mm feed guide, pure TE11 (TM11 propagates there at 20 GHz but is not excited)",
+    "PEC, thin wall, no flange; SLL = worst first sidelobe of E/H; XP = peak 45-deg cross-pol",
+    "mode-matching RL is the throat/flare reflection only (matched mouth)"
+   ]
+  },
+  {
+   "group": "DeMiguel2019",
+   "case": "A=0.5, 15 GHz",
+   "solver": "CST FEM",
+   "freq_GHz": 15.0,
+   "ref": {
+    "rl_db": -33.5,
+    "sll_db": -16.1,
+    "xpol_db": -16.2
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 22.6275,
+     "hpbw_E": 10.826,
+     "hpbw_H": 11.7746,
+     "hpbw_co": 11.2318,
+     "bw10_E": 31.6367,
+     "bw10_H": 21.8764,
+     "bw10_co": 26.0144,
+     "bw20_E": 56.5342,
+     "bw20_H": 44.0446,
+     "sll_E": -17.7726,
+     "sll_H": -26.7498,
+     "xpol_peak_db": -18.2008,
+     "ar3db_half_deg": 7.5,
+     "phase_centre_m": 0.2028,
+     "phase_centre_lam": 10.145,
+     "s11_db": -55.77,
+     "gain_ap_dbi": 22.562,
+     "tm11_te11": 0.8518,
+     "tm11_te11_phase_deg": 78.9
+    }
+   },
+   "assumptions": [
+    "20 mm r = 10 mm feed guide, pure TE11 (TM11 propagates there at 20 GHz but is not excited)",
+    "PEC, thin wall, no flange; SLL = worst first sidelobe of E/H; XP = peak 45-deg cross-pol",
+    "mode-matching RL is the throat/flare reflection only (matched mouth)"
+   ]
+  },
+  {
+   "group": "DeMiguel2019",
+   "case": "A=0.5, 20 GHz",
+   "solver": "CST FEM",
+   "freq_GHz": 20.0,
+   "ref": {
+    "rl_db": -35.7,
+    "sll_db": -12.1,
+    "xpol_db": -18.6
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 23.4051,
+     "hpbw_E": 9.5205,
+     "hpbw_H": 9.2774,
+     "hpbw_co": 9.3022,
+     "bw10_E": 25.7508,
+     "bw10_H": 25.2771,
+     "bw10_co": 25.5522,
+     "bw20_E": 43.2251,
+     "bw20_H": 36.9879,
+     "sll_E": -14.8747,
+     "sll_H": -30.7728,
+     "xpol_peak_db": -19.6533,
+     "ar3db_half_deg": 6.5,
+     "phase_centre_m": 0.212,
+     "phase_centre_lam": 14.142,
+     "s11_db": -48.93,
+     "gain_ap_dbi": 23.358,
+     "tm11_te11": 1.0984,
+     "tm11_te11_phase_deg": 69.6
+    }
+   },
+   "assumptions": [
+    "20 mm r = 10 mm feed guide, pure TE11 (TM11 propagates there at 20 GHz but is not excited)",
+    "PEC, thin wall, no flange; SLL = worst first sidelobe of E/H; XP = peak 45-deg cross-pol",
+    "mode-matching RL is the throat/flare reflection only (matched mouth)"
+   ]
+  },
+  {
+   "group": "DeMiguel2019",
+   "case": "A=1, 10 GHz",
+   "solver": "CST FEM",
+   "freq_GHz": 10.0,
+   "ref": {
+    "rl_db": -27.5,
+    "sll_db": -9.1,
+    "xpol_db": -15.5
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 20.4097,
+     "hpbw_E": 14.6069,
+     "hpbw_H": 16.8984,
+     "hpbw_co": 15.6074,
+     "bw10_E": 32.9346,
+     "bw10_H": 29.4755,
+     "bw10_co": 28.4209,
+     "bw20_E": 58.7409,
+     "bw20_H": 63.2864,
+     "sll_E": -10.0068,
+     "sll_H": -17.6418,
+     "xpol_peak_db": -17.3308,
+     "ar3db_half_deg": 10.25,
+     "phase_centre_m": 0.0979,
+     "phase_centre_lam": 3.264,
+     "s11_db": -31.93,
+     "gain_ap_dbi": 20.259,
+     "tm11_te11": 0.6476,
+     "tm11_te11_phase_deg": 92.9
+    }
+   },
+   "assumptions": [
+    "20 mm r = 10 mm feed guide, pure TE11 (TM11 propagates there at 20 GHz but is not excited)",
+    "PEC, thin wall, no flange; SLL = worst first sidelobe of E/H; XP = peak 45-deg cross-pol",
+    "mode-matching RL is the throat/flare reflection only (matched mouth)"
+   ]
+  },
+  {
+   "group": "DeMiguel2019",
+   "case": "A=1, 15 GHz",
+   "solver": "CST FEM",
+   "freq_GHz": 15.0,
+   "ref": {
+    "rl_db": -33.5,
+    "sll_db": -4.2,
+    "xpol_db": -15.1
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 21.9725,
+     "hpbw_E": 11.2009,
+     "hpbw_H": 11.0172,
+     "hpbw_co": 11.0095,
+     "bw10_E": 32.7776,
+     "bw10_H": 21.2689,
+     "bw10_co": 31.2813,
+     "bw20_E": 57.6468,
+     "bw20_H": 44.256,
+     "sll_E": -15.2393,
+     "sll_H": -23.3707,
+     "xpol_peak_db": -17.842,
+     "ar3db_half_deg": 7.25,
+     "phase_centre_m": 0.1932,
+     "phase_centre_lam": 9.669,
+     "s11_db": -67.86,
+     "gain_ap_dbi": 21.868,
+     "tm11_te11": 1.0694,
+     "tm11_te11_phase_deg": 77.7
+    }
+   },
+   "assumptions": [
+    "20 mm r = 10 mm feed guide, pure TE11 (TM11 propagates there at 20 GHz but is not excited)",
+    "PEC, thin wall, no flange; SLL = worst first sidelobe of E/H; XP = peak 45-deg cross-pol",
+    "mode-matching RL is the throat/flare reflection only (matched mouth)"
+   ]
+  },
+  {
+   "group": "DeMiguel2019",
+   "case": "A=1, 20 GHz",
+   "solver": "CST FEM",
+   "freq_GHz": 20.0,
+   "ref": {
+    "rl_db": -31,
+    "sll_db": -8.9,
+    "xpol_db": -18.9
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 21.4643,
+     "hpbw_E": 19.2573,
+     "hpbw_H": 8.9496,
+     "hpbw_co": 11.2412,
+     "bw10_E": 27.7326,
+     "bw10_H": 28.6893,
+     "bw10_co": 28.0954,
+     "bw20_E": 44.2334,
+     "bw20_H": 46.7793,
+     "sll_E": -10.4539,
+     "sll_H": -16.3832,
+     "xpol_peak_db": -18.3132,
+     "ar3db_half_deg": 6.5,
+     "phase_centre_m": 0.1872,
+     "phase_centre_lam": 12.49,
+     "s11_db": -70.64,
+     "gain_ap_dbi": 21.391,
+     "tm11_te11": 1.5146,
+     "tm11_te11_phase_deg": 60.9
+    }
+   },
+   "assumptions": [
+    "20 mm r = 10 mm feed guide, pure TE11 (TM11 propagates there at 20 GHz but is not excited)",
+    "PEC, thin wall, no flange; SLL = worst first sidelobe of E/H; XP = peak 45-deg cross-pol",
+    "mode-matching RL is the throat/flare reflection only (matched mouth)"
+   ]
+  },
+  {
+   "group": "Zeng2010",
+   "case": "33 GHz, pchip",
+   "solver": "mode matching (James) + measured",
+   "freq_GHz": 33,
+   "ref": {
+    "directivity_dbi": 21.3,
+    "xpol_db_max": -30.0,
+    "rl_db_max": -28.0,
+    "fwhm_approx": 14.0
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 21.5115,
+     "hpbw_E": 14.6893,
+     "hpbw_H": 14.1232,
+     "hpbw_co": 14.3913,
+     "bw10_E": 28.926,
+     "bw10_H": 26.2466,
+     "bw10_co": 27.5304,
+     "bw20_E": 49.2182,
+     "bw20_H": 53.3665,
+     "sll_E": -22.8938,
+     "sll_H": -24.4989,
+     "xpol_peak_db": -30.3416,
+     "ar3db_half_deg": 23.25,
+     "phase_centre_m": 0.0428,
+     "phase_centre_lam": 4.713,
+     "s11_db": -27.23,
+     "gain_ap_dbi": 21.483,
+     "tm11_te11": 0.6347,
+     "tm11_te11_phase_deg": 49.6
+    }
+   },
+   "assumptions": [
+    "20-point spline of the 560-point as-built profile, pchip interpolation",
+    "5 mm r = 3.334 mm feed guide, TE11, PEC, no flange",
+    "staircase lambda_c/20 as the paper"
+   ]
+  },
+  {
+   "group": "Zeng2010",
+   "case": "33 GHz, natural",
+   "solver": "mode matching (James) + measured",
+   "freq_GHz": 33,
+   "ref": {
+    "directivity_dbi": 21.3,
+    "xpol_db_max": -30.0,
+    "rl_db_max": -28.0,
+    "fwhm_approx": 14.0
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 21.4731,
+     "hpbw_E": 14.688,
+     "hpbw_H": 14.1552,
+     "hpbw_co": 14.4085,
+     "bw10_E": 29.0135,
+     "bw10_H": 26.3836,
+     "bw10_co": 27.643,
+     "bw20_E": 49.9247,
+     "bw20_H": 53.4532,
+     "sll_E": -22.8061,
+     "sll_H": -24.3894,
+     "xpol_peak_db": -31.2247,
+     "ar3db_half_deg": 24.0,
+     "phase_centre_m": 0.0431,
+     "phase_centre_lam": 4.741,
+     "s11_db": -27.21,
+     "gain_ap_dbi": 21.447,
+     "tm11_te11": 0.6369,
+     "tm11_te11_phase_deg": 49.8
+    }
+   },
+   "assumptions": [
+    "20-point spline of the 560-point as-built profile, natural interpolation",
+    "5 mm r = 3.334 mm feed guide, TE11, PEC, no flange",
+    "staircase lambda_c/20 as the paper"
+   ]
+  },
+  {
+   "group": "Zeng2010",
+   "case": "39 GHz, pchip",
+   "solver": "mode matching (James) + measured",
+   "freq_GHz": 39,
+   "ref": {
+    "directivity_dbi": 22.0,
+    "xpol_db_max": -30.0,
+    "rl_db_max": -28.0,
+    "fwhm_approx": 14.0
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 22.6853,
+     "hpbw_E": 12.9921,
+     "hpbw_H": 14.0263,
+     "hpbw_co": 13.4863,
+     "bw10_E": 24.1508,
+     "bw10_H": 26.1228,
+     "bw10_co": 25.1318,
+     "bw20_E": 38.6919,
+     "bw20_H": 42.3782,
+     "sll_E": -32.9709,
+     "sll_H": -28.729,
+     "xpol_peak_db": -31.4297,
+     "ar3db_half_deg": 19.5,
+     "phase_centre_m": 0.0301,
+     "phase_centre_lam": 3.922,
+     "s11_db": -39.81,
+     "gain_ap_dbi": 22.672,
+     "tm11_te11": 0.5643,
+     "tm11_te11_phase_deg": 27.7
+    }
+   },
+   "assumptions": [
+    "20-point spline of the 560-point as-built profile, pchip interpolation",
+    "5 mm r = 3.334 mm feed guide, TE11, PEC, no flange",
+    "staircase lambda_c/20 as the paper"
+   ]
+  },
+  {
+   "group": "Zeng2010",
+   "case": "39 GHz, natural",
+   "solver": "mode matching (James) + measured",
+   "freq_GHz": 39,
+   "ref": {
+    "directivity_dbi": 22.0,
+    "xpol_db_max": -30.0,
+    "rl_db_max": -28.0,
+    "fwhm_approx": 14.0
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 22.6566,
+     "hpbw_E": 13.0416,
+     "hpbw_H": 14.0974,
+     "hpbw_co": 13.5463,
+     "bw10_E": 24.2745,
+     "bw10_H": 26.2537,
+     "bw10_co": 25.26,
+     "bw20_E": 38.2275,
+     "bw20_H": 42.1267,
+     "sll_E": -32.9069,
+     "sll_H": -28.1329,
+     "xpol_peak_db": -31.3901,
+     "ar3db_half_deg": 19.0,
+     "phase_centre_m": 0.0299,
+     "phase_centre_lam": 3.887,
+     "s11_db": -40.03,
+     "gain_ap_dbi": 22.644,
+     "tm11_te11": 0.5688,
+     "tm11_te11_phase_deg": 27.2
+    }
+   },
+   "assumptions": [
+    "20-point spline of the 560-point as-built profile, natural interpolation",
+    "5 mm r = 3.334 mm feed guide, TE11, PEC, no flange",
+    "staircase lambda_c/20 as the paper"
+   ]
+  },
+  {
+   "group": "Zeng2010",
+   "case": "45 GHz, pchip",
+   "solver": "mode matching (James) + measured",
+   "freq_GHz": 45,
+   "ref": {
+    "directivity_dbi": 24.2,
+    "xpol_db_max": -30.0,
+    "rl_db_max": -28.0,
+    "fwhm_approx": 14.0
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 24.758,
+     "hpbw_E": 10.2941,
+     "hpbw_H": 11.091,
+     "hpbw_co": 10.67,
+     "bw10_E": 18.273,
+     "bw10_H": 19.9516,
+     "bw10_co": 19.0584,
+     "bw20_E": 29.1537,
+     "bw20_H": 35.6613,
+     "sll_E": -24.2952,
+     "sll_H": -29.2271,
+     "xpol_peak_db": -28.2471,
+     "ar3db_half_deg": 11.25,
+     "phase_centre_m": 0.028,
+     "phase_centre_lam": 4.202,
+     "s11_db": -44.78,
+     "gain_ap_dbi": 24.739,
+     "tm11_te11": 0.3999,
+     "tm11_te11_phase_deg": 23.0
+    }
+   },
+   "assumptions": [
+    "20-point spline of the 560-point as-built profile, pchip interpolation",
+    "5 mm r = 3.334 mm feed guide, TE11, PEC, no flange",
+    "staircase lambda_c/20 as the paper"
+   ]
+  },
+  {
+   "group": "Zeng2010",
+   "case": "45 GHz, natural",
+   "solver": "mode matching (James) + measured",
+   "freq_GHz": 45,
+   "ref": {
+    "directivity_dbi": 24.2,
+    "xpol_db_max": -30.0,
+    "rl_db_max": -28.0,
+    "fwhm_approx": 14.0
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 24.7515,
+     "hpbw_E": 10.3011,
+     "hpbw_H": 11.0579,
+     "hpbw_co": 10.6595,
+     "bw10_E": 18.3247,
+     "bw10_H": 19.8845,
+     "bw10_co": 19.0608,
+     "bw20_E": 29.9063,
+     "bw20_H": 35.7175,
+     "sll_E": -23.9746,
+     "sll_H": -29.0037,
+     "xpol_peak_db": -28.8092,
+     "ar3db_half_deg": 12.25,
+     "phase_centre_m": 0.0286,
+     "phase_centre_lam": 4.293,
+     "s11_db": -43.28,
+     "gain_ap_dbi": 24.73,
+     "tm11_te11": 0.4073,
+     "tm11_te11_phase_deg": 24.0
+    }
+   },
+   "assumptions": [
+    "20-point spline of the 560-point as-built profile, natural interpolation",
+    "5 mm r = 3.334 mm feed guide, TE11, PEC, no flange",
+    "staircase lambda_c/20 as the paper"
+   ]
+  },
+  {
+   "group": "Leech2011",
+   "case": "210 GHz",
+   "solver": "mode matching + HFSS + measured",
+   "freq_GHz": 210,
+   "ref": {
+    "fwhm_deg": null,
+    "xpol_db_max": -27.0,
+    "sll_db_max": -25.0
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 22.0156,
+     "hpbw_E": 14.4257,
+     "hpbw_H": 15.166,
+     "hpbw_co": 14.7813,
+     "bw10_E": 27.1996,
+     "bw10_H": 27.2581,
+     "bw10_co": 27.1713,
+     "bw20_E": 42.8799,
+     "bw20_H": 41.8725,
+     "sll_E": -29.7274,
+     "sll_H": -35.9297,
+     "xpol_peak_db": -29.6134,
+     "ar3db_half_deg": 21.5,
+     "phase_centre_m": 0.004,
+     "phase_centre_lam": 2.795,
+     "s11_db": -36.99,
+     "gain_ap_dbi": 22.0,
+     "tm11_te11": 0.5822,
+     "tm11_te11_phase_deg": 32.0
+    }
+   },
+   "assumptions": [
+    "section lengths axial",
+    "0.5 mm R0 feed guide, TE11, PEC"
+   ]
+  },
+  {
+   "group": "Leech2011",
+   "case": "230 GHz",
+   "solver": "mode matching + HFSS + measured",
+   "freq_GHz": 230,
+   "ref": {
+    "fwhm_deg": 14.7,
+    "xpol_db_max": -27.0,
+    "sll_db_max": -25.0
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 22.6492,
+     "hpbw_E": 14.0705,
+     "hpbw_H": 14.6445,
+     "hpbw_co": 14.3473,
+     "bw10_E": 25.001,
+     "bw10_H": 26.0568,
+     "bw10_co": 25.5069,
+     "bw20_E": 33.8332,
+     "bw20_H": 35.4235,
+     "sll_E": -37.0872,
+     "sll_H": -37.8599,
+     "xpol_peak_db": -32.3529,
+     "ar3db_half_deg": 18.0,
+     "phase_centre_m": 0.0005,
+     "phase_centre_lam": 0.387,
+     "s11_db": -33.55,
+     "gain_ap_dbi": 22.647,
+     "tm11_te11": 0.574,
+     "tm11_te11_phase_deg": -1.0
+    }
+   },
+   "assumptions": [
+    "section lengths axial",
+    "0.5 mm R0 feed guide, TE11, PEC"
+   ]
+  },
+  {
+   "group": "Leech2011",
+   "case": "250 GHz",
+   "solver": "mode matching + HFSS + measured",
+   "freq_GHz": 250,
+   "ref": {
+    "fwhm_deg": null,
+    "xpol_db_max": -27.0,
+    "sll_db_max": -25.0
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 23.9164,
+     "hpbw_E": 11.9772,
+     "hpbw_H": 12.5514,
+     "hpbw_co": 12.2437,
+     "bw10_E": 21.7291,
+     "bw10_H": 22.1141,
+     "bw10_co": 21.8303,
+     "bw20_E": 31.4705,
+     "bw20_H": 29.7696,
+     "sll_E": -29.6332,
+     "sll_H": -32.8515,
+     "xpol_peak_db": -26.3393,
+     "ar3db_half_deg": 11.5,
+     "phase_centre_m": -0.0024,
+     "phase_centre_lam": -2.0,
+     "s11_db": -34.25,
+     "gain_ap_dbi": 23.902,
+     "tm11_te11": 0.5206,
+     "tm11_te11_phase_deg": -28.2
+    }
+   },
+   "assumptions": [
+    "section lengths axial",
+    "0.5 mm R0 feed guide, TE11, PEC"
+   ]
+  },
+  {
+   "group": "Yamasaki2021",
+   "case": "230 GHz, depth const",
+   "solver": "CHAMP (MM) + measured",
+   "freq_GHz": 230,
+   "ref": {
+    "hpbw_V": 12.4,
+    "hpbw_H": 12.6,
+    "xpol_db": -38,
+    "meas_hpbw_V": 12.0,
+    "meas_hpbw_H": 12.2,
+    "meas_xpol_db": -30,
+    "published_hpbw_V": 6.2,
+    "published_hpbw_H": 6.3
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 23.9485,
+     "hpbw_E": 11.9822,
+     "hpbw_H": 12.4885,
+     "hpbw_co": 12.2259,
+     "bw10_E": 21.1773,
+     "bw10_H": 22.0659,
+     "bw10_co": 21.6115,
+     "bw20_E": 30.2816,
+     "bw20_H": 30.7684,
+     "sll_E": -33.5756,
+     "sll_H": -36.0274,
+     "xpol_peak_db": -33.3764,
+     "ar3db_half_deg": 23.25,
+     "phase_centre_m": 0.0037,
+     "phase_centre_lam": 2.809,
+     "s11_db": -37.84,
+     "gain_ap_dbi": 23.946,
+     "tm11_te11": 0.4801,
+     "tm11_te11_phase_deg": 23.5
+    }
+   },
+   "assumptions": [
+    "flare depth profile not published: const (0.396 mm)",
+    "w = groove width, pitch = groove + tooth, depth radial from the tooth-tip cone",
+    "V/H taken as E/H",
+    "published 'HPBW' read as a half-width (compared x2): the paper's own aperture beam radius 2.57 mm gives a Gaussian FWHM of 10.9 deg at 230 GHz, so a 6.2 deg full width is not possible"
+   ]
+  },
+  {
+   "group": "Yamasaki2021",
+   "case": "230 GHz, depth taper",
+   "solver": "CHAMP (MM) + measured",
+   "freq_GHz": 230,
+   "ref": {
+    "hpbw_V": 12.4,
+    "hpbw_H": 12.6,
+    "xpol_db": -38,
+    "meas_hpbw_V": 12.0,
+    "meas_hpbw_H": 12.2,
+    "meas_xpol_db": -30,
+    "published_hpbw_V": 6.2,
+    "published_hpbw_H": 6.3
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 23.7612,
+     "hpbw_E": 12.4289,
+     "hpbw_H": 12.6795,
+     "hpbw_co": 12.5532,
+     "bw10_E": 21.8477,
+     "bw10_H": 22.4527,
+     "bw10_co": 22.1435,
+     "bw20_E": 29.8045,
+     "bw20_H": 31.3102,
+     "sll_E": -38.0311,
+     "sll_H": -36.2705,
+     "xpol_peak_db": -38.3363,
+     "ar3db_half_deg": 26.25,
+     "phase_centre_m": 0.0032,
+     "phase_centre_lam": 2.417,
+     "s11_db": -37.61,
+     "gain_ap_dbi": 23.76,
+     "tm11_te11": 0.5187,
+     "tm11_te11_phase_deg": 15.9
+    }
+   },
+   "assumptions": [
+    "flare depth profile not published: taper (0.396 mm -> 0.26 mm linear)",
+    "w = groove width, pitch = groove + tooth, depth radial from the tooth-tip cone",
+    "V/H taken as E/H",
+    "published 'HPBW' read as a half-width (compared x2): the paper's own aperture beam radius 2.57 mm gives a Gaussian FWHM of 10.9 deg at 230 GHz, so a 6.2 deg full width is not possible"
+   ]
+  },
+  {
+   "group": "Yamasaki2021",
+   "case": "285 GHz, depth const",
+   "solver": "CHAMP (MM) + measured",
+   "freq_GHz": 285,
+   "ref": {
+    "hpbw_V": 10.0,
+    "hpbw_H": 10.2,
+    "xpol_db": -43,
+    "meas_hpbw_V": 10.0,
+    "meas_hpbw_H": 10.0,
+    "meas_xpol_db": -28,
+    "published_hpbw_V": 5.0,
+    "published_hpbw_H": 5.1
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 25.7219,
+     "hpbw_E": 9.7744,
+     "hpbw_H": 9.9755,
+     "hpbw_co": 9.8731,
+     "bw10_E": 17.3787,
+     "bw10_H": 17.7315,
+     "bw10_co": 17.5543,
+     "bw20_E": 25.6769,
+     "bw20_H": 27.4445,
+     "sll_E": -32.8986,
+     "sll_H": -32.9325,
+     "xpol_peak_db": -40.8335,
+     "ar3db_half_deg": 17.5,
+     "phase_centre_m": 0.0057,
+     "phase_centre_lam": 5.385,
+     "s11_db": -29.62,
+     "gain_ap_dbi": 25.719,
+     "tm11_te11": 0.5143,
+     "tm11_te11_phase_deg": 25.1
+    }
+   },
+   "assumptions": [
+    "flare depth profile not published: const (0.396 mm)",
+    "w = groove width, pitch = groove + tooth, depth radial from the tooth-tip cone",
+    "V/H taken as E/H",
+    "published 'HPBW' read as a half-width (compared x2): the paper's own aperture beam radius 2.57 mm gives a Gaussian FWHM of 10.9 deg at 230 GHz, so a 6.2 deg full width is not possible"
+   ]
+  },
+  {
+   "group": "Yamasaki2021",
+   "case": "285 GHz, depth taper",
+   "solver": "CHAMP (MM) + measured",
+   "freq_GHz": 285,
+   "ref": {
+    "hpbw_V": 10.0,
+    "hpbw_H": 10.2,
+    "xpol_db": -43,
+    "meas_hpbw_V": 10.0,
+    "meas_hpbw_H": 10.0,
+    "meas_xpol_db": -28,
+    "published_hpbw_V": 5.0,
+    "published_hpbw_H": 5.1
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 25.6004,
+     "hpbw_E": 10.0161,
+     "hpbw_H": 10.0302,
+     "hpbw_co": 10.0232,
+     "bw10_E": 17.8031,
+     "bw10_H": 17.83,
+     "bw10_co": 17.8165,
+     "bw20_E": 26.2845,
+     "bw20_H": 27.5935,
+     "sll_E": -32.436,
+     "sll_H": -34.8586,
+     "xpol_peak_db": -44.0307,
+     "ar3db_half_deg": 18.75,
+     "phase_centre_m": 0.0054,
+     "phase_centre_lam": 5.091,
+     "s11_db": -31.16,
+     "gain_ap_dbi": 25.599,
+     "tm11_te11": 0.5475,
+     "tm11_te11_phase_deg": 22.4
+    }
+   },
+   "assumptions": [
+    "flare depth profile not published: taper (0.396 mm -> 0.26 mm linear)",
+    "w = groove width, pitch = groove + tooth, depth radial from the tooth-tip cone",
+    "V/H taken as E/H",
+    "published 'HPBW' read as a half-width (compared x2): the paper's own aperture beam radius 2.57 mm gives a Gaussian FWHM of 10.9 deg at 230 GHz, so a 6.2 deg full width is not possible"
+   ]
+  },
+  {
+   "group": "Yamasaki2021",
+   "case": "345 GHz, depth const",
+   "solver": "CHAMP (MM) + measured",
+   "freq_GHz": 345,
+   "ref": {
+    "hpbw_V": 8.2,
+    "hpbw_H": 8.6,
+    "xpol_db": -33,
+    "meas_hpbw_V": 8.2,
+    "meas_hpbw_H": 8.6,
+    "meas_xpol_db": -28,
+    "published_hpbw_V": 4.1,
+    "published_hpbw_H": 4.3
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 27.0614,
+     "hpbw_E": 8.6102,
+     "hpbw_H": 8.1085,
+     "hpbw_co": 8.3449,
+     "bw10_E": 15.4123,
+     "bw10_H": 14.6512,
+     "bw10_co": 14.9706,
+     "bw20_E": 21.8467,
+     "bw20_H": 26.5558,
+     "sll_E": -41.7643,
+     "sll_H": -30.3206,
+     "xpol_peak_db": -25.0512,
+     "ar3db_half_deg": 7.75,
+     "phase_centre_m": 0.007,
+     "phase_centre_lam": 8.045,
+     "s11_db": -26.46,
+     "gain_ap_dbi": 27.059,
+     "tm11_te11": 0.6264,
+     "tm11_te11_phase_deg": 13.5
+    }
+   },
+   "assumptions": [
+    "flare depth profile not published: const (0.396 mm)",
+    "w = groove width, pitch = groove + tooth, depth radial from the tooth-tip cone",
+    "V/H taken as E/H",
+    "published 'HPBW' read as a half-width (compared x2): the paper's own aperture beam radius 2.57 mm gives a Gaussian FWHM of 10.9 deg at 230 GHz, so a 6.2 deg full width is not possible"
+   ]
+  },
+  {
+   "group": "Yamasaki2021",
+   "case": "345 GHz, depth taper",
+   "solver": "CHAMP (MM) + measured",
+   "freq_GHz": 345,
+   "ref": {
+    "hpbw_V": 8.2,
+    "hpbw_H": 8.6,
+    "xpol_db": -33,
+    "meas_hpbw_V": 8.2,
+    "meas_hpbw_H": 8.6,
+    "meas_xpol_db": -28,
+    "published_hpbw_V": 4.1,
+    "published_hpbw_H": 4.3
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 26.8639,
+     "hpbw_E": 9.0115,
+     "hpbw_H": 7.9098,
+     "hpbw_co": 8.4105,
+     "bw10_E": 16.2833,
+     "bw10_H": 14.2244,
+     "bw10_co": 15.1611,
+     "bw20_E": 24.0117,
+     "bw20_H": 27.3743,
+     "sll_E": -45.0551,
+     "sll_H": -28.9527,
+     "xpol_peak_db": -22.3549,
+     "ar3db_half_deg": 7.0,
+     "phase_centre_m": 0.0079,
+     "phase_centre_lam": 9.039,
+     "s11_db": -26.82,
+     "gain_ap_dbi": 26.862,
+     "tm11_te11": 0.7154,
+     "tm11_te11_phase_deg": 15.7
+    }
+   },
+   "assumptions": [
+    "flare depth profile not published: taper (0.396 mm -> 0.26 mm linear)",
+    "w = groove width, pitch = groove + tooth, depth radial from the tooth-tip cone",
+    "V/H taken as E/H",
+    "published 'HPBW' read as a half-width (compared x2): the paper's own aperture beam radius 2.57 mm gives a Gaussian FWHM of 10.9 deg at 230 GHz, so a 6.2 deg full width is not possible"
+   ]
+  },
+  {
+   "group": "Lambert1990",
+   "case": "8 GHz",
+   "solver": "BOR-MoM (8 GHz) + measured",
+   "freq_GHz": 8,
+   "ref": {
+    "bw20_mom": 36.0,
+    "bw20_meas": 40.0,
+    "phase_centre_m_inside": 0.11588749999999999
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 22.4392,
+     "hpbw_E": 14.8168,
+     "hpbw_H": 14.1512,
+     "hpbw_co": 14.4753,
+     "bw10_E": 26.5673,
+     "bw10_H": 25.1841,
+     "bw10_co": 25.8617,
+     "bw20_E": 38.1265,
+     "bw20_H": 36.2628,
+     "sll_E": -32.7519,
+     "sll_H": -34.2709,
+     "xpol_peak_db": -33.7695,
+     "ar3db_half_deg": 27.0,
+     "phase_centre_m": 0.0838,
+     "phase_centre_lam": 2.235,
+     "s11_db": -23.93,
+     "gain_ap_dbi": 22.438,
+     "tm11_te11": 0.6227,
+     "tm11_te11_phase_deg": 18.7
+    }
+   },
+   "assumptions": [
+    "overall length inferred from the cone (22.55 in, 114 slots)",
+    "throat depth linear 0.590 -> 0.307 in over slots 1-21",
+    "0.5 in feed guide, TE11, PEC",
+    "measured phase centre frequency unstated: compared at every frequency"
+   ]
+  },
+  {
+   "group": "Lambert1990",
+   "case": "10 GHz",
+   "solver": "BOR-MoM (8 GHz) + measured",
+   "freq_GHz": 10,
+   "ref": {
+    "bw20_mom": null,
+    "bw20_meas": null,
+    "phase_centre_m_inside": 0.11588749999999999
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 24.4379,
+     "hpbw_E": 11.5362,
+     "hpbw_H": 11.1602,
+     "hpbw_co": 11.3433,
+     "bw10_E": 20.6656,
+     "bw10_H": 19.9251,
+     "bw10_co": 20.2899,
+     "bw20_E": 32.1057,
+     "bw20_H": 33.6827,
+     "sll_E": -33.7206,
+     "sll_H": -31.9553,
+     "xpol_peak_db": -35.8409,
+     "ar3db_half_deg": 44.5,
+     "phase_centre_m": 0.135,
+     "phase_centre_lam": 4.503,
+     "s11_db": -35.35,
+     "gain_ap_dbi": 24.436,
+     "tm11_te11": 0.5928,
+     "tm11_te11_phase_deg": 23.2
+    }
+   },
+   "assumptions": [
+    "overall length inferred from the cone (22.55 in, 114 slots)",
+    "throat depth linear 0.590 -> 0.307 in over slots 1-21",
+    "0.5 in feed guide, TE11, PEC",
+    "measured phase centre frequency unstated: compared at every frequency"
+   ]
+  },
+  {
+   "group": "Lambert1990",
+   "case": "12 GHz",
+   "solver": "BOR-MoM (8 GHz) + measured",
+   "freq_GHz": 12,
+   "ref": {
+    "bw20_mom": null,
+    "bw20_meas": null,
+    "phase_centre_m_inside": 0.11588749999999999
+   },
+   "models": {
+    "mm": {
+     "directivity_dbi": 25.3388,
+     "hpbw_E": 10.0029,
+     "hpbw_H": 8.2606,
+     "hpbw_co": 8.9746,
+     "bw10_E": 22.6535,
+     "bw10_H": 14.2503,
+     "bw10_co": 16.6185,
+     "bw20_E": 35.7485,
+     "bw20_H": 33.312,
+     "sll_E": -36.6906,
+     "sll_H": -15.6112,
+     "xpol_peak_db": -17.5298,
+     "ar3db_half_deg": 6.0,
+     "phase_centre_m": 0.2886,
+     "phase_centre_lam": 11.552,
+     "s11_db": -44.79,
+     "gain_ap_dbi": 25.336,
+     "tm11_te11": 0.8759,
+     "tm11_te11_phase_deg": 47.9
+    }
+   },
+   "assumptions": [
+    "overall length inferred from the cone (22.55 in, 114 slots)",
+    "throat depth linear 0.590 -> 0.307 in over slots 1-21",
+    "0.5 in feed guide, TE11, PEC",
+    "measured phase centre frequency unstated: compared at every frequency"
+   ]
+  }
+ ],
+ "summary": {
+  "Wade gain dB [legacy]": {
+   "n": 39,
+   "mean": 0.013,
+   "rms": 0.394,
+   "max_abs": 1.266
+  },
+  "Wade -10dB width deg [legacy]": {
+   "n": 39,
+   "mean": -1.481,
+   "rms": 4.39,
+   "max_abs": 18.126
+  },
+  "Wade phase centre lam [legacy]": {
+   "n": 39,
+   "mean": -0.47,
+   "rms": 1.025,
+   "max_abs": 4.0
+  },
+  "Potter -10dB width deg [legacy]": {
+   "n": 3,
+   "mean": -2.203,
+   "rms": 2.588,
+   "max_abs": 3.683
+  },
+  "Potter cross-pol dB [legacy]": {
+   "n": 3,
+   "mean": 12.144,
+   "rms": 12.19,
+   "max_abs": 13.577
+  },
+  "Cheng gain dB [legacy]": {
+   "n": 1,
+   "mean": 0.104,
+   "rms": 0.104,
+   "max_abs": 0.104
+  },
+  "Cheng HPBW E/H deg [legacy]": {
+   "n": 2,
+   "mean": 0.099,
+   "rms": 0.137,
+   "max_abs": 0.194
+  },
+  "Cheng SLL E dB [legacy]": {
+   "n": 1,
+   "mean": 0.123,
+   "rms": 0.123,
+   "max_abs": 0.123
+  },
+  "Topal gain vs HFSS dB [legacy]": {
+   "n": 2,
+   "mean": -0.039,
+   "rms": 0.039,
+   "max_abs": 0.04
+  },
+  "Topal gain vs CST dB [legacy]": {
+   "n": 2,
+   "mean": 1.591,
+   "rms": 1.591,
+   "max_abs": 1.592
+  },
+  "Topal H-plane HPBW vs HFSS deg [legacy]": {
+   "n": 2,
+   "mean": 0.113,
+   "rms": 0.113,
+   "max_abs": 0.114
+  },
+  "Topal AR3dB half-angle deg [legacy]": {
+   "n": 2,
+   "mean": 0.25,
+   "rms": 0.25,
+   "max_abs": 0.25
+  },
+  "Pereira gain dB [legacy]": {
+   "n": 1,
+   "mean": 0.836,
+   "rms": 0.836,
+   "max_abs": 0.836
+  },
+  "DeMiguel SLL dB [legacy]": {
+   "n": 3,
+   "mean": -3.864,
+   "rms": 6.027,
+   "max_abs": 10.399
+  },
+  "DeMiguel XP dB [legacy]": {
+   "n": 3,
+   "mean": 0.036,
+   "rms": 1.04,
+   "max_abs": 1.426
+  },
+  "Wade gain dB [full]": {
+   "n": 39,
+   "mean": 0.282,
+   "rms": 0.383,
+   "max_abs": 1.333
+  },
+  "Wade -10dB width deg [full]": {
+   "n": 39,
+   "mean": -2.801,
+   "rms": 4.753,
+   "max_abs": 20.192
+  },
+  "Wade phase centre lam [full]": {
+   "n": 39,
+   "mean": -0.176,
+   "rms": 0.312,
+   "max_abs": 0.909
+  },
+  "Potter -10dB width deg [full]": {
+   "n": 3,
+   "mean": -1.006,
+   "rms": 1.668,
+   "max_abs": 2.128
+  },
+  "Potter cross-pol dB [full]": {
+   "n": 3,
+   "mean": 12.801,
+   "rms": 13.099,
+   "max_abs": 14.874
+  },
+  "Cheng gain dB [full]": {
+   "n": 1,
+   "mean": 0.057,
+   "rms": 0.057,
+   "max_abs": 0.057
+  },
+  "Cheng HPBW E/H deg [full]": {
+   "n": 2,
+   "mean": 0.11,
+   "rms": 0.14,
+   "max_abs": 0.197
+  },
+  "Cheng SLL E dB [full]": {
+   "n": 1,
+   "mean": 0.227,
+   "rms": 0.227,
+   "max_abs": 0.227
+  },
+  "Topal gain vs HFSS dB [full]": {
+   "n": 2,
+   "mean": -0.104,
+   "rms": 0.104,
+   "max_abs": 0.105
+  },
+  "Topal gain vs CST dB [full]": {
+   "n": 2,
+   "mean": 1.526,
+   "rms": 1.526,
+   "max_abs": 1.528
+  },
+  "Topal H-plane HPBW vs HFSS deg [full]": {
+   "n": 2,
+   "mean": 0.109,
+   "rms": 0.109,
+   "max_abs": 0.109
+  },
+  "Topal AR3dB half-angle deg [full]": {
+   "n": 2,
+   "mean": 0.25,
+   "rms": 0.25,
+   "max_abs": 0.25
+  },
+  "Pereira gain dB [full]": {
+   "n": 1,
+   "mean": 0.685,
+   "rms": 0.685,
+   "max_abs": 0.685
+  },
+  "DeMiguel SLL dB [full]": {
+   "n": 3,
+   "mean": -3.712,
+   "rms": 5.98,
+   "max_abs": 10.339
+  },
+  "DeMiguel XP dB [full]": {
+   "n": 3,
+   "mean": 0.078,
+   "rms": 1.067,
+   "max_abs": 1.502
+  },
+  "Wade gain dB [mm]": {
+   "n": 39,
+   "mean": 0.289,
+   "rms": 0.391,
+   "max_abs": 1.325
+  },
+  "Wade -10dB width deg [mm]": {
+   "n": 39,
+   "mean": -2.804,
+   "rms": 4.802,
+   "max_abs": 20.227
+  },
+  "Wade phase centre lam [mm]": {
+   "n": 39,
+   "mean": -0.2,
+   "rms": 0.365,
+   "max_abs": 1.111
+  },
+  "Potter -10dB width deg [mm]": {
+   "n": 3,
+   "mean": -1.859,
+   "rms": 1.871,
+   "max_abs": 2.152
+  },
+  "Potter cross-pol dB [mm]": {
+   "n": 3,
+   "mean": 10.355,
+   "rms": 10.904,
+   "max_abs": 14.547
+  },
+  "Cheng gain dB [mm]": {
+   "n": 1,
+   "mean": 0.136,
+   "rms": 0.136,
+   "max_abs": 0.136
+  },
+  "Cheng HPBW E/H deg [mm]": {
+   "n": 2,
+   "mean": 0.196,
+   "rms": 0.208,
+   "max_abs": 0.268
+  },
+  "Cheng SLL E dB [mm]": {
+   "n": 1,
+   "mean": -0.4,
+   "rms": 0.4,
+   "max_abs": 0.4
+  },
+  "Topal gain vs HFSS dB [mm]": {
+   "n": 2,
+   "mean": -0.154,
+   "rms": 0.154,
+   "max_abs": 0.157
+  },
+  "Topal gain vs CST dB [mm]": {
+   "n": 2,
+   "mean": 1.476,
+   "rms": 1.476,
+   "max_abs": 1.479
+  },
+  "Topal H-plane HPBW vs HFSS deg [mm]": {
+   "n": 2,
+   "mean": 0.28,
+   "rms": 0.28,
+   "max_abs": 0.282
+  },
+  "Topal AR3dB half-angle deg [mm]": {
+   "n": 2,
+   "mean": 0.75,
+   "rms": 0.75,
+   "max_abs": 0.75
+  },
+  "Pereira gain dB [mm]": {
+   "n": 1,
+   "mean": 0.809,
+   "rms": 0.809,
+   "max_abs": 0.809
+  },
+  "DeMiguel SLL dB [mm]": {
+   "n": 12,
+   "mean": -2.869,
+   "rms": 4.738,
+   "max_abs": 11.278
+  },
+  "DeMiguel XP dB [mm]": {
+   "n": 12,
+   "mean": -0.698,
+   "rms": 1.446,
+   "max_abs": 2.742
+  },
+  "Zeng directivity dB [mm]": {
+   "n": 6,
+   "mean": 0.473,
+   "rms": 0.515,
+   "max_abs": 0.685
+  },
+  "Yamasaki HPBW deg [mm]": {
+   "n": 12,
+   "mean": -0.082,
+   "rms": 0.395,
+   "max_abs": 0.812
+  }
+ }
+}

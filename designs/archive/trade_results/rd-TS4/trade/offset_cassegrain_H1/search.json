@@ -1,0 +1,393 @@
+{
+ "point": {
+  "antenna": "offset_cassegrain",
+  "horn": "H1",
+  "fd": null,
+  "sub": null,
+  "key": "offset_cassegrain_H1"
+ },
+ "n_candidates": 34,
+ "rows": [
+  {
+   "choice": [
+    18.0,
+    22.0,
+    0.12,
+    18
+   ],
+   "worst_W": 122860.0,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    22.0,
+    0.12,
+    7
+   ],
+   "worst_W": 122936.4,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    22.0,
+    0.12,
+    24
+   ],
+   "worst_W": 123397.1,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    22.0,
+    0.12,
+    12
+   ],
+   "worst_W": 123613.2,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    22.0,
+    0.12,
+    30
+   ],
+   "worst_W": 123961.3,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    22.0,
+    0.12
+   ],
+   "worst_W": 124645.1,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    22.0,
+    22.0,
+    0.12
+   ],
+   "worst_W": 124674.3,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    22.0,
+    22.0,
+    0.12,
+    12
+   ],
+   "worst_W": 124685.0,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    22.0,
+    22.0,
+    0.12,
+    24
+   ],
+   "worst_W": 125184.7,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    14.0,
+    18.0,
+    0.12,
+    12
+   ],
+   "worst_W": 134254.0,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    14.0,
+    18.0,
+    0.12,
+    24
+   ],
+   "worst_W": 135500.8,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    22.0,
+    0.08
+   ],
+   "worst_W": 137275.1,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    14.0,
+    18.0,
+    0.12,
+    30
+   ],
+   "worst_W": 138204.2,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    22.0,
+    0.08,
+    18
+   ],
+   "worst_W": 160920.9,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    20.0,
+    0.12,
+    18
+   ],
+   "worst_W": 165516.0,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    14.0,
+    18.0,
+    0.12,
+    18
+   ],
+   "worst_W": 169690.6,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    14.0,
+    18.0,
+    0.12,
+    7
+   ],
+   "worst_W": 170233.4,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    14.0,
+    18.0,
+    0.12
+   ],
+   "worst_W": 187173.0,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    18.0,
+    0.12,
+    18
+   ],
+   "worst_W": 208220.5,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    14.0,
+    14.0,
+    0.12
+   ],
+   "worst_W": 216424.3,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    20.0,
+    0.12
+   ],
+   "worst_W": 240361.8,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    18.0,
+    0.08,
+    18
+   ],
+   "worst_W": 251749.6,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    18.0,
+    0.12
+   ],
+   "worst_W": 258989.3,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    14.0,
+    0.12
+   ],
+   "worst_W": 306800.7,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    22.0,
+    18.0,
+    0.12
+   ],
+   "worst_W": 311290.4,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    14.0,
+    0.08,
+    18
+   ],
+   "worst_W": 341729.5,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    14.0,
+    0.12,
+    18
+   ],
+   "worst_W": 345458.7,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    10.0,
+    0.12,
+    18
+   ],
+   "worst_W": 510976.0,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    22.0,
+    14.0,
+    0.12
+   ],
+   "worst_W": 583963.2,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    10.0,
+    0.05,
+    18
+   ],
+   "worst_W": 602082.8,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    14.0,
+    10.0,
+    0.12
+   ],
+   "worst_W": 607578.2,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    10.0,
+    0.08,
+    18
+   ],
+   "worst_W": 611307.7,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    18.0,
+    10.0,
+    0.12
+   ],
+   "worst_W": 3800704.5,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    22.0,
+    10.0,
+    0.12
+   ],
+   "worst_W": 360921.8,
+   "n_feasible": 5,
+   "worst_inband_pct": 75.5
+  }
+ ],
+ "time_s": 31.0,
+ "horn_grid": {
+  "theta0": [
+   10.0,
+   14.0,
+   18.0,
+   22.0
+  ],
+  "taper": [
+   10.0,
+   14.0,
+   18.0,
+   22.0
+  ],
+  "S": [
+   0.05,
+   0.08,
+   0.12
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+  cassegrain_fd0.40_sub2.0m_H2 extra ['equal_blockage', 0.0, 38.0, 16.0, 0.05]: F2 worst 99.4 kW, 119/140, 15-17 km 86.4 kW (250 s) -> chosen
+  cassegrain_fd0.40_sub2.0m_H2 extra ['equal_blockage', 0.0, 38.0, 16.0, 0.04]: F2 worst 99.3 kW, 119/140, 15-17 km 86.3 kW (214 s) -> chosen
+  cassegrain_fd0.40_sub2.0m_H2 extra ['equal_blockage', 0.0, 38.0, 16.0, 0.03]: F2 worst 99.2 kW, 119/140, 15-17 km 86.2 kW (232 s) -> chosen
+  cassegrain_fd0.40_sub2.0m_H2 extra ['equal_blockage', 0.0, 38.0, 14.0, 0.08]: F2 worst 101.5 kW, 116/140, 15-17 km 101.5 kW (231 s)
+  cassegrain_fd0.40_sub2.0m_H2 extra ['equal_blockage', 0.0, 38.0, 18.0, 0.08]: F2 worst 103.2 kW, 116/140, 15-17 km 81.5 kW (241 s)
+  cassegrain_fd0.40_sub2.0m_H2 extra ['equal_blockage', 0.0, 32.0, 16.0, 0.08]: F2 worst 99.0 kW, 118/140, 15-17 km 93.8 kW (222 s)
+  cassegrain_fd0.40_sub2.0m_H2 extra ['equal_blockage', 0.0, 44.0, 16.0, 0.08]: F2 worst 101.2 kW, 119/140, 15-17 km 85.1 kW (225 s)
+cassegrain_fd0.40_sub2.0m_H2 done 1625 s
+offset_gregorian_H2 done 0 s
+cassegrain_fd0.40_sub2.0m_H2 grid {'theta0': [26.0, 32.0, 38.0, 44.0], 'taper': [10.0, 14.0, 18.0, 22.0], 'S': [0.05, 0.08, 0.12, 0.16, 0.2, 0.25]}
+  before ['equal_blockage', 0.0, 38.0, 16.0, 0.12] 119/140 worst 100.95 15-17 87.47
+  after  ['equal_blockage', 0.0, 38.0, 16.0, 0.03] 119/140 worst 99.24 15-17 86.22 edge {'theta0': False, 'taper': False, 'S': True}
+    ['equal_blockage', 0.0, 38.0, 14.0, 0.12] 102.43 kW 111/140 15-17 102.43
+    ['equal_blockage', 2.0, 44.0, 14.0, 0.12] 101.27 kW 111/140 15-17 101.27
+    ['equal_blockage', 0.0, 38.0, 14.0, 0.16] 103.66 kW 111/140 15-17 103.66
+    ['equal_blockage', 0.0, 38.0, 16.0, 0.16] 102.38 kW 116/140 15-17  88.49
+    ['equal_blockage', 0.0, 38.0, 16.0, 0.2] 104.16 kW 110/140 15-17  89.76
+    ['equal_blockage', 0.0, 38.0, 16.0, 0.12] 100.95 kW 119/140 15-17  87.47
+    ['equal_blockage', 0.0, 38.0, 16.0, 0.08]  99.94 kW 119/140 15-17  86.73
+    ['equal_blockage', 0.0, 38.0, 16.0, 0.05]  99.44 kW 119/140 15-17  86.37
+    ['equal_blockage', 0.0, 38.0, 16.0, 0.04]  99.33 kW 119/140 15-17  86.28
+    ['equal_blockage', 0.0, 38.0, 16.0, 0.03]  99.24 kW 119/140 15-17  86.22
+    ['equal_blockage', 0.0, 38.0, 14.0, 0.08] 101.55 kW 116/140 15-17 101.55
+    ['equal_blockage', 0.0, 38.0, 18.0, 0.08] 103.20 kW 116/140 15-17  81.48
+    ['equal_blockage', 0.0, 32.0, 16.0, 0.08]  99.05 kW 118/140 15-17  93.84
+    ['equal_blockage', 0.0, 44.0, 16.0, 0.08] 101.19 kW 119/140 15-17  85.15
+offset_gregorian_H2 grid {'theta0': [14.0, 17.0, 20.0, 23.0, 26.0, 32.0, 38.0], 'taper': [10.0, 14.0, 18.0, 22.0], 'S': [0.02, 0.03, 0.04, 0.05, 0.08, 0.12]}
+  before [20.0, 14.0, 0.05] 132/140 worst 93.17 15-17 88.49
+  after  [23.0, 14.0, 0.04] 133/140 worst 93.59 15-17 87.55 edge {'theta0': False, 'taper': False, 'S': False}
+    [20.0, 14.0, 0.05]                        93.17 kW 132/140 15-17  88.49
+    [23.0, 14.0, 0.05]                        93.68 kW 133/140 15-17  87.62
+    [26.0, 14.0, 0.05]                        94.11 kW 133/140 15-17  86.91
+    [23.0, 14.0, 0.04]                        93.59 kW 133/140 15-17  87.55

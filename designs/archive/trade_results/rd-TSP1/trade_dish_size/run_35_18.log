@@ -1,0 +1,4 @@
+  matrix: 2461 settings x 140 cases in 885 s
+  refine: 140 per-case optima, 22 new settings, 23 s
+D 35.0 m [20.0, 18.0, 0.08]: F2 worst 98.1 kW, 125/140; 2483 settings, 910 s
+ALLDONE

@@ -1,0 +1,3235 @@
+{
+ "design": "designs/compare35_newphysics/offset_cassegrain",
+ "band": [
+  25.0,
+  40.0
+ ],
+ "target_pct": 80.0,
+ "lam_mm": 51.77762659758204,
+ "D_m": 35.0,
+ "f_m": 35.455871732254465,
+ "loss_without_surface": 0.9480250904107771,
+ "surface_items_removed_db": 0.0829,
+ "cases": [
+  {
+   "altitude_kft": 55,
+   "range_m": 15592.8,
+   "sub_setting_mm": [
+    -324.69,
+    112.24
+   ],
+   "p0_source_kW": 57.76,
+   "p_op_source_kW": 58.41,
+   "coverage_at_p_op": 0.8052,
+   "fine_grid_check_pct": 0.23,
+   "surface": {
+    "c 0.5 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0142,
+     "power_ratio_p90": 1.0159,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.7975
+    },
+    "c 0.5 m, sigma 1 mm": {
+     "power_ratio_median": 1.0599,
+     "power_ratio_p90": 1.0608,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.7613
+    },
+    "c 0.5 m, sigma 2 mm": {
+     "power_ratio_median": 1.2297,
+     "power_ratio_p90": 1.2441,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.2292,
+     "coverage_at_p_op_median": 0.6135
+    },
+    "c 0.5 m, sigma 3 mm": {
+     "power_ratio_median": 1.6047,
+     "power_ratio_p90": 1.6191,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.5909,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 0.5 m, sigma 5 mm": {
+     "power_ratio_median": 3.6341,
+     "power_ratio_p90": Infinity,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.6318,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 2 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0147,
+     "power_ratio_p90": 1.0265,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.7972
+    },
+    "c 2 m, sigma 1 mm": {
+     "power_ratio_median": 1.0607,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 80.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.766
+    },
+    "c 2 m, sigma 2 mm": {
+     "power_ratio_median": 1.2671,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 80.0,
+     "ruze_ratio": 1.2292,
+     "coverage_at_p_op_median": 0.6176
+    },
+    "c 2 m, sigma 3 mm": {
+     "power_ratio_median": 1.598,
+     "power_ratio_p90": Infinity,
+     "feasible_pct": 10.0,
+     "ruze_ratio": 1.5909,
+     "coverage_at_p_op_median": 0.0318
+    },
+    "c 2 m, sigma 5 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.6318,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 8 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0323,
+     "power_ratio_p90": Infinity,
+     "feasible_pct": 90.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.7759
+    },
+    "c 8 m, sigma 1 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 40.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.7221
+    },
+    "c 8 m, sigma 2 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 50.0,
+     "ruze_ratio": 1.2292,
+     "coverage_at_p_op_median": 0.6263
+    },
+    "c 8 m, sigma 3 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.5909,
+     "coverage_at_p_op_median": 0.3939
+    },
+    "c 8 m, sigma 5 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 10.0,
+     "ruze_ratio": 3.6318,
+     "coverage_at_p_op_median": 0.0
+    }
+   },
+   "deformation": {
+    "defocus 0.5 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7973,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7975,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "defocus 1 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7812,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.782,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      2.0
+     ]
+    },
+    "defocus 2 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7571,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7612,
+     "sub_change_mm": [
+      -8.0,
+      0.0,
+      5.0
+     ]
+    },
+    "defocus 3 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7384,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7421,
+     "sub_change_mm": [
+      5.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 0 0.5 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7892,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7898,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "astigmatism 0 1 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7677,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7923,
+     "sub_change_mm": [
+      -40.0,
+      0.0,
+      15.0
+     ]
+    },
+    "astigmatism 0 2 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7382,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7394,
+     "sub_change_mm": [
+      5.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 0 3 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7248,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7248,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 0.5 mm": {
+     "power_ratio_fixed": 1.0075,
+     "best_coverage_fixed": 0.8173,
+     "power_ratio_refocused": 0.9749,
+     "best_coverage_refocused": 0.8001,
+     "sub_change_mm": [
+      26.0,
+      -1.0,
+      -7.0
+     ]
+    },
+    "astigmatism 45 1 mm": {
+     "power_ratio_fixed": 1.0241,
+     "best_coverage_fixed": 0.8208,
+     "power_ratio_refocused": 0.9847,
+     "best_coverage_refocused": 0.8002,
+     "sub_change_mm": [
+      31.0,
+      -1.0,
+      -10.0
+     ]
+    },
+    "astigmatism 45 2 mm": {
+     "power_ratio_fixed": 1.0902,
+     "best_coverage_fixed": 0.8394,
+     "power_ratio_refocused": 1.0247,
+     "best_coverage_refocused": 0.8017,
+     "sub_change_mm": [
+      56.0,
+      0.0,
+      -19.0
+     ]
+    },
+    "astigmatism 45 3 mm": {
+     "power_ratio_fixed": 1.2069,
+     "best_coverage_fixed": 0.8695,
+     "power_ratio_refocused": 1.1102,
+     "best_coverage_refocused": 0.8066,
+     "sub_change_mm": [
+      100.0,
+      -3.0,
+      -34.0
+     ]
+    },
+    "coma x 0.5 mm": {
+     "power_ratio_fixed": 1.0002,
+     "best_coverage_fixed": 0.8279,
+     "power_ratio_refocused": 0.9536,
+     "best_coverage_refocused": 0.8001,
+     "sub_change_mm": [
+      34.0,
+      0.0,
+      -15.0
+     ]
+    },
+    "coma x 1 mm": {
+     "power_ratio_fixed": 1.0213,
+     "best_coverage_fixed": 0.8271,
+     "power_ratio_refocused": 0.9472,
+     "best_coverage_refocused": 0.8052,
+     "sub_change_mm": [
+      47.0,
+      0.0,
+      -23.0
+     ]
+    },
+    "coma x 2 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7507,
+     "power_ratio_refocused": 1.0315,
+     "best_coverage_refocused": 0.8989,
+     "sub_change_mm": [
+      -30.0,
+      0.0,
+      -10.0
+     ]
+    },
+    "coma x 3 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.6426,
+     "power_ratio_refocused": 1.1382,
+     "best_coverage_refocused": 0.9307,
+     "sub_change_mm": [
+      -95.0,
+      0.0,
+      -5.0
+     ]
+    },
+    "coma y 0.5 mm": {
+     "power_ratio_fixed": 1.0175,
+     "best_coverage_fixed": 0.8122,
+     "power_ratio_refocused": 0.986,
+     "best_coverage_refocused": 0.8001,
+     "sub_change_mm": [
+      19.0,
+      -5.0,
+      -6.0
+     ]
+    },
+    "coma y 1 mm": {
+     "power_ratio_fixed": 1.0638,
+     "best_coverage_fixed": 0.8059,
+     "power_ratio_refocused": 1.0271,
+     "best_coverage_refocused": 0.8026,
+     "sub_change_mm": [
+      15.0,
+      -10.0,
+      -5.0
+     ]
+    },
+    "coma y 2 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7836,
+     "power_ratio_refocused": 1.1723,
+     "best_coverage_refocused": 0.8012,
+     "sub_change_mm": [
+      10.0,
+      -27.0,
+      -5.0
+     ]
+    },
+    "coma y 3 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7469,
+     "power_ratio_refocused": 1.4101,
+     "best_coverage_refocused": 0.8016,
+     "sub_change_mm": [
+      17.0,
+      -54.0,
+      -8.0
+     ]
+    }
+   },
+   "pointing": {
+    "coverage": {
+     "0.0025 deg (0.7 m)": [
+      0.8078,
+      0.8039,
+      0.8052,
+      0.8052
+     ],
+     "0.005 deg (1.4 m)": [
+      0.8063,
+      0.8009,
+      0.8013,
+      0.8013
+     ],
+     "0.0075 deg (2.0 m)": [
+      0.8013,
+      0.7946,
+      0.794,
+      0.794
+     ],
+     "0.01 deg (2.7 m)": [
+      0.7999,
+      0.7872,
+      0.7839,
+      0.7839
+     ],
+     "0.0125 deg (3.4 m)": [
+      0.7937,
+      0.7775,
+      0.7703,
+      0.7703
+     ],
+     "0.015 deg (4.1 m)": [
+      0.783,
+      0.7652,
+      0.7537,
+      0.7537
+     ],
+     "0.0175 deg (4.8 m)": [
+      0.7748,
+      0.7449,
+      0.7331,
+      0.7331
+     ],
+     "0.02 deg (5.4 m)": [
+      0.7597,
+      0.7244,
+      0.7085,
+      0.7085
+     ],
+     "0.0225 deg (6.1 m)": [
+      0.739,
+      0.701,
+      0.679,
+      0.679
+     ],
+     "0.025 deg (6.8 m)": [
+      0.7186,
+      0.6806,
+      0.6441,
+      0.6441
+     ],
+     "0.0275 deg (7.5 m)": [
+      0.6952,
+      0.6601,
+      0.6033,
+      0.6033
+     ],
+     "0.03 deg (8.2 m)": [
+      0.6747,
+      0.6368,
+      0.5542,
+      0.5542
+     ]
+    },
+    "tolerance_x_deg": [
+     0.005,
+     0.01
+    ],
+    "tolerance_y_deg": [
+     0.005,
+     0.0075
+    ]
+   },
+   "sub": {
+    "translate x": {
+     "coverage": {
+      "0.5 mm": [
+       0.8078,
+       0.8078
+      ],
+      "1 mm": [
+       0.8078,
+       0.8052
+      ],
+      "2 mm": [
+       0.8078,
+       0.8049
+      ],
+      "5 mm": [
+       0.8104,
+       0.8023
+      ],
+      "10 mm": [
+       0.7346,
+       0.7942
+      ],
+      "20 mm": [
+       0.6423,
+       0.7817
+      ],
+      "50 mm": [
+       0.4791,
+       0.6835
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.1,
+      "1 mm": 0.16,
+      "2 mm": 0.3,
+      "5 mm": 0.9,
+      "10 mm": 1.34,
+      "20 mm": 2.62,
+      "50 mm": 6.18
+     },
+     "tolerance_mm": [
+      5.0,
+      5.0
+     ]
+    },
+    "translate y": {
+     "coverage": {
+      "0.5 mm": [
+       0.8052,
+       0.8052
+      ],
+      "1 mm": [
+       0.8069,
+       0.8069
+      ],
+      "2 mm": [
+       0.8071,
+       0.8071
+      ],
+      "5 mm": [
+       0.8047,
+       0.8047
+      ],
+      "10 mm": [
+       0.7987,
+       0.7987
+      ],
+      "20 mm": [
+       0.7729,
+       0.7729
+      ],
+      "50 mm": [
+       0.5507,
+       0.5507
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.12,
+      "1 mm": 0.16,
+      "2 mm": 0.3,
+      "5 mm": 0.9,
+      "10 mm": 1.63,
+      "20 mm": 3.25,
+      "50 mm": 8.14
+     },
+     "tolerance_mm": [
+      5.0,
+      10.0
+     ]
+    },
+    "translate z": {
+     "coverage": {
+      "0.5 mm": [
+       0.8052,
+       0.8075
+      ],
+      "1 mm": [
+       0.8052,
+       0.8066
+      ],
+      "2 mm": [
+       0.8052,
+       0.8068
+      ],
+      "5 mm": [
+       0.7973,
+       0.7624
+      ],
+      "10 mm": [
+       0.7762,
+       0.6398
+      ],
+      "20 mm": [
+       0.6806,
+       0.471
+      ],
+      "50 mm": [
+       0.2697,
+       0.2532
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.21,
+      "1 mm": 0.46,
+      "2 mm": 0.94,
+      "5 mm": 1.88,
+      "10 mm": 3.91,
+      "20 mm": 7.53,
+      "50 mm": 18.27
+     },
+     "tolerance_mm": [
+      2.0,
+      2.0
+     ]
+    },
+    "tilt about x": {
+     "coverage": {
+      "0.01 deg": [
+       0.8058,
+       0.8058
+      ],
+      "0.02 deg": [
+       0.8045,
+       0.8045
+      ],
+      "0.05 deg": [
+       0.7904,
+       0.7904
+      ],
+      "0.1 deg": [
+       0.7383,
+       0.7383
+      ],
+      "0.2 deg": [
+       0.4581,
+       0.4581
+      ],
+      "0.5 deg": [
+       0.0,
+       0.0
+      ]
+     },
+     "spot_shift_m": {
+      "0.01 deg": 0.42,
+      "0.02 deg": 0.99,
+      "0.05 deg": 2.23,
+      "0.1 deg": 4.58,
+      "0.2 deg": 9.22,
+      "0.5 deg": 22.09
+     },
+     "tolerance_deg": [
+      0.02,
+      0.05
+     ]
+    },
+    "tilt about y": {
+     "coverage": {
+      "0.01 deg": [
+       0.8078,
+       0.8028
+      ],
+      "0.02 deg": [
+       0.8052,
+       0.802
+      ],
+      "0.05 deg": [
+       0.7975,
+       0.7844
+      ],
+      "0.1 deg": [
+       0.7478,
+       0.7069
+      ],
+      "0.2 deg": [
+       0.5439,
+       0.5226
+      ],
+      "0.5 deg": [
+       0.0151,
+       0.0028
+      ]
+     },
+     "spot_shift_m": {
+      "0.01 deg": 0.77,
+      "0.02 deg": 1.3,
+      "0.05 deg": 3.01,
+      "0.1 deg": 6.02,
+      "0.2 deg": 11.99,
+      "0.5 deg": 25.31
+     },
+     "tolerance_deg": [
+      0.02,
+      0.02
+     ]
+    }
+   }
+  },
+  {
+   "altitude_kft": 60,
+   "range_m": 17105.3,
+   "sub_setting_mm": [
+    -162.86,
+    59.24
+   ],
+   "p0_source_kW": 55.24,
+   "p_op_source_kW": 55.41,
+   "coverage_at_p_op": 0.8001,
+   "fine_grid_check_pct": 0.23,
+   "surface": {
+    "c 0.5 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0137,
+     "power_ratio_p90": 1.0156,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.7898
+    },
+    "c 0.5 m, sigma 1 mm": {
+     "power_ratio_median": 1.0542,
+     "power_ratio_p90": 1.0568,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.7601
+    },
+    "c 0.5 m, sigma 2 mm": {
+     "power_ratio_median": 1.228,
+     "power_ratio_p90": 1.2349,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.229,
+     "coverage_at_p_op_median": 0.617
+    },
+    "c 0.5 m, sigma 3 mm": {
+     "power_ratio_median": 1.5921,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.5903,
+     "coverage_at_p_op_median": 0.086
+    },
+    "c 0.5 m, sigma 5 mm": {
+     "power_ratio_median": 3.66,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.628,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 2 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0152,
+     "power_ratio_p90": 1.0176,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.7904
+    },
+    "c 2 m, sigma 1 mm": {
+     "power_ratio_median": 1.0539,
+     "power_ratio_p90": Infinity,
+     "feasible_pct": 90.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.7616
+    },
+    "c 2 m, sigma 2 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 40.0,
+     "ruze_ratio": 1.229,
+     "coverage_at_p_op_median": 0.6194
+    },
+    "c 2 m, sigma 3 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.5903,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 2 m, sigma 5 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.628,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 8 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0241,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 60.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.7858
+    },
+    "c 8 m, sigma 1 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 30.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.7615
+    },
+    "c 8 m, sigma 2 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 20.0,
+     "ruze_ratio": 1.229,
+     "coverage_at_p_op_median": 0.6512
+    },
+    "c 8 m, sigma 3 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 20.0,
+     "ruze_ratio": 1.5903,
+     "coverage_at_p_op_median": 0.0682
+    },
+    "c 8 m, sigma 5 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.628,
+     "coverage_at_p_op_median": 0.0
+    }
+   },
+   "deformation": {
+    "defocus 0.5 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7949,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7966,
+     "sub_change_mm": [
+      5.0,
+      0.0,
+      0.0
+     ]
+    },
+    "defocus 1 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7947,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7947,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "defocus 2 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7898,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7916,
+     "sub_change_mm": [
+      5.0,
+      0.0,
+      0.0
+     ]
+    },
+    "defocus 3 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7949,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7975,
+     "sub_change_mm": [
+      4.0,
+      0.0,
+      -1.0
+     ]
+    },
+    "astigmatism 0 0.5 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7949,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7966,
+     "sub_change_mm": [
+      5.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 0 1 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7944,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7949,
+     "sub_change_mm": [
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 0 2 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7949,
+     "power_ratio_refocused": Infinity,
+     "best_coverage_refocused": 0.7966,
+     "sub_change_mm": [
+      5.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 0 3 mm": {
+     "power_ratio_fixed": 1.1823,
+     "best_coverage_fixed": 0.8078,
+     "power_ratio_refocused": 1.1787,
+     "best_coverage_refocused": 0.8104,
+     "sub_change_mm": [
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 0.5 mm": {
+     "power_ratio_fixed": 1.0069,
+     "best_coverage_fixed": 0.8052,
+     "power_ratio_refocused": 1.0069,
+     "best_coverage_refocused": 0.8052,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 1 mm": {
+     "power_ratio_fixed": 1.0279,
+     "best_coverage_fixed": 0.8076,
+     "power_ratio_refocused": 1.0279,
+     "best_coverage_refocused": 0.8076,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 2 mm": {
+     "power_ratio_fixed": 1.1131,
+     "best_coverage_fixed": 0.8234,
+     "power_ratio_refocused": 1.1109,
+     "best_coverage_refocused": 0.8227,
+     "sub_change_mm": [
+      0.0,
+      -3.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 3 mm": {
+     "power_ratio_fixed": 1.2636,
+     "best_coverage_fixed": 0.8523,
+     "power_ratio_refocused": 1.2625,
+     "best_coverage_refocused": 0.8507,
+     "sub_change_mm": [
+      -5.0,
+      -5.0,
+      0.0
+     ]
+    },
+    "coma x 0.5 mm": {
+     "power_ratio_fixed": 1.0143,
+     "best_coverage_fixed": 0.8023,
+     "power_ratio_refocused": 1.0123,
+     "best_coverage_refocused": 0.8104,
+     "sub_change_mm": [
+      -10.0,
+      0.0,
+      0.0
+     ]
+    },
+    "coma x 1 mm": {
+     "power_ratio_fixed": 1.0458,
+     "best_coverage_fixed": 0.8061,
+     "power_ratio_refocused": 1.0366,
+     "best_coverage_refocused": 0.8229,
+     "sub_change_mm": [
+      -21.0,
+      0.0,
+      0.0
+     ]
+    },
+    "coma x 2 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7844,
+     "power_ratio_refocused": 1.1233,
+     "best_coverage_refocused": 0.8618,
+     "sub_change_mm": [
+      -35.0,
+      0.0,
+      0.0
+     ]
+    },
+    "coma x 3 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7157,
+     "power_ratio_refocused": 1.2669,
+     "best_coverage_refocused": 0.936,
+     "sub_change_mm": [
+      -75.0,
+      0.0,
+      1.0
+     ]
+    },
+    "coma y 0.5 mm": {
+     "power_ratio_fixed": 1.0164,
+     "best_coverage_fixed": 0.8001,
+     "power_ratio_refocused": 1.0125,
+     "best_coverage_refocused": 0.8001,
+     "sub_change_mm": [
+      0.0,
+      -5.0,
+      0.0
+     ]
+    },
+    "coma y 1 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7949,
+     "power_ratio_refocused": 1.0496,
+     "best_coverage_refocused": 0.8001,
+     "sub_change_mm": [
+      1.0,
+      -11.0,
+      0.0
+     ]
+    },
+    "coma y 2 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7763,
+     "power_ratio_refocused": 1.368,
+     "best_coverage_refocused": 0.8001,
+     "sub_change_mm": [
+      0.0,
+      -61.0,
+      0.0
+     ]
+    },
+    "coma y 3 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7454,
+     "power_ratio_refocused": 1.5282,
+     "best_coverage_refocused": 0.8002,
+     "sub_change_mm": [
+      1.0,
+      -60.0,
+      0.0
+     ]
+    }
+   },
+   "pointing": {
+    "coverage": {
+     "0.0025 deg (0.7 m)": [
+      0.7989,
+      0.8001,
+      0.7999,
+      0.7999
+     ],
+     "0.005 deg (1.5 m)": [
+      0.7947,
+      0.7973,
+      0.7948,
+      0.7948
+     ],
+     "0.0075 deg (2.2 m)": [
+      0.7906,
+      0.7932,
+      0.7879,
+      0.7879
+     ],
+     "0.01 deg (3.0 m)": [
+      0.783,
+      0.7891,
+      0.7789,
+      0.7789
+     ],
+     "0.0125 deg (3.7 m)": [
+      0.772,
+      0.7789,
+      0.7665,
+      0.7665
+     ],
+     "0.015 deg (4.5 m)": [
+      0.761,
+      0.7679,
+      0.7506,
+      0.7506
+     ],
+     "0.0175 deg (5.2 m)": [
+      0.739,
+      0.7537,
+      0.7311,
+      0.7311
+     ],
+     "0.02 deg (6.0 m)": [
+      0.7157,
+      0.7303,
+      0.7078,
+      0.7078
+     ],
+     "0.0225 deg (6.7 m)": [
+      0.6923,
+      0.7069,
+      0.6801,
+      0.6801
+     ],
+     "0.025 deg (7.5 m)": [
+      0.6689,
+      0.6835,
+      0.6478,
+      0.6478
+     ],
+     "0.0275 deg (8.2 m)": [
+      0.6455,
+      0.6601,
+      0.6099,
+      0.6099
+     ],
+     "0.03 deg (9.0 m)": [
+      0.6196,
+      0.6368,
+      0.5652,
+      0.5652
+     ]
+    },
+    "tolerance_x_deg": [
+     0.0,
+     0.01
+    ],
+    "tolerance_y_deg": [
+     0.0,
+     0.0075
+    ]
+   },
+   "sub": {
+    "translate x": {
+     "coverage": {
+      "0.5 mm": [
+       0.8001,
+       0.8001
+      ],
+      "1 mm": [
+       0.8018,
+       0.7975
+      ],
+      "2 mm": [
+       0.8001,
+       0.8001
+      ],
+      "5 mm": [
+       0.8016,
+       0.7975
+      ],
+      "10 mm": [
+       0.7299,
+       0.7951
+      ],
+      "20 mm": [
+       0.6854,
+       0.7851
+      ],
+      "50 mm": [
+       0.5204,
+       0.6864
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.13,
+      "1 mm": 0.25,
+      "2 mm": 0.43,
+      "5 mm": 0.92,
+      "10 mm": 1.5,
+      "20 mm": 3.0,
+      "50 mm": 7.35
+     },
+     "tolerance_mm": [
+      0.5,
+      5.0
+     ]
+    },
+    "translate y": {
+     "coverage": {
+      "0.5 mm": [
+       0.8001,
+       0.8001
+      ],
+      "1 mm": [
+       0.8001,
+       0.8001
+      ],
+      "2 mm": [
+       0.8001,
+       0.8001
+      ],
+      "5 mm": [
+       0.7983,
+       0.7983
+      ],
+      "10 mm": [
+       0.7921,
+       0.7921
+      ],
+      "20 mm": [
+       0.7673,
+       0.7673
+      ],
+      "50 mm": [
+       0.5554,
+       0.5554
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.14,
+      "1 mm": 0.17,
+      "2 mm": 0.31,
+      "5 mm": 0.96,
+      "10 mm": 1.76,
+      "20 mm": 3.54,
+      "50 mm": 9.09
+     },
+     "tolerance_mm": [
+      2.0,
+      10.0
+     ]
+    },
+    "translate z": {
+     "coverage": {
+      "0.5 mm": [
+       0.8001,
+       0.8001
+      ],
+      "1 mm": [
+       0.8001,
+       0.8001
+      ],
+      "2 mm": [
+       0.7961,
+       0.8001
+      ],
+      "5 mm": [
+       0.7894,
+       0.797
+      ],
+      "10 mm": [
+       0.7638,
+       0.7179
+      ],
+      "20 mm": [
+       0.6455,
+       0.5862
+      ],
+      "50 mm": [
+       0.2343,
+       0.261
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.33,
+      "1 mm": 0.47,
+      "2 mm": 0.95,
+      "5 mm": 2.05,
+      "10 mm": 4.11,
+      "20 mm": 8.05,
+      "50 mm": 19.47
+     },
+     "tolerance_mm": [
+      1.0,
+      5.0
+     ]
+    },
+    "tilt about x": {
+     "coverage": {
+      "0.01 deg": [
+       0.8001,
+       0.8001
+      ],
+      "0.02 deg": [
+       0.7975,
+       0.7975
+      ],
+      "0.05 deg": [
+       0.7845,
+       0.7845
+      ],
+      "0.1 deg": [
+       0.7358,
+       0.7358
+      ],
+      "0.2 deg": [
+       0.4764,
+       0.4764
+      ],
+      "0.5 deg": [
+       0.0,
+       0.0
+      ]
+     },
+     "spot_shift_m": {
+      "0.01 deg": 0.44,
+      "0.02 deg": 1.08,
+      "0.05 deg": 2.59,
+      "0.1 deg": 4.98,
+      "0.2 deg": 9.97,
+      "0.5 deg": 22.81
+     },
+     "tolerance_deg": [
+      0.01,
+      0.05
+     ]
+    },
+    "tilt about y": {
+     "coverage": {
+      "0.01 deg": [
+       0.7994,
+       0.8001
+      ],
+      "0.02 deg": [
+       0.7958,
+       0.7983
+      ],
+      "0.05 deg": [
+       0.7789,
+       0.783
+      ],
+      "0.1 deg": [
+       0.6952,
+       0.7098
+      ],
+      "0.2 deg": [
+       0.4667,
+       0.5008
+      ],
+      "0.5 deg": [
+       0.0,
+       0.0
+      ]
+     },
+     "spot_shift_m": {
+      "0.01 deg": 0.9,
+      "0.02 deg": 1.47,
+      "0.05 deg": 3.37,
+      "0.1 deg": 6.73,
+      "0.2 deg": 13.3,
+      "0.5 deg": 26.52
+     },
+     "tolerance_deg": [
+      0.0,
+      0.02
+     ]
+    }
+   }
+  },
+  {
+   "altitude_kft": 65,
+   "range_m": 18619.7,
+   "sub_setting_mm": [
+    -80.91,
+    30.66
+   ],
+   "p0_source_kW": 60.12,
+   "p_op_source_kW": 62.01,
+   "coverage_at_p_op": 0.8226,
+   "fine_grid_check_pct": 0.04,
+   "surface": {
+    "c 0.5 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0139,
+     "power_ratio_p90": 1.015,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.813
+    },
+    "c 0.5 m, sigma 1 mm": {
+     "power_ratio_median": 1.0549,
+     "power_ratio_p90": 1.0568,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.781
+    },
+    "c 0.5 m, sigma 2 mm": {
+     "power_ratio_median": 1.2321,
+     "power_ratio_p90": 1.2373,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.2289,
+     "coverage_at_p_op_median": 0.6197
+    },
+    "c 0.5 m, sigma 3 mm": {
+     "power_ratio_median": 1.584,
+     "power_ratio_p90": 1.6025,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.59,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 0.5 m, sigma 5 mm": {
+     "power_ratio_median": 3.6934,
+     "power_ratio_p90": 3.7639,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.626,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 2 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0137,
+     "power_ratio_p90": 1.0198,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.812
+    },
+    "c 2 m, sigma 1 mm": {
+     "power_ratio_median": 1.0569,
+     "power_ratio_p90": 1.0591,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.78
+    },
+    "c 2 m, sigma 2 mm": {
+     "power_ratio_median": 1.2308,
+     "power_ratio_p90": 1.2436,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.2289,
+     "coverage_at_p_op_median": 0.6273
+    },
+    "c 2 m, sigma 3 mm": {
+     "power_ratio_median": 1.5778,
+     "power_ratio_p90": 1.62,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.59,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 2 m, sigma 5 mm": {
+     "power_ratio_median": 3.579,
+     "power_ratio_p90": 4.1131,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.626,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 8 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0112,
+     "power_ratio_p90": 1.0288,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.8149
+    },
+    "c 8 m, sigma 1 mm": {
+     "power_ratio_median": 1.0482,
+     "power_ratio_p90": 1.0933,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.7864
+    },
+    "c 8 m, sigma 2 mm": {
+     "power_ratio_median": 1.2773,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 80.0,
+     "ruze_ratio": 1.2289,
+     "coverage_at_p_op_median": 0.654
+    },
+    "c 8 m, sigma 3 mm": {
+     "power_ratio_median": 1.5362,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 20.0,
+     "ruze_ratio": 1.59,
+     "coverage_at_p_op_median": 0.2888
+    },
+    "c 8 m, sigma 5 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.626,
+     "coverage_at_p_op_median": 0.0
+    }
+   },
+   "deformation": {
+    "defocus 0.5 mm": {
+     "power_ratio_fixed": 1.0279,
+     "best_coverage_fixed": 0.8444,
+     "power_ratio_refocused": 1.0279,
+     "best_coverage_refocused": 0.8444,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "defocus 1 mm": {
+     "power_ratio_fixed": 1.0788,
+     "best_coverage_fixed": 0.8467,
+     "power_ratio_refocused": 1.0751,
+     "best_coverage_refocused": 0.846,
+     "sub_change_mm": [
+      -4.0,
+      1.0,
+      1.0
+     ]
+    },
+    "defocus 2 mm": {
+     "power_ratio_fixed": 1.2661,
+     "best_coverage_fixed": 0.8566,
+     "power_ratio_refocused": 1.1063,
+     "best_coverage_refocused": 0.8492,
+     "sub_change_mm": [
+      -87.0,
+      0.0,
+      31.0
+     ]
+    },
+    "defocus 3 mm": {
+     "power_ratio_fixed": 1.6271,
+     "best_coverage_fixed": 0.8797,
+     "power_ratio_refocused": 1.1244,
+     "best_coverage_refocused": 0.8542,
+     "sub_change_mm": [
+      -195.0,
+      0.0,
+      70.0
+     ]
+    },
+    "astigmatism 0 0.5 mm": {
+     "power_ratio_fixed": 0.9965,
+     "best_coverage_fixed": 0.8467,
+     "power_ratio_refocused": 0.9952,
+     "best_coverage_refocused": 0.8503,
+     "sub_change_mm": [
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 0 1 mm": {
+     "power_ratio_fixed": 1.0058,
+     "best_coverage_fixed": 0.8515,
+     "power_ratio_refocused": 1.0031,
+     "best_coverage_refocused": 0.854,
+     "sub_change_mm": [
+      -4.0,
+      0.0,
+      -1.0
+     ]
+    },
+    "astigmatism 0 2 mm": {
+     "power_ratio_fixed": 1.0642,
+     "best_coverage_fixed": 0.873,
+     "power_ratio_refocused": 1.0632,
+     "best_coverage_refocused": 0.873,
+     "sub_change_mm": [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 0 3 mm": {
+     "power_ratio_fixed": 1.1904,
+     "best_coverage_fixed": 0.9087,
+     "power_ratio_refocused": 1.183,
+     "best_coverage_refocused": 0.8953,
+     "sub_change_mm": [
+      -19.0,
+      0.0,
+      5.0
+     ]
+    },
+    "astigmatism 45 0.5 mm": {
+     "power_ratio_fixed": 1.0071,
+     "best_coverage_fixed": 0.8467,
+     "power_ratio_refocused": 1.0071,
+     "best_coverage_refocused": 0.8467,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 1 mm": {
+     "power_ratio_fixed": 1.0286,
+     "best_coverage_fixed": 0.8492,
+     "power_ratio_refocused": 1.0286,
+     "best_coverage_refocused": 0.8492,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 2 mm": {
+     "power_ratio_fixed": 1.118,
+     "best_coverage_fixed": 0.8684,
+     "power_ratio_refocused": 1.1176,
+     "best_coverage_refocused": 0.8677,
+     "sub_change_mm": [
+      0.0,
+      -1.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 3 mm": {
+     "power_ratio_fixed": 1.2823,
+     "best_coverage_fixed": 0.8953,
+     "power_ratio_refocused": 1.2784,
+     "best_coverage_refocused": 0.8916,
+     "sub_change_mm": [
+      -4.0,
+      -6.0,
+      0.0
+     ]
+    },
+    "coma x 0.5 mm": {
+     "power_ratio_fixed": 1.016,
+     "best_coverage_fixed": 0.8432,
+     "power_ratio_refocused": 1.0095,
+     "best_coverage_refocused": 0.8485,
+     "sub_change_mm": [
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    "coma x 1 mm": {
+     "power_ratio_fixed": 1.0463,
+     "best_coverage_fixed": 0.8408,
+     "power_ratio_refocused": 1.0337,
+     "best_coverage_refocused": 0.8573,
+     "sub_change_mm": [
+      -16.0,
+      0.0,
+      0.0
+     ]
+    },
+    "coma x 2 mm": {
+     "power_ratio_fixed": 1.2469,
+     "best_coverage_fixed": 0.8064,
+     "power_ratio_refocused": 1.1365,
+     "best_coverage_refocused": 0.8908,
+     "sub_change_mm": [
+      -30.0,
+      0.0,
+      1.0
+     ]
+    },
+    "coma x 3 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7449,
+     "power_ratio_refocused": 1.3193,
+     "best_coverage_refocused": 0.9477,
+     "sub_change_mm": [
+      -50.0,
+      0.0,
+      0.0
+     ]
+    },
+    "coma y 0.5 mm": {
+     "power_ratio_fixed": 1.0158,
+     "best_coverage_fixed": 0.8442,
+     "power_ratio_refocused": 1.0123,
+     "best_coverage_refocused": 0.8444,
+     "sub_change_mm": [
+      0.0,
+      -5.0,
+      0.0
+     ]
+    },
+    "coma y 1 mm": {
+     "power_ratio_fixed": 1.061,
+     "best_coverage_fixed": 0.8388,
+     "power_ratio_refocused": 1.0477,
+     "best_coverage_refocused": 0.8444,
+     "sub_change_mm": [
+      0.0,
+      -10.0,
+      0.0
+     ]
+    },
+    "coma y 2 mm": {
+     "power_ratio_fixed": 1.2611,
+     "best_coverage_fixed": 0.8215,
+     "power_ratio_refocused": 1.1998,
+     "best_coverage_refocused": 0.8391,
+     "sub_change_mm": [
+      -5.0,
+      -22.0,
+      0.0
+     ]
+    },
+    "coma y 3 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7911,
+     "power_ratio_refocused": 1.4883,
+     "best_coverage_refocused": 0.8368,
+     "sub_change_mm": [
+      -5.0,
+      -45.0,
+      0.0
+     ]
+    }
+   },
+   "pointing": {
+    "coverage": {
+     "0.0025 deg (0.8 m)": [
+      0.8195,
+      0.8233,
+      0.8205,
+      0.8205
+     ],
+     "0.005 deg (1.6 m)": [
+      0.8149,
+      0.8205,
+      0.8177,
+      0.8177
+     ],
+     "0.0075 deg (2.4 m)": [
+      0.8051,
+      0.8159,
+      0.8106,
+      0.8106
+     ],
+     "0.01 deg (3.2 m)": [
+      0.7937,
+      0.8092,
+      0.8006,
+      0.8006
+     ],
+     "0.0125 deg (4.1 m)": [
+      0.7789,
+      0.7968,
+      0.787,
+      0.787
+     ],
+     "0.015 deg (4.9 m)": [
+      0.7537,
+      0.7844,
+      0.7702,
+      0.7702
+     ],
+     "0.0175 deg (5.7 m)": [
+      0.7274,
+      0.7595,
+      0.7494,
+      0.7494
+     ],
+     "0.02 deg (6.5 m)": [
+      0.7036,
+      0.7361,
+      0.7243,
+      0.7243
+     ],
+     "0.0225 deg (7.3 m)": [
+      0.6777,
+      0.7098,
+      0.6943,
+      0.6943
+     ],
+     "0.025 deg (8.1 m)": [
+      0.6514,
+      0.6835,
+      0.659,
+      0.659
+     ],
+     "0.0275 deg (8.9 m)": [
+      0.623,
+      0.6577,
+      0.6167,
+      0.6167
+     ],
+     "0.03 deg (9.7 m)": [
+      0.5955,
+      0.6338,
+      0.5669,
+      0.5669
+     ]
+    },
+    "tolerance_x_deg": [
+     0.0075,
+     0.0075
+    ],
+    "tolerance_y_deg": [
+     0.01,
+     0.0075
+    ]
+   },
+   "sub": {
+    "translate x": {
+     "coverage": {
+      "0.5 mm": [
+       0.8226,
+       0.8229
+      ],
+      "1 mm": [
+       0.8222,
+       0.8233
+      ],
+      "2 mm": [
+       0.8216,
+       0.8233
+      ],
+      "5 mm": [
+       0.8195,
+       0.8233
+      ],
+      "10 mm": [
+       0.8135,
+       0.8209
+      ],
+      "20 mm": [
+       0.7954,
+       0.8106
+      ],
+      "50 mm": [
+       0.6572,
+       0.6923
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.11,
+      "1 mm": 0.21,
+      "2 mm": 0.35,
+      "5 mm": 0.89,
+      "10 mm": 1.57,
+      "20 mm": 3.15,
+      "50 mm": 7.87
+     },
+     "tolerance_mm": [
+      10.0,
+      10.0
+     ]
+    },
+    "translate y": {
+     "coverage": {
+      "0.5 mm": [
+       0.8226,
+       0.8226
+      ],
+      "1 mm": [
+       0.8226,
+       0.8226
+      ],
+      "2 mm": [
+       0.8216,
+       0.8216
+      ],
+      "5 mm": [
+       0.8204,
+       0.8204
+      ],
+      "10 mm": [
+       0.8151,
+       0.8151
+      ],
+      "20 mm": [
+       0.788,
+       0.788
+      ],
+      "50 mm": [
+       0.5539,
+       0.5539
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.09,
+      "1 mm": 0.21,
+      "2 mm": 0.43,
+      "5 mm": 0.9,
+      "10 mm": 1.98,
+      "20 mm": 3.94,
+      "50 mm": 9.84
+     },
+     "tolerance_mm": [
+      10.0,
+      10.0
+     ]
+    },
+    "translate z": {
+     "coverage": {
+      "0.5 mm": [
+       0.8219,
+       0.8233
+      ],
+      "1 mm": [
+       0.8212,
+       0.8233
+      ],
+      "2 mm": [
+       0.819,
+       0.8233
+      ],
+      "5 mm": [
+       0.8092,
+       0.8152
+      ],
+      "10 mm": [
+       0.7734,
+       0.7886
+      ],
+      "20 mm": [
+       0.6368,
+       0.6601
+      ],
+      "50 mm": [
+       0.2046,
+       0.2101
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.32,
+      "1 mm": 0.55,
+      "2 mm": 0.91,
+      "5 mm": 2.34,
+      "10 mm": 4.47,
+      "20 mm": 8.77,
+      "50 mm": 20.45
+     },
+     "tolerance_mm": [
+      5.0,
+      5.0
+     ]
+    },
+    "tilt about x": {
+     "coverage": {
+      "0.01 deg": [
+       0.821,
+       0.821
+      ],
+      "0.02 deg": [
+       0.8204,
+       0.8204
+      ],
+      "0.05 deg": [
+       0.8073,
+       0.8073
+      ],
+      "0.1 deg": [
+       0.7549,
+       0.7549
+      ],
+      "0.2 deg": [
+       0.4693,
+       0.4693
+      ],
+      "0.5 deg": [
+       0.0,
+       0.0
+      ]
+     },
+     "spot_shift_m": {
+      "0.01 deg": 0.68,
+      "0.02 deg": 1.1,
+      "0.05 deg": 2.73,
+      "0.1 deg": 5.5,
+      "0.2 deg": 10.97,
+      "0.5 deg": 23.59
+     },
+     "tolerance_deg": [
+      0.05,
+      0.05
+     ]
+    },
+    "tilt about y": {
+     "coverage": {
+      "0.01 deg": [
+       0.82,
+       0.8233
+      ],
+      "0.02 deg": [
+       0.8159,
+       0.8212
+      ],
+      "0.05 deg": [
+       0.7898,
+       0.8037
+      ],
+      "0.1 deg": [
+       0.6806,
+       0.7127
+      ],
+      "0.2 deg": [
+       0.4334,
+       0.4801
+      ],
+      "0.5 deg": [
+       0.0,
+       0.0
+      ]
+     },
+     "spot_shift_m": {
+      "0.01 deg": 0.8,
+      "0.02 deg": 1.47,
+      "0.05 deg": 3.74,
+      "0.1 deg": 7.23,
+      "0.2 deg": 14.51,
+      "0.5 deg": 27.48
+     },
+     "tolerance_deg": [
+      0.02,
+      0.02
+     ]
+    }
+   }
+  },
+  {
+   "altitude_kft": 70,
+   "range_m": 20135.6,
+   "sub_setting_mm": [
+    -82.99,
+    31.7
+   ],
+   "p0_source_kW": 65.94,
+   "p_op_source_kW": 69.85,
+   "coverage_at_p_op": 0.8485,
+   "fine_grid_check_pct": 0.04,
+   "surface": {
+    "c 0.5 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0142,
+     "power_ratio_p90": 1.0165,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.8389
+    },
+    "c 0.5 m, sigma 1 mm": {
+     "power_ratio_median": 1.0561,
+     "power_ratio_p90": 1.0568,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.8044
+    },
+    "c 0.5 m, sigma 2 mm": {
+     "power_ratio_median": 1.2329,
+     "power_ratio_p90": 1.237,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.2289,
+     "coverage_at_p_op_median": 0.6197
+    },
+    "c 0.5 m, sigma 3 mm": {
+     "power_ratio_median": 1.5852,
+     "power_ratio_p90": 1.6004,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.59,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 0.5 m, sigma 5 mm": {
+     "power_ratio_median": 3.6884,
+     "power_ratio_p90": 3.7541,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.626,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 2 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0148,
+     "power_ratio_p90": 1.019,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.8387
+    },
+    "c 2 m, sigma 1 mm": {
+     "power_ratio_median": 1.0567,
+     "power_ratio_p90": 1.0594,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.8029
+    },
+    "c 2 m, sigma 2 mm": {
+     "power_ratio_median": 1.2307,
+     "power_ratio_p90": 1.2408,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.2289,
+     "coverage_at_p_op_median": 0.6292
+    },
+    "c 2 m, sigma 3 mm": {
+     "power_ratio_median": 1.5791,
+     "power_ratio_p90": 1.6161,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.59,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 2 m, sigma 5 mm": {
+     "power_ratio_median": 3.6072,
+     "power_ratio_p90": 4.0853,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.626,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 8 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0116,
+     "power_ratio_p90": 1.028,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.8412
+    },
+    "c 8 m, sigma 1 mm": {
+     "power_ratio_median": 1.0494,
+     "power_ratio_p90": 1.0851,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.8086
+    },
+    "c 8 m, sigma 2 mm": {
+     "power_ratio_median": 1.2855,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 50.0,
+     "ruze_ratio": 1.2289,
+     "coverage_at_p_op_median": 0.6545
+    },
+    "c 8 m, sigma 3 mm": {
+     "power_ratio_median": 1.5188,
+     "power_ratio_p90": Infinity,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.59,
+     "coverage_at_p_op_median": 0.0659
+    },
+    "c 8 m, sigma 5 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.626,
+     "coverage_at_p_op_median": 0.0
+    }
+   },
+   "deformation": {
+    "defocus 0.5 mm": {
+     "power_ratio_fixed": 1.0221,
+     "best_coverage_fixed": 0.8998,
+     "power_ratio_refocused": 1.0208,
+     "best_coverage_refocused": 0.8998,
+     "sub_change_mm": [
+      -5.0,
+      0.0,
+      1.0
+     ]
+    },
+    "defocus 1 mm": {
+     "power_ratio_fixed": 1.0674,
+     "best_coverage_fixed": 0.8998,
+     "power_ratio_refocused": 1.0642,
+     "best_coverage_refocused": 0.8998,
+     "sub_change_mm": [
+      -4.0,
+      0.0,
+      1.0
+     ]
+    },
+    "defocus 2 mm": {
+     "power_ratio_fixed": 1.2431,
+     "best_coverage_fixed": 0.9087,
+     "power_ratio_refocused": 1.1092,
+     "best_coverage_refocused": 0.902,
+     "sub_change_mm": [
+      -74.0,
+      0.0,
+      26.0
+     ]
+    },
+    "defocus 3 mm": {
+     "power_ratio_fixed": 1.5855,
+     "best_coverage_fixed": 0.9285,
+     "power_ratio_refocused": 1.1698,
+     "best_coverage_refocused": 0.9042,
+     "sub_change_mm": [
+      -144.0,
+      0.0,
+      51.0
+     ]
+    },
+    "astigmatism 0 0.5 mm": {
+     "power_ratio_fixed": 0.9973,
+     "best_coverage_fixed": 0.902,
+     "power_ratio_refocused": 0.9973,
+     "best_coverage_refocused": 0.902,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 0 1 mm": {
+     "power_ratio_fixed": 1.0089,
+     "best_coverage_fixed": 0.9065,
+     "power_ratio_refocused": 1.0068,
+     "best_coverage_refocused": 0.9042,
+     "sub_change_mm": [
+      -3.0,
+      1.0,
+      -1.0
+     ]
+    },
+    "astigmatism 0 2 mm": {
+     "power_ratio_fixed": 1.076,
+     "best_coverage_fixed": 0.9209,
+     "power_ratio_refocused": 1.0704,
+     "best_coverage_refocused": 0.9213,
+     "sub_change_mm": [
+      -5.0,
+      0.0,
+      -1.0
+     ]
+    },
+    "astigmatism 0 3 mm": {
+     "power_ratio_fixed": 1.2096,
+     "best_coverage_fixed": 0.9484,
+     "power_ratio_refocused": 1.2027,
+     "best_coverage_refocused": 0.9434,
+     "sub_change_mm": [
+      -11.0,
+      0.0,
+      1.0
+     ]
+    },
+    "astigmatism 45 0.5 mm": {
+     "power_ratio_fixed": 1.0074,
+     "best_coverage_fixed": 0.8998,
+     "power_ratio_refocused": 1.0074,
+     "best_coverage_refocused": 0.8998,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 1 mm": {
+     "power_ratio_fixed": 1.0296,
+     "best_coverage_fixed": 0.9042,
+     "power_ratio_refocused": 1.0296,
+     "best_coverage_refocused": 0.9042,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 2 mm": {
+     "power_ratio_fixed": 1.1225,
+     "best_coverage_fixed": 0.9195,
+     "power_ratio_refocused": 1.1225,
+     "best_coverage_refocused": 0.9195,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 3 mm": {
+     "power_ratio_fixed": 1.2928,
+     "best_coverage_fixed": 0.9443,
+     "power_ratio_refocused": 1.2899,
+     "best_coverage_refocused": 0.9409,
+     "sub_change_mm": [
+      -1.0,
+      -6.0,
+      0.0
+     ]
+    },
+    "coma x 0.5 mm": {
+     "power_ratio_fixed": 1.0182,
+     "best_coverage_fixed": 0.8914,
+     "power_ratio_refocused": 1.0099,
+     "best_coverage_refocused": 0.9042,
+     "sub_change_mm": [
+      -12.0,
+      0.0,
+      1.0
+     ]
+    },
+    "coma x 1 mm": {
+     "power_ratio_fixed": 1.0524,
+     "best_coverage_fixed": 0.8807,
+     "power_ratio_refocused": 1.0371,
+     "best_coverage_refocused": 0.911,
+     "sub_change_mm": [
+      -16.0,
+      1.0,
+      0.0
+     ]
+    },
+    "coma x 2 mm": {
+     "power_ratio_fixed": 1.2728,
+     "best_coverage_fixed": 0.8257,
+     "power_ratio_refocused": 1.1474,
+     "best_coverage_refocused": 0.939,
+     "sub_change_mm": [
+      -29.0,
+      0.0,
+      0.0
+     ]
+    },
+    "coma x 3 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7566,
+     "power_ratio_refocused": 1.3432,
+     "best_coverage_refocused": 0.9876,
+     "sub_change_mm": [
+      -55.0,
+      0.0,
+      0.0
+     ]
+    },
+    "coma y 0.5 mm": {
+     "power_ratio_fixed": 1.0155,
+     "best_coverage_fixed": 0.8992,
+     "power_ratio_refocused": 1.0119,
+     "best_coverage_refocused": 0.8998,
+     "sub_change_mm": [
+      0.0,
+      -5.0,
+      0.0
+     ]
+    },
+    "coma y 1 mm": {
+     "power_ratio_fixed": 1.0599,
+     "best_coverage_fixed": 0.8937,
+     "power_ratio_refocused": 1.0474,
+     "best_coverage_refocused": 0.8987,
+     "sub_change_mm": [
+      0.0,
+      -10.0,
+      0.0
+     ]
+    },
+    "coma y 2 mm": {
+     "power_ratio_fixed": 1.2565,
+     "best_coverage_fixed": 0.8761,
+     "power_ratio_refocused": 1.1995,
+     "best_coverage_refocused": 0.8908,
+     "sub_change_mm": [
+      -4.0,
+      -21.0,
+      1.0
+     ]
+    },
+    "coma y 3 mm": {
+     "power_ratio_fixed": 1.6872,
+     "best_coverage_fixed": 0.8456,
+     "power_ratio_refocused": 1.4897,
+     "best_coverage_refocused": 0.8921,
+     "sub_change_mm": [
+      -4.0,
+      -45.0,
+      1.0
+     ]
+    }
+   },
+   "pointing": {
+    "coverage": {
+     "0.0025 deg (0.9 m)": [
+      0.8477,
+      0.8528,
+      0.8485,
+      0.8485
+     ],
+     "0.005 deg (1.8 m)": [
+      0.8353,
+      0.8472,
+      0.8433,
+      0.8433
+     ],
+     "0.0075 deg (2.6 m)": [
+      0.8229,
+      0.8436,
+      0.836,
+      0.836
+     ],
+     "0.01 deg (3.5 m)": [
+      0.8037,
+      0.8298,
+      0.825,
+      0.825
+     ],
+     "0.0125 deg (4.4 m)": [
+      0.7789,
+      0.8174,
+      0.8108,
+      0.8108
+     ],
+     "0.015 deg (5.3 m)": [
+      0.7507,
+      0.7927,
+      0.7923,
+      0.7923
+     ],
+     "0.0175 deg (6.2 m)": [
+      0.7244,
+      0.7679,
+      0.769,
+      0.769
+     ],
+     "0.02 deg (7.0 m)": [
+      0.6981,
+      0.742,
+      0.7406,
+      0.7406
+     ],
+     "0.0225 deg (7.9 m)": [
+      0.6689,
+      0.7127,
+      0.7067,
+      0.7067
+     ],
+     "0.025 deg (8.8 m)": [
+      0.6426,
+      0.6864,
+      0.6657,
+      0.6657
+     ],
+     "0.0275 deg (9.7 m)": [
+      0.6092,
+      0.6572,
+      0.6172,
+      0.6172
+     ],
+     "0.03 deg (10.5 m)": [
+      0.5783,
+      0.6309,
+      0.5577,
+      0.5577
+     ]
+    },
+    "tolerance_x_deg": [
+     0.01,
+     0.005
+    ],
+    "tolerance_y_deg": [
+     0.0125,
+     0.0075
+    ]
+   },
+   "sub": {
+    "translate x": {
+     "coverage": {
+      "0.5 mm": [
+       0.8482,
+       0.8489
+      ],
+      "1 mm": [
+       0.8479,
+       0.8492
+      ],
+      "2 mm": [
+       0.8491,
+       0.8499
+      ],
+      "5 mm": [
+       0.8455,
+       0.8506
+      ],
+      "10 mm": [
+       0.8367,
+       0.8475
+      ],
+      "20 mm": [
+       0.8092,
+       0.8326
+      ],
+      "50 mm": [
+       0.6484,
+       0.6952
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.14,
+      "1 mm": 0.27,
+      "2 mm": 0.36,
+      "5 mm": 0.89,
+      "10 mm": 1.78,
+      "20 mm": 3.44,
+      "50 mm": 8.52
+     },
+     "tolerance_mm": [
+      20.0,
+      10.0
+     ]
+    },
+    "translate y": {
+     "coverage": {
+      "0.5 mm": [
+       0.8485,
+       0.8485
+      ],
+      "1 mm": [
+       0.8485,
+       0.8485
+      ],
+      "2 mm": [
+       0.8485,
+       0.8485
+      ],
+      "5 mm": [
+       0.8473,
+       0.8473
+      ],
+      "10 mm": [
+       0.8409,
+       0.8409
+      ],
+      "20 mm": [
+       0.8119,
+       0.8119
+      ],
+      "50 mm": [
+       0.5433,
+       0.5433
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.11,
+      "1 mm": 0.24,
+      "2 mm": 0.55,
+      "5 mm": 0.98,
+      "10 mm": 2.19,
+      "20 mm": 4.14,
+      "50 mm": 10.59
+     },
+     "tolerance_mm": [
+      20.0,
+      10.0
+     ]
+    },
+    "translate z": {
+     "coverage": {
+      "0.5 mm": [
+       0.8501,
+       0.8518
+      ],
+      "1 mm": [
+       0.8468,
+       0.8503
+      ],
+      "2 mm": [
+       0.8451,
+       0.8503
+      ],
+      "5 mm": [
+       0.8284,
+       0.8424
+      ],
+      "10 mm": [
+       0.7707,
+       0.8092
+      ],
+      "20 mm": [
+       0.623,
+       0.6601
+      ],
+      "50 mm": [
+       0.1606,
+       0.1798
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.29,
+      "1 mm": 0.42,
+      "2 mm": 0.97,
+      "5 mm": 2.4,
+      "10 mm": 4.72,
+      "20 mm": 9.43,
+      "50 mm": 21.21
+     },
+     "tolerance_mm": [
+      5.0,
+      2.0
+     ]
+    },
+    "tilt about x": {
+     "coverage": {
+      "0.01 deg": [
+       0.8485,
+       0.8485
+      ],
+      "0.02 deg": [
+       0.8459,
+       0.8459
+      ],
+      "0.05 deg": [
+       0.832,
+       0.832
+      ],
+      "0.1 deg": [
+       0.7748,
+       0.7748
+      ],
+      "0.2 deg": [
+       0.4385,
+       0.4385
+      ],
+      "0.5 deg": [
+       0.0,
+       0.0
+      ]
+     },
+     "spot_shift_m": {
+      "0.01 deg": 0.71,
+      "0.02 deg": 1.09,
+      "0.05 deg": 2.95,
+      "0.1 deg": 5.84,
+      "0.2 deg": 11.82,
+      "0.5 deg": 24.06
+     },
+     "tolerance_deg": [
+      0.05,
+      0.05
+     ]
+    },
+    "tilt about y": {
+     "coverage": {
+      "0.01 deg": [
+       0.8473,
+       0.8506
+      ],
+      "0.02 deg": [
+       0.8381,
+       0.8479
+      ],
+      "0.05 deg": [
+       0.7927,
+       0.8243
+      ],
+      "0.1 deg": [
+       0.6747,
+       0.7157
+      ],
+      "0.2 deg": [
+       0.4071,
+       0.463
+      ],
+      "0.5 deg": [
+       0.0,
+       0.0
+      ]
+     },
+     "spot_shift_m": {
+      "0.01 deg": 0.76,
+      "0.02 deg": 1.57,
+      "0.05 deg": 3.9,
+      "0.1 deg": 7.85,
+      "0.2 deg": 15.47,
+      "0.5 deg": 28.02
+     },
+     "tolerance_deg": [
+      0.02,
+      0.02
+     ]
+    }
+   }
+  },
+  {
+   "altitude_kft": 75,
+   "range_m": 21652.6,
+   "sub_setting_mm": [
+    -80.91,
+    30.66
+   ],
+   "p0_source_kW": 72.58,
+   "p_op_source_kW": 76.88,
+   "coverage_at_p_op": 0.8585,
+   "fine_grid_check_pct": 0.03,
+   "surface": {
+    "c 0.5 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.014,
+     "power_ratio_p90": 1.0146,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.8441
+    },
+    "c 0.5 m, sigma 1 mm": {
+     "power_ratio_median": 1.0543,
+     "power_ratio_p90": 1.0561,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.8048
+    },
+    "c 0.5 m, sigma 2 mm": {
+     "power_ratio_median": 1.2325,
+     "power_ratio_p90": 1.2362,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.2289,
+     "coverage_at_p_op_median": 0.5849
+    },
+    "c 0.5 m, sigma 3 mm": {
+     "power_ratio_median": 1.5852,
+     "power_ratio_p90": 1.5986,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.59,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 0.5 m, sigma 5 mm": {
+     "power_ratio_median": 3.6849,
+     "power_ratio_p90": 3.7441,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.626,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 2 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0148,
+     "power_ratio_p90": 1.0185,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.8444
+    },
+    "c 2 m, sigma 1 mm": {
+     "power_ratio_median": 1.0554,
+     "power_ratio_p90": 1.0592,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.8036
+    },
+    "c 2 m, sigma 2 mm": {
+     "power_ratio_median": 1.2276,
+     "power_ratio_p90": 1.2384,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.2289,
+     "coverage_at_p_op_median": 0.595
+    },
+    "c 2 m, sigma 3 mm": {
+     "power_ratio_median": 1.5793,
+     "power_ratio_p90": 1.6135,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.59,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 2 m, sigma 5 mm": {
+     "power_ratio_median": 3.6231,
+     "power_ratio_p90": 4.0599,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.626,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 8 m, sigma 0.5 mm": {
+     "power_ratio_median": 1.0116,
+     "power_ratio_p90": 1.0248,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.013,
+     "coverage_at_p_op_median": 0.8479
+    },
+    "c 8 m, sigma 1 mm": {
+     "power_ratio_median": 1.0492,
+     "power_ratio_p90": 1.0794,
+     "feasible_pct": 100.0,
+     "ruze_ratio": 1.0529,
+     "coverage_at_p_op_median": 0.8106
+    },
+    "c 8 m, sigma 2 mm": {
+     "power_ratio_median": 1.2774,
+     "power_ratio_p90": Infinity,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.2289,
+     "coverage_at_p_op_median": 0.6293
+    },
+    "c 8 m, sigma 3 mm": {
+     "power_ratio_median": 1.5449,
+     "power_ratio_p90": 1.6419,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 1.59,
+     "coverage_at_p_op_median": 0.0
+    },
+    "c 8 m, sigma 5 mm": {
+     "power_ratio_median": Infinity,
+     "power_ratio_p90": NaN,
+     "feasible_pct": 0.0,
+     "ruze_ratio": 3.626,
+     "coverage_at_p_op_median": 0.0
+    }
+   },
+   "deformation": {
+    "defocus 0.5 mm": {
+     "power_ratio_fixed": 1.0196,
+     "best_coverage_fixed": 0.9457,
+     "power_ratio_refocused": 1.0196,
+     "best_coverage_refocused": 0.9457,
+     "sub_change_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "defocus 1 mm": {
+     "power_ratio_fixed": 1.0627,
+     "best_coverage_fixed": 0.9457,
+     "power_ratio_refocused": 1.0487,
+     "best_coverage_refocused": 0.9474,
+     "sub_change_mm": [
+      -15.0,
+      0.0,
+      5.0
+     ]
+    },
+    "defocus 2 mm": {
+     "power_ratio_fixed": 1.2318,
+     "best_coverage_fixed": 0.9529,
+     "power_ratio_refocused": 1.0789,
+     "best_coverage_refocused": 0.9519,
+     "sub_change_mm": [
+      -101.0,
+      0.0,
+      35.0
+     ]
+    },
+    "defocus 3 mm": {
+     "power_ratio_fixed": 1.5662,
+     "best_coverage_fixed": 0.9684,
+     "power_ratio_refocused": 1.1327,
+     "best_coverage_refocused": 0.9546,
+     "sub_change_mm": [
+      -171.0,
+      0.0,
+      60.0
+     ]
+    },
+    "astigmatism 0 0.5 mm": {
+     "power_ratio_fixed": 0.9979,
+     "best_coverage_fixed": 0.9457,
+     "power_ratio_refocused": 0.9968,
+     "best_coverage_refocused": 0.9474,
+     "sub_change_mm": [
+      -3.0,
+      0.0,
+      -1.0
+     ]
+    },
+    "astigmatism 0 1 mm": {
+     "power_ratio_fixed": 1.0101,
+     "best_coverage_fixed": 0.9479,
+     "power_ratio_refocused": 1.0085,
+     "best_coverage_refocused": 0.9519,
+     "sub_change_mm": [
+      -4.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 0 2 mm": {
+     "power_ratio_fixed": 1.0784,
+     "best_coverage_fixed": 0.9629,
+     "power_ratio_refocused": 1.0754,
+     "best_coverage_refocused": 0.9615,
+     "sub_change_mm": [
+      -10.0,
+      0.0,
+      1.0
+     ]
+    },
+    "astigmatism 0 3 mm": {
+     "power_ratio_fixed": 1.2211,
+     "best_coverage_fixed": 0.9835,
+     "power_ratio_refocused": 1.2153,
+     "best_coverage_refocused": 0.9807,
+     "sub_change_mm": [
+      -10.0,
+      0.0,
+      1.0
+     ]
+    },
+    "astigmatism 45 0.5 mm": {
+     "power_ratio_fixed": 1.0075,
+     "best_coverage_fixed": 0.9457,
+     "power_ratio_refocused": 1.0074,
+     "best_coverage_refocused": 0.9474,
+     "sub_change_mm": [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 1 mm": {
+     "power_ratio_fixed": 1.0303,
+     "best_coverage_fixed": 0.9493,
+     "power_ratio_refocused": 1.03,
+     "best_coverage_refocused": 0.951,
+     "sub_change_mm": [
+      -1.0,
+      -1.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 2 mm": {
+     "power_ratio_fixed": 1.1256,
+     "best_coverage_fixed": 0.9629,
+     "power_ratio_refocused": 1.1247,
+     "best_coverage_refocused": 0.9629,
+     "sub_change_mm": [
+      0.0,
+      -1.0,
+      0.0
+     ]
+    },
+    "astigmatism 45 3 mm": {
+     "power_ratio_fixed": 1.3014,
+     "best_coverage_fixed": 0.9821,
+     "power_ratio_refocused": 1.2978,
+     "best_coverage_refocused": 0.9807,
+     "sub_change_mm": [
+      0.0,
+      -7.0,
+      0.0
+     ]
+    },
+    "coma x 0.5 mm": {
+     "power_ratio_fixed": 1.0154,
+     "best_coverage_fixed": 0.9354,
+     "power_ratio_refocused": 1.0108,
+     "best_coverage_refocused": 0.9493,
+     "sub_change_mm": [
+      -13.0,
+      0.0,
+      0.0
+     ]
+    },
+    "coma x 1 mm": {
+     "power_ratio_fixed": 1.0524,
+     "best_coverage_fixed": 0.9091,
+     "power_ratio_refocused": 1.0386,
+     "best_coverage_refocused": 0.9551,
+     "sub_change_mm": [
+      -13.0,
+      0.0,
+      0.0
+     ]
+    },
+    "coma x 2 mm": {
+     "power_ratio_fixed": 1.2717,
+     "best_coverage_fixed": 0.8504,
+     "power_ratio_refocused": 1.1543,
+     "best_coverage_refocused": 0.9807,
+     "sub_change_mm": [
+      -30.0,
+      0.0,
+      0.0
+     ]
+    },
+    "coma x 3 mm": {
+     "power_ratio_fixed": Infinity,
+     "best_coverage_fixed": 0.7789,
+     "power_ratio_refocused": 1.3622,
+     "best_coverage_refocused": 1.0,
+     "sub_change_mm": [
+      -54.0,
+      0.0,
+      0.0
+     ]
+    },
+    "coma y 0.5 mm": {
+     "power_ratio_fixed": 1.0152,
+     "best_coverage_fixed": 0.9432,
+     "power_ratio_refocused": 1.012,
+     "best_coverage_refocused": 0.9457,
+     "sub_change_mm": [
+      0.0,
+      -5.0,
+      0.0
+     ]
+    },
+    "coma y 1 mm": {
+     "power_ratio_fixed": 1.0586,
+     "best_coverage_fixed": 0.9393,
+     "power_ratio_refocused": 1.0472,
+     "best_coverage_refocused": 0.9421,
+     "sub_change_mm": [
+      0.0,
+      -10.0,
+      0.0
+     ]
+    },
+    "coma y 2 mm": {
+     "power_ratio_fixed": 1.252,
+     "best_coverage_fixed": 0.9249,
+     "power_ratio_refocused": 1.1986,
+     "best_coverage_refocused": 0.941,
+     "sub_change_mm": [
+      1.0,
+      -20.0,
+      -1.0
+     ]
+    },
+    "coma y 3 mm": {
+     "power_ratio_fixed": 1.6744,
+     "best_coverage_fixed": 0.8969,
+     "power_ratio_refocused": 1.4877,
+     "best_coverage_refocused": 0.9373,
+     "sub_change_mm": [
+      -5.0,
+      -37.0,
+      0.0
+     ]
+    }
+   },
+   "pointing": {
+    "coverage": {
+     "0.0025 deg (0.9 m)": [
+      0.8551,
+      0.8595,
+      0.8557,
+      0.8557
+     ],
+     "0.005 deg (1.9 m)": [
+      0.8432,
+      0.8535,
+      0.8508,
+      0.8508
+     ],
+     "0.0075 deg (2.8 m)": [
+      0.8271,
+      0.8449,
+      0.842,
+      0.842
+     ],
+     "0.01 deg (3.8 m)": [
+      0.8037,
+      0.8312,
+      0.8298,
+      0.8298
+     ],
+     "0.0125 deg (4.7 m)": [
+      0.7762,
+      0.8119,
+      0.8137,
+      0.8137
+     ],
+     "0.015 deg (5.7 m)": [
+      0.7478,
+      0.7844,
+      0.7922,
+      0.7922
+     ],
+     "0.0175 deg (6.6 m)": [
+      0.7186,
+      0.7566,
+      0.765,
+      0.765
+     ],
+     "0.02 deg (7.6 m)": [
+      0.6894,
+      0.7274,
+      0.732,
+      0.732
+     ],
+     "0.0225 deg (8.5 m)": [
+      0.6586,
+      0.6952,
+      0.6915,
+      0.6915
+     ],
+     "0.025 deg (9.4 m)": [
+      0.6264,
+      0.666,
+      0.6424,
+      0.6424
+     ],
+     "0.0275 deg (10.4 m)": [
+      0.5921,
+      0.6368,
+      0.5835,
+      0.5835
+     ],
+     "0.03 deg (11.3 m)": [
+      0.5577,
+      0.6075,
+      0.5083,
+      0.5083
+     ]
+    },
+    "tolerance_x_deg": [
+     0.01,
+     0.005
+    ],
+    "tolerance_y_deg": [
+     0.0125,
+     0.0075
+    ]
+   },
+   "sub": {
+    "translate x": {
+     "coverage": {
+      "0.5 mm": [
+       0.8582,
+       0.8589
+      ],
+      "1 mm": [
+       0.8578,
+       0.8592
+      ],
+      "2 mm": [
+       0.8571,
+       0.8595
+      ],
+      "5 mm": [
+       0.8551,
+       0.8573
+      ],
+      "10 mm": [
+       0.8422,
+       0.8539
+      ],
+      "20 mm": [
+       0.8092,
+       0.8348
+      ],
+      "50 mm": [
+       0.6368,
+       0.6747
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.11,
+      "1 mm": 0.2,
+      "2 mm": 0.33,
+      "5 mm": 1.12,
+      "10 mm": 1.8,
+      "20 mm": 3.55,
+      "50 mm": 9.17
+     },
+     "tolerance_mm": [
+      20.0,
+      10.0
+     ]
+    },
+    "translate y": {
+     "coverage": {
+      "0.5 mm": [
+       0.8585,
+       0.8585
+      ],
+      "1 mm": [
+       0.8585,
+       0.8585
+      ],
+      "2 mm": [
+       0.8585,
+       0.8585
+      ],
+      "5 mm": [
+       0.8537,
+       0.8537
+      ],
+      "10 mm": [
+       0.8476,
+       0.8476
+      ],
+      "20 mm": [
+       0.8149,
+       0.8149
+      ],
+      "50 mm": [
+       0.4866,
+       0.4866
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.13,
+      "1 mm": 0.26,
+      "2 mm": 0.49,
+      "5 mm": 1.12,
+      "10 mm": 2.29,
+      "20 mm": 4.5,
+      "50 mm": 11.49
+     },
+     "tolerance_mm": [
+      20.0,
+      10.0
+     ]
+    },
+    "translate z": {
+     "coverage": {
+      "0.5 mm": [
+       0.8575,
+       0.8573
+      ],
+      "1 mm": [
+       0.8542,
+       0.8573
+      ],
+      "2 mm": [
+       0.8547,
+       0.857
+      ],
+      "5 mm": [
+       0.8339,
+       0.8477
+      ],
+      "10 mm": [
+       0.7679,
+       0.8009
+      ],
+      "20 mm": [
+       0.6058,
+       0.6397
+      ],
+      "50 mm": [
+       0.1116,
+       0.1276
+      ]
+     },
+     "spot_shift_m": {
+      "0.5 mm": 0.22,
+      "1 mm": 0.46,
+      "2 mm": 1.15,
+      "5 mm": 2.71,
+      "10 mm": 5.02,
+      "20 mm": 10.29,
+      "50 mm": 21.8
+     },
+     "tolerance_mm": [
+      5.0,
+      2.0
+     ]
+    },
+    "tilt about x": {
+     "coverage": {
+      "0.01 deg": [
+       0.8574,
+       0.8574
+      ],
+      "0.02 deg": [
+       0.8537,
+       0.8537
+      ],
+      "0.05 deg": [
+       0.8376,
+       0.8376
+      ],
+      "0.1 deg": [
+       0.7727,
+       0.7727
+      ],
+      "0.2 deg": [
+       0.3407,
+       0.3407
+      ],
+      "0.5 deg": [
+       0.0,
+       0.0
+      ]
+     },
+     "spot_shift_m": {
+      "0.01 deg": 0.65,
+      "0.02 deg": 1.27,
+      "0.05 deg": 3.23,
+      "0.1 deg": 6.41,
+      "0.2 deg": 12.79,
+      "0.5 deg": 24.6
+     },
+     "tolerance_deg": [
+      0.05,
+      0.02
+     ]
+    },
+    "tilt about y": {
+     "coverage": {
+      "0.01 deg": [
+       0.8554,
+       0.8595
+      ],
+      "0.02 deg": [
+       0.8463,
+       0.8568
+      ],
+      "0.05 deg": [
+       0.7927,
+       0.8271
+      ],
+      "0.1 deg": [
+       0.6631,
+       0.701
+      ],
+      "0.2 deg": [
+       0.3779,
+       0.4251
+      ],
+      "0.5 deg": [
+       0.0,
+       0.0
+      ]
+     },
+     "spot_shift_m": {
+      "0.01 deg": 1.03,
+      "0.02 deg": 1.69,
+      "0.05 deg": 4.31,
+      "0.1 deg": 8.3,
+      "0.2 deg": 16.42,
+      "0.5 deg": 28.28
+     },
+     "tolerance_deg": [
+      0.02,
+      0.02
+     ]
+    }
+   }
+  }
+ ],
+ "sub_stroke_mm": {
+  "x": [
+   -324.69,
+   -80.91
+  ],
+  "z": [
+   30.66,
+   112.24
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+  variant (64, 3, 0) 112.8 kW
+  variant (256, 6, 1) 112.8 kW
+  variant (128, 4, 2) 112.8 kW
+cassegrain         30.0 m -> D:\reflector_design\designs\phase3_scoping\cassegrain_30m  112.8 kW  (85 s)
+  variant (64, 3, 0) 99.2 kW
+  variant (256, 6, 1) 99.2 kW
+  variant (128, 4, 2) 99.2 kW
+cassegrain         32.5 m -> D:\reflector_design\designs\phase3_scoping\cassegrain_32.5m  99.2 kW  (87 s)
+  variant (64, 3, 0) 90.3 kW
+  variant (256, 6, 1) 90.3 kW
+  variant (128, 4, 2) 90.3 kW
+cassegrain         35.0 m -> D:\reflector_design\designs\phase3_scoping\cassegrain_35m  90.3 kW  (89 s)
+  variant (64, 3, 0) 85.6 kW
+  variant (256, 6, 1) 85.6 kW
+  variant (128, 4, 2) 85.6 kW
+cassegrain         37.5 m -> D:\reflector_design\designs\phase3_scoping\cassegrain_37.5m  85.6 kW  (104 s)
+  variant (64, 3, 0) 83.3 kW
+  variant (256, 6, 1) 83.3 kW
+  variant (128, 4, 2) 83.3 kW
+cassegrain         40.0 m -> D:\reflector_design\designs\phase3_scoping\cassegrain_40m  83.3 kW  (105 s)

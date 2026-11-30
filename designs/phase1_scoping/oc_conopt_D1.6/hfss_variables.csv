@@ -1,0 +1,20 @@
+name,value,meaning
+D,1600.0000mm,main projected aperture
+f,1589.8039mm,main focal length
+H,1200.0000mm,aperture-centre offset
+psi0,0.686621,main rim-cone axis (rad)
+psie,0.436332,main rim-cone half-angle (rad)
+a,99.8571mm,hyperbola semi-transverse axis
+c,275.1685mm,hyperbola half focal distance
+beta,0.222166,"sub axis tilt, F->Fp from -Z towards -X (rad)"
+xF,-121.2626mm,feed phase centre x
+zF,1052.9927mm,feed phase centre z
+zap,629.0084mm,aperture plane (highest main-rim point); ranges are measured from here
+sub_dx,0mm,subreflector shift x (operating table)
+sub_dz,0mm,subreflector shift z (operating table)
+ah,134.6250mm,horn aperture radius
+aw,17.7519mm,waveguide radius
+Lh,1260.7502mm,flare length
+Lw,24.9352mm,waveguide length
+pc,156.1976mm,phase centre behind the mouth
+tw,3mm,wall thickness

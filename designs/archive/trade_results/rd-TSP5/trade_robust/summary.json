@@ -1,0 +1,725 @@
+[
+ {
+  "key": "offset_gregorian_H2",
+  "timing_s": {
+   "total_s": 5654.2,
+   "refine_s": 200.5,
+   "workers": 3
+  },
+  "n_settings": 2511,
+  "least": {
+   "F2": {
+    "n_feasible": 132,
+    "worst_kW": 93.172,
+    "worst_case": "R 24.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 88.493,
+    "edge": false,
+    "park_mm": null,
+    "heading": {
+     "0": {
+      "worst_kW": 87.473,
+      "n_feasible": 67,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 93.172,
+      "n_feasible": 65,
+      "n_cases": 70
+     }
+    }
+   },
+   "F1_feas": {
+    "n_feasible": 132,
+    "worst_kW": 93.172,
+    "worst_case": "R 24.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 88.493,
+    "edge": false,
+    "park_mm": [
+     -3.15,
+     3.88
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": 87.473,
+      "n_feasible": 67,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 93.172,
+      "n_feasible": 65,
+      "n_cases": 70
+     }
+    }
+   },
+   "F0_feas": {
+    "n_feasible": 100,
+    "worst_kW": Infinity,
+    "worst_case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "short_worst_kW": Infinity,
+    "edge": false,
+    "park_mm": [
+     -11.15,
+     15.38
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": Infinity,
+      "n_feasible": 55,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": Infinity,
+      "n_feasible": 45,
+      "n_cases": 70
+     }
+    }
+   }
+  },
+  "robust": {
+   "F2": {
+    "n_feasible": 69,
+    "worst_kW": 122.775,
+    "worst_case": "R 15.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 122.775,
+    "edge": false,
+    "park_mm": null,
+    "heading": {
+     "0": {
+      "worst_kW": 117.966,
+      "n_feasible": 40,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 122.775,
+      "n_feasible": 29,
+      "n_cases": 70
+     }
+    }
+   },
+   "F1_feas": {
+    "n_feasible": 69,
+    "worst_kW": 122.775,
+    "worst_case": "R 15.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 122.775,
+    "edge": false,
+    "park_mm": [
+     9.45,
+     -11.65
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": 117.966,
+      "n_feasible": 40,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 122.775,
+      "n_feasible": 29,
+      "n_cases": 70
+     }
+    }
+   },
+   "F0_feas": {
+    "n_feasible": 56,
+    "worst_kW": Infinity,
+    "worst_case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "short_worst_kW": Infinity,
+    "edge": false,
+    "park_mm": [
+     -14.3,
+     19.26
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": Infinity,
+      "n_feasible": 32,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": Infinity,
+      "n_feasible": 24,
+      "n_cases": 70
+     }
+    }
+   }
+  },
+  "rank_least": 1,
+  "rank_robust": 2
+ },
+ {
+  "key": "cassegrain_fd0.40_sub2.0m_H2",
+  "timing_s": {
+   "total_s": 173.6,
+   "refine_s": 11.5,
+   "workers": 3
+  },
+  "n_settings": 327,
+  "least": {
+   "F2": {
+    "n_feasible": 119,
+    "worst_kW": 100.952,
+    "worst_case": "R 24.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 87.47,
+    "edge": false,
+    "park_mm": null,
+    "heading": {
+     "0": {
+      "worst_kW": 95.393,
+      "n_feasible": 61,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 100.952,
+      "n_feasible": 58,
+      "n_cases": 70
+     }
+    }
+   },
+   "F1_feas": {
+    "n_feasible": 119,
+    "worst_kW": 100.952,
+    "worst_case": "R 24.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 87.47,
+    "edge": false,
+    "park_mm": [
+     -38.0
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": 95.393,
+      "n_feasible": 61,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 100.952,
+      "n_feasible": 58,
+      "n_cases": 70
+     }
+    }
+   },
+   "F0_feas": {
+    "n_feasible": 96,
+    "worst_kW": Infinity,
+    "worst_case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "short_worst_kW": Infinity,
+    "edge": false,
+    "park_mm": [
+     8.0
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": Infinity,
+      "n_feasible": 51,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": Infinity,
+      "n_feasible": 45,
+      "n_cases": 70
+     }
+    }
+   }
+  },
+  "robust": {
+   "F2": {
+    "n_feasible": 61,
+    "worst_kW": 126.961,
+    "worst_case": "R 15.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 126.961,
+    "edge": false,
+    "park_mm": null,
+    "heading": {
+     "0": {
+      "worst_kW": 110.106,
+      "n_feasible": 37,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 126.961,
+      "n_feasible": 24,
+      "n_cases": 70
+     }
+    }
+   },
+   "F1_feas": {
+    "n_feasible": 61,
+    "worst_kW": 126.961,
+    "worst_case": "R 15.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 126.961,
+    "edge": false,
+    "park_mm": [
+     -38.0
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": 110.106,
+      "n_feasible": 37,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 126.961,
+      "n_feasible": 24,
+      "n_cases": 70
+     }
+    }
+   },
+   "F0_feas": {
+    "n_feasible": 48,
+    "worst_kW": Infinity,
+    "worst_case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "short_worst_kW": Infinity,
+    "edge": false,
+    "park_mm": [
+     1.0
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": Infinity,
+      "n_feasible": 28,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": Infinity,
+      "n_feasible": 20,
+      "n_cases": 70
+     }
+    }
+   }
+  },
+  "rank_least": 2,
+  "rank_robust": 5
+ },
+ {
+  "key": "cassegrain_fd0.35_subkildal_H2",
+  "timing_s": {
+   "total_s": 134.9,
+   "refine_s": 10.9,
+   "workers": 3
+  },
+  "n_settings": 324,
+  "least": {
+   "F2": {
+    "n_feasible": 119,
+    "worst_kW": 100.99,
+    "worst_case": "R 24.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 88.14,
+    "edge": false,
+    "park_mm": null,
+    "heading": {
+     "0": {
+      "worst_kW": 95.446,
+      "n_feasible": 61,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 100.99,
+      "n_feasible": 58,
+      "n_cases": 70
+     }
+    }
+   },
+   "F1_feas": {
+    "n_feasible": 119,
+    "worst_kW": 100.99,
+    "worst_case": "R 24.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 88.14,
+    "edge": false,
+    "park_mm": [
+     -40.0
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": 95.446,
+      "n_feasible": 61,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 100.99,
+      "n_feasible": 58,
+      "n_cases": 70
+     }
+    }
+   },
+   "F0_feas": {
+    "n_feasible": 96,
+    "worst_kW": Infinity,
+    "worst_case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "short_worst_kW": Infinity,
+    "edge": false,
+    "park_mm": [
+     8.0
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": Infinity,
+      "n_feasible": 51,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": Infinity,
+      "n_feasible": 45,
+      "n_cases": 70
+     }
+    }
+   }
+  },
+  "robust": {
+   "F2": {
+    "n_feasible": 62,
+    "worst_kW": 130.081,
+    "worst_case": "R 15.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 130.081,
+    "edge": false,
+    "park_mm": null,
+    "heading": {
+     "0": {
+      "worst_kW": 112.816,
+      "n_feasible": 38,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 130.081,
+      "n_feasible": 24,
+      "n_cases": 70
+     }
+    }
+   },
+   "F1_feas": {
+    "n_feasible": 62,
+    "worst_kW": 130.081,
+    "worst_case": "R 15.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 130.081,
+    "edge": false,
+    "park_mm": [
+     -40.0
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": 112.816,
+      "n_feasible": 38,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 130.081,
+      "n_feasible": 24,
+      "n_cases": 70
+     }
+    }
+   },
+   "F0_feas": {
+    "n_feasible": 49,
+    "worst_kW": Infinity,
+    "worst_case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "short_worst_kW": Infinity,
+    "edge": false,
+    "park_mm": [
+     1.4
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": Infinity,
+      "n_feasible": 28,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": Infinity,
+      "n_feasible": 21,
+      "n_cases": 70
+     }
+    }
+   }
+  },
+  "rank_least": 3,
+  "rank_robust": 4
+ },
+ {
+  "key": "cassegrain_fd0.45_subkildal_H2",
+  "timing_s": {
+   "total_s": 123.3,
+   "refine_s": 9.4,
+   "workers": 3
+  },
+  "n_settings": 322,
+  "least": {
+   "F2": {
+    "n_feasible": 118,
+    "worst_kW": 98.458,
+    "worst_case": "R 15.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 98.458,
+    "edge": false,
+    "park_mm": null,
+    "heading": {
+     "0": {
+      "worst_kW": 91.683,
+      "n_feasible": 63,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 98.458,
+      "n_feasible": 55,
+      "n_cases": 70
+     }
+    }
+   },
+   "F1_feas": {
+    "n_feasible": 118,
+    "worst_kW": 98.458,
+    "worst_case": "R 15.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 98.458,
+    "edge": false,
+    "park_mm": [
+     -28.0
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": 91.683,
+      "n_feasible": 63,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 98.458,
+      "n_feasible": 55,
+      "n_cases": 70
+     }
+    }
+   },
+   "F0_feas": {
+    "n_feasible": 96,
+    "worst_kW": Infinity,
+    "worst_case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "short_worst_kW": Infinity,
+    "edge": false,
+    "park_mm": [
+     2.0
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": Infinity,
+      "n_feasible": 51,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": Infinity,
+      "n_feasible": 45,
+      "n_cases": 70
+     }
+    }
+   }
+  },
+  "robust": {
+   "F2": {
+    "n_feasible": 63,
+    "worst_kW": 138.474,
+    "worst_case": "R 15.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 138.474,
+    "edge": false,
+    "park_mm": null,
+    "heading": {
+     "0": {
+      "worst_kW": 119.924,
+      "n_feasible": 38,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 138.474,
+      "n_feasible": 25,
+      "n_cases": 70
+     }
+    }
+   },
+   "F1_feas": {
+    "n_feasible": 63,
+    "worst_kW": 138.474,
+    "worst_case": "R 15.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 138.474,
+    "edge": false,
+    "park_mm": [
+     -36.0
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": 119.924,
+      "n_feasible": 38,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 138.474,
+      "n_feasible": 25,
+      "n_cases": 70
+     }
+    }
+   },
+   "F0_feas": {
+    "n_feasible": 51,
+    "worst_kW": Infinity,
+    "worst_case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "short_worst_kW": Infinity,
+    "edge": false,
+    "park_mm": [
+     8.4
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": Infinity,
+      "n_feasible": 31,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": Infinity,
+      "n_feasible": 20,
+      "n_cases": 70
+     }
+    }
+   }
+  },
+  "rank_least": 4,
+  "rank_robust": 3
+ },
+ {
+  "key": "offset_cassegrain_H2",
+  "timing_s": {
+   "total_s": 7974.7,
+   "refine_s": 209.4,
+   "workers": 3
+  },
+  "n_settings": 3762,
+  "least": {
+   "F2": {
+    "n_feasible": 113,
+    "worst_kW": 156.51,
+    "worst_case": "R 15.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 156.51,
+    "edge": false,
+    "park_mm": null,
+    "heading": {
+     "0": {
+      "worst_kW": 88.529,
+      "n_feasible": 68,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 156.51,
+      "n_feasible": 45,
+      "n_cases": 70
+     }
+    }
+   },
+   "F1_feas": {
+    "n_feasible": 101,
+    "worst_kW": Infinity,
+    "worst_case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "short_worst_kW": Infinity,
+    "edge": false,
+    "park_mm": [
+     -136.37,
+     51.0
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": Infinity,
+      "n_feasible": 58,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": Infinity,
+      "n_feasible": 43,
+      "n_cases": 70
+     }
+    }
+   },
+   "F0_feas": {
+    "n_feasible": 98,
+    "worst_kW": Infinity,
+    "worst_case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "short_worst_kW": Infinity,
+    "edge": false,
+    "park_mm": [
+     -67.2,
+     25.13
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": Infinity,
+      "n_feasible": 53,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": Infinity,
+      "n_feasible": 45,
+      "n_cases": 70
+     }
+    }
+   }
+  },
+  "robust": {
+   "F2": {
+    "n_feasible": 78,
+    "worst_kW": 207.926,
+    "worst_case": "R 17.0 km / psi 30.0 deg / phi 90 deg",
+    "short_worst_kW": 207.926,
+    "edge": false,
+    "park_mm": null,
+    "heading": {
+     "0": {
+      "worst_kW": 93.775,
+      "n_feasible": 61,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": 207.926,
+      "n_feasible": 17,
+      "n_cases": 70
+     }
+    }
+   },
+   "F1_feas": {
+    "n_feasible": 51,
+    "worst_kW": Infinity,
+    "worst_case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "short_worst_kW": Infinity,
+    "edge": false,
+    "park_mm": [
+     -176.14,
+     63.67
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": Infinity,
+      "n_feasible": 36,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": Infinity,
+      "n_feasible": 15,
+      "n_cases": 70
+     }
+    }
+   },
+   "F0_feas": {
+    "n_feasible": 46,
+    "worst_kW": Infinity,
+    "worst_case": "R 15.0 km / psi 0.0 deg / phi 0 deg",
+    "short_worst_kW": Infinity,
+    "edge": false,
+    "park_mm": [
+     -95.62,
+     34.66
+    ],
+    "heading": {
+     "0": {
+      "worst_kW": Infinity,
+      "n_feasible": 29,
+      "n_cases": 70
+     },
+     "90": {
+      "worst_kW": Infinity,
+      "n_feasible": 17,
+      "n_cases": 70
+     }
+    }
+   }
+  },
+  "rank_least": 5,
+  "rank_robust": 1
+ }
+]

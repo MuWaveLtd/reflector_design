@@ -1,0 +1,9 @@
+D:\rd-TSP3\beamdesign\horn.py:474: UserWarning: horn input guide radius 0.0222 m passes TM01 (fc 5.166 GHz < 5.800 GHz); harmless only while the feed chain stays axisymmetric
+  warnings.warn("horn input guide radius %.4f m passes TM01 (fc %.3f GHz < %.3f GHz); harmless only while the "
+D:\rd-TSP3\beamdesign\horn.py:474: UserWarning: horn input guide radius 0.0222 m passes TM01 (fc 5.166 GHz < 5.800 GHz); harmless only while the feed chain stays axisymmetric
+  warnings.warn("horn input guide radius %.4f m passes TM01 (fc %.3f GHz < %.3f GHz); harmless only while the "
+D:\rd-TSP3\beamdesign\horn.py:474: UserWarning: horn input guide radius 0.0222 m passes TM01 (fc 5.166 GHz < 5.800 GHz); harmless only while the feed chain stays axisymmetric
+  warnings.warn("horn input guide radius %.4f m passes TM01 (fc %.3f GHz < %.3f GHz); harmless only while the "
+  matrix: 2461 settings x 140 cases in 2445 s
+  refine: 140 per-case optima, 24 new settings, 34 s
+offset_gregorian_H2 wc175 matrix: 2485 settings, 2484 s; F2 worst 93.18 kW, 132/140

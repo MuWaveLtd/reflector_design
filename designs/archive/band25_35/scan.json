@@ -1,0 +1,77 @@
+{
+ "55": {
+  "source_kW_094dB": 97.35,
+  "source_kW_075dB": 93.18,
+  "sub_mm": [
+   246.1,
+   -91.1
+  ],
+  "tool_source_kW": 99.63,
+  "tool_sub_mm": [
+   245.86,
+   -91.98
+  ],
+  "best_coverage_any_power": 0.8001,
+  "secs": 111
+ },
+ "60": {
+  "source_kW_094dB": 70.97,
+  "source_kW_075dB": 67.94,
+  "sub_mm": [
+   -365.9,
+   126.1
+  ],
+  "tool_source_kW": 99.01,
+  "tool_sub_mm": [
+   224.02,
+   -77.42
+  ],
+  "best_coverage_any_power": 0.8001,
+  "secs": 110
+ },
+ "65": {
+  "source_kW_094dB": 69.29,
+  "source_kW_075dB": 66.32,
+  "sub_mm": [
+   -278.8,
+   97.8
+  ],
+  "tool_source_kW": 74.24,
+  "tool_sub_mm": [
+   -310.13,
+   107.04
+  ],
+  "best_coverage_any_power": 0.8001,
+  "secs": 73
+ },
+ "70": {
+  "source_kW_094dB": 67.29,
+  "source_kW_075dB": 64.41,
+  "sub_mm": [
+   -157.8,
+   55.4
+  ],
+  "tool_source_kW": 68.89,
+  "tool_sub_mm": [
+   -161.82,
+   58.2
+  ],
+  "best_coverage_any_power": 0.8001,
+  "secs": 48
+ },
+ "75": {
+  "source_kW_094dB": 72.61,
+  "source_kW_075dB": 69.51,
+  "sub_mm": [
+   -66.0,
+   25.5
+  ],
+  "tool_source_kW": 73.98,
+  "tool_sub_mm": [
+   -80.91,
+   30.66
+  ],
+  "best_coverage_any_power": 0.8341,
+  "secs": 45
+ }
+}

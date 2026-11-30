@@ -1,0 +1,607 @@
+{
+ "point": {
+  "antenna": "offset_gregorian",
+  "horn": "H2",
+  "fd": null,
+  "sub": null,
+  "key": "offset_gregorian_H2"
+ },
+ "n_candidates": 54,
+ "rows": [
+  {
+   "choice": [
+    20.0,
+    22.0,
+    0.08
+   ],
+   "worst_W": 92169.0,
+   "n_feasible": 9,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    22.0,
+    0.12
+   ],
+   "worst_W": 92812.2,
+   "n_feasible": 9,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    22.0,
+    0.12
+   ],
+   "worst_W": 93448.2,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    22.0,
+    0.12,
+    6
+   ],
+   "worst_W": 93899.5,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    22.0,
+    0.08,
+    6
+   ],
+   "worst_W": 94121.0,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    20.0,
+    0.12
+   ],
+   "worst_W": 94304.8,
+   "n_feasible": 9,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    22.0,
+    0.12,
+    5
+   ],
+   "worst_W": 94366.5,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    22.0,
+    0.12,
+    1
+   ],
+   "worst_W": 95016.7,
+   "n_feasible": 9,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    20.0,
+    0.12,
+    6
+   ],
+   "worst_W": 96200.5,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    18.0,
+    0.12
+   ],
+   "worst_W": 96714.0,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    24.0,
+    0.12,
+    6
+   ],
+   "worst_W": 96947.9,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    18.0,
+    0.12
+   ],
+   "worst_W": 97054.6,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    24.0,
+    0.12
+   ],
+   "worst_W": 97138.1,
+   "n_feasible": 10,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    22.0,
+    0.12,
+    4
+   ],
+   "worst_W": 98399.8,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    18.0,
+    0.12,
+    6
+   ],
+   "worst_W": 99243.8,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    22.0,
+    0.12,
+    2
+   ],
+   "worst_W": 102809.2,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    14.0,
+    0.12
+   ],
+   "worst_W": 105600.7,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    14.0,
+    0.12
+   ],
+   "worst_W": 106984.1,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    22.0,
+    0.12
+   ],
+   "worst_W": 108757.1,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    22.0,
+    0.12,
+    6
+   ],
+   "worst_W": 112564.0,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    22.0,
+    0.12,
+    5
+   ],
+   "worst_W": 114020.4,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    18.0,
+    0.12
+   ],
+   "worst_W": 119135.0,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    22.0,
+    0.12,
+    3
+   ],
+   "worst_W": 125463.7,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    22.0,
+    0.12
+   ],
+   "worst_W": 129275.7,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    22.0,
+    0.12,
+    1
+   ],
+   "worst_W": 129330.9,
+   "n_feasible": 6,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    14.0,
+    0.12
+   ],
+   "worst_W": 132552.4,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    22.0,
+    0.12,
+    4
+   ],
+   "worst_W": 135890.1,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    22.0,
+    0.12,
+    3
+   ],
+   "worst_W": 136787.9,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    22.0,
+    0.12,
+    1
+   ],
+   "worst_W": 140441.3,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    22.0,
+    0.12,
+    2
+   ],
+   "worst_W": 142685.2,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    18.0,
+    0.12
+   ],
+   "worst_W": 147899.0,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    22.0,
+    0.12,
+    3
+   ],
+   "worst_W": 165807.6,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    22.0,
+    0.12,
+    6
+   ],
+   "worst_W": 168484.7,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    22.0,
+    0.12,
+    1
+   ],
+   "worst_W": 169794.9,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    22.0,
+    0.12,
+    5
+   ],
+   "worst_W": 173826.8,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    10.0,
+    0.12
+   ],
+   "worst_W": 178440.7,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    14.0,
+    0.12
+   ],
+   "worst_W": 181696.7,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    22.0,
+    0.12,
+    2
+   ],
+   "worst_W": 193383.7,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    22.0,
+    0.12,
+    3
+   ],
+   "worst_W": 195218.5,
+   "n_feasible": 9,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    22.0,
+    0.12,
+    4
+   ],
+   "worst_W": 213673.7,
+   "n_feasible": 9,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    26.0,
+    22.0,
+    0.12,
+    2
+   ],
+   "worst_W": 217717.6,
+   "n_feasible": 9,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    32.0,
+    10.0,
+    0.12
+   ],
+   "worst_W": 223373.6,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    22.0,
+    0.12,
+    5
+   ],
+   "worst_W": 252192.4,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    10.0,
+    0.12
+   ],
+   "worst_W": 255887.8,
+   "n_feasible": 4,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    38.0,
+    22.0,
+    0.12,
+    6
+   ],
+   "worst_W": 335579.7,
+   "n_feasible": 7,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    22.0,
+    0.12,
+    4
+   ],
+   "worst_W": 415101.5,
+   "n_feasible": 9,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    18.0,
+    0.08,
+    6
+   ],
+   "worst_W": 491203.8,
+   "n_feasible": 8,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    10.0,
+    0.12
+   ],
+   "worst_W": 511706.6,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    14.0,
+    0.12,
+    6
+   ],
+   "worst_W": 1388316.2,
+   "n_feasible": 9,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    14.0,
+    0.08,
+    6
+   ],
+   "worst_W": 1397316.9,
+   "n_feasible": 9,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    14.0,
+    0.05,
+    6
+   ],
+   "worst_W": 1400755.7,
+   "n_feasible": 9,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    10.0,
+    0.05,
+    6
+   ],
+   "worst_W": 9570565.4,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    10.0,
+    0.08,
+    6
+   ],
+   "worst_W": 9582797.5,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  },
+  {
+   "choice": [
+    20.0,
+    10.0,
+    0.12,
+    6
+   ],
+   "worst_W": 9637719.8,
+   "n_feasible": 5,
+   "worst_inband_pct": 80.0
+  }
+ ],
+ "time_s": 101.5,
+ "horn_grid": {
+  "theta0": [
+   20.0,
+   26.0,
+   32.0,
+   38.0
+  ],
+  "taper": [
+   10.0,
+   14.0,
+   18.0,
+   22.0
+  ],
+  "S": [
+   0.05,
+   0.08,
+   0.12
+  ]
+ }
+}

@@ -1,0 +1,2 @@
+range_m,gain_ff_dBic,gain_at_range_dBic,s_peak_W_m2,bw3_x_m,bw3_y_m,bw3_x_deg,bw3_y_deg,bw10_x_m,bw10_y_m,bw10_x_deg,bw10_y_deg
+20000.0,65.1,65.25,35.72,35.0327,34.82,0.1,0.1,60.4616,60.3239,0.173,0.173

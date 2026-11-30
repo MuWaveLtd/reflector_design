@@ -1,0 +1,3601 @@
+{
+ "allocation_deg": 0.0025,
+ "assumptions": {
+  "J_kgm2": 8000000.0,
+  "f_locked_rotor_hz": 2.0,
+  "K_struct_Nm_rad": 3096646875.0000005,
+  "f_struct_hz": 2.0,
+  "turbulence_intensity": 0.15,
+  "aircraft": {
+   "sigma_m": 5.0,
+   "tau_s": 10.0
+  },
+  "rtk": {
+   "sigma_m": 0.1,
+   "tau_s": 30.0
+  },
+  "open_bias_deg": {
+   "pointing model residual (gravity, axes, encoders, foundation)": 0.003,
+   "thermal drift between calibrations": 0.002,
+   "mean-wind deflection, 70 % modelled (10 m/s)": 0.003,
+   "refraction residual": 0.0002
+  },
+  "rectenna_sensor": {
+   "rate_hz": 100.0,
+   "eps": 0.002,
+   "eps_cal": 0.01,
+   "latency_s": 0.03
+  },
+  "conscan": {
+   "dither_m": 0.5,
+   "nutation_hz": 10.0
+  },
+  "beacon": {
+   "f_hz": 8000000000.0,
+   "D_rx": 1.2,
+   "T_sys": 300.0,
+   "loss_db": 3.0,
+   "eirp_dbw": -10.0,
+   "latency_s": 0.005,
+   "boresight_deg": 0.003,
+   "calibrated_boresight_deg": 0.0005
+  },
+  "mount": {
+   "wn_hz": 0.5,
+   "wr_hz": 2.0
+  },
+  "fine_actuator_hz": 5.0,
+  "orbit_radius_m": 2000.0
+ },
+ "geometry": [
+  {
+   "alt_kft": 55,
+   "v_m_s": 15.0,
+   "range_m": 15593.0,
+   "el_deg": 82.63,
+   "los_rate_deg_s": 0.0551,
+   "bank_deg": 0.7,
+   "azel_az_rate_deg_s": 0.43,
+   "xy_rate_deg_s": 0.056,
+   "xy_acc_deg_s2": 0.00042
+  },
+  {
+   "alt_kft": 55,
+   "v_m_s": 25.0,
+   "range_m": 15593.0,
+   "el_deg": 82.63,
+   "los_rate_deg_s": 0.0919,
+   "bank_deg": 1.8,
+   "azel_az_rate_deg_s": 0.716,
+   "xy_rate_deg_s": 0.093,
+   "xy_acc_deg_s2": 0.00116
+  },
+  {
+   "alt_kft": 55,
+   "v_m_s": 40.0,
+   "range_m": 15593.0,
+   "el_deg": 82.63,
+   "los_rate_deg_s": 0.147,
+   "bank_deg": 4.7,
+   "azel_az_rate_deg_s": 1.146,
+   "xy_rate_deg_s": 0.148,
+   "xy_acc_deg_s2": 0.00296
+  },
+  {
+   "alt_kft": 55,
+   "v_m_s": 60.0,
+   "range_m": 15593.0,
+   "el_deg": 82.63,
+   "los_rate_deg_s": 0.2205,
+   "bank_deg": 10.4,
+   "azel_az_rate_deg_s": 1.719,
+   "xy_rate_deg_s": 0.222,
+   "xy_acc_deg_s2": 0.00667
+  },
+  {
+   "alt_kft": 60,
+   "v_m_s": 15.0,
+   "range_m": 17105.0,
+   "el_deg": 83.29,
+   "los_rate_deg_s": 0.0502,
+   "bank_deg": 0.7,
+   "azel_az_rate_deg_s": 0.43,
+   "xy_rate_deg_s": 0.051,
+   "xy_acc_deg_s2": 0.00038
+  },
+  {
+   "alt_kft": 60,
+   "v_m_s": 25.0,
+   "range_m": 17105.0,
+   "el_deg": 83.29,
+   "los_rate_deg_s": 0.0837,
+   "bank_deg": 1.8,
+   "azel_az_rate_deg_s": 0.716,
+   "xy_rate_deg_s": 0.084,
+   "xy_acc_deg_s2": 0.00105
+  },
+  {
+   "alt_kft": 60,
+   "v_m_s": 40.0,
+   "range_m": 17105.0,
+   "el_deg": 83.29,
+   "los_rate_deg_s": 0.134,
+   "bank_deg": 4.7,
+   "azel_az_rate_deg_s": 1.146,
+   "xy_rate_deg_s": 0.135,
+   "xy_acc_deg_s2": 0.0027
+  },
+  {
+   "alt_kft": 60,
+   "v_m_s": 60.0,
+   "range_m": 17105.0,
+   "el_deg": 83.29,
+   "los_rate_deg_s": 0.201,
+   "bank_deg": 10.4,
+   "azel_az_rate_deg_s": 1.719,
+   "xy_rate_deg_s": 0.202,
+   "xy_acc_deg_s2": 0.00607
+  },
+  {
+   "alt_kft": 65,
+   "v_m_s": 15.0,
+   "range_m": 18620.0,
+   "el_deg": 83.83,
+   "los_rate_deg_s": 0.0462,
+   "bank_deg": 0.7,
+   "azel_az_rate_deg_s": 0.43,
+   "xy_rate_deg_s": 0.046,
+   "xy_acc_deg_s2": 0.00035
+  },
+  {
+   "alt_kft": 65,
+   "v_m_s": 25.0,
+   "range_m": 18620.0,
+   "el_deg": 83.83,
+   "los_rate_deg_s": 0.0769,
+   "bank_deg": 1.8,
+   "azel_az_rate_deg_s": 0.716,
+   "xy_rate_deg_s": 0.077,
+   "xy_acc_deg_s2": 0.00097
+  },
+  {
+   "alt_kft": 65,
+   "v_m_s": 40.0,
+   "range_m": 18620.0,
+   "el_deg": 83.83,
+   "los_rate_deg_s": 0.1231,
+   "bank_deg": 4.7,
+   "azel_az_rate_deg_s": 1.146,
+   "xy_rate_deg_s": 0.124,
+   "xy_acc_deg_s2": 0.00248
+  },
+  {
+   "alt_kft": 65,
+   "v_m_s": 60.0,
+   "range_m": 18620.0,
+   "el_deg": 83.83,
+   "los_rate_deg_s": 0.1846,
+   "bank_deg": 10.4,
+   "azel_az_rate_deg_s": 1.719,
+   "xy_rate_deg_s": 0.186,
+   "xy_acc_deg_s2": 0.00557
+  },
+  {
+   "alt_kft": 70,
+   "v_m_s": 15.0,
+   "range_m": 20136.0,
+   "el_deg": 84.3,
+   "los_rate_deg_s": 0.0427,
+   "bank_deg": 0.7,
+   "azel_az_rate_deg_s": 0.43,
+   "xy_rate_deg_s": 0.043,
+   "xy_acc_deg_s2": 0.00032
+  },
+  {
+   "alt_kft": 70,
+   "v_m_s": 25.0,
+   "range_m": 20136.0,
+   "el_deg": 84.3,
+   "los_rate_deg_s": 0.0711,
+   "bank_deg": 1.8,
+   "azel_az_rate_deg_s": 0.716,
+   "xy_rate_deg_s": 0.071,
+   "xy_acc_deg_s2": 0.00089
+  },
+  {
+   "alt_kft": 70,
+   "v_m_s": 40.0,
+   "range_m": 20136.0,
+   "el_deg": 84.3,
+   "los_rate_deg_s": 0.1138,
+   "bank_deg": 4.7,
+   "azel_az_rate_deg_s": 1.146,
+   "xy_rate_deg_s": 0.114,
+   "xy_acc_deg_s2": 0.00229
+  },
+  {
+   "alt_kft": 70,
+   "v_m_s": 60.0,
+   "range_m": 20136.0,
+   "el_deg": 84.3,
+   "los_rate_deg_s": 0.1707,
+   "bank_deg": 10.4,
+   "azel_az_rate_deg_s": 1.719,
+   "xy_rate_deg_s": 0.172,
+   "xy_acc_deg_s2": 0.00515
+  },
+  {
+   "alt_kft": 75,
+   "v_m_s": 15.0,
+   "range_m": 21653.0,
+   "el_deg": 84.7,
+   "los_rate_deg_s": 0.0397,
+   "bank_deg": 0.7,
+   "azel_az_rate_deg_s": 0.43,
+   "xy_rate_deg_s": 0.04,
+   "xy_acc_deg_s2": 0.0003
+  },
+  {
+   "alt_kft": 75,
+   "v_m_s": 25.0,
+   "range_m": 21653.0,
+   "el_deg": 84.7,
+   "los_rate_deg_s": 0.0662,
+   "bank_deg": 1.8,
+   "azel_az_rate_deg_s": 0.716,
+   "xy_rate_deg_s": 0.066,
+   "xy_acc_deg_s2": 0.00083
+  },
+  {
+   "alt_kft": 75,
+   "v_m_s": 40.0,
+   "range_m": 21653.0,
+   "el_deg": 84.7,
+   "los_rate_deg_s": 0.1058,
+   "bank_deg": 4.7,
+   "azel_az_rate_deg_s": 1.146,
+   "xy_rate_deg_s": 0.106,
+   "xy_acc_deg_s2": 0.00213
+  },
+  {
+   "alt_kft": 75,
+   "v_m_s": 60.0,
+   "range_m": 21653.0,
+   "el_deg": 84.7,
+   "los_rate_deg_s": 0.1588,
+   "bank_deg": 10.4,
+   "azel_az_rate_deg_s": 1.719,
+   "xy_rate_deg_s": 0.159,
+   "xy_acc_deg_s2": 0.00478
+  }
+ ],
+ "servo_orbit": [
+  {
+   "mount": "azel",
+   "v": 15.0,
+   "alt_kft": 55,
+   "ff": true,
+   "rms_cross_deg": 0.00031632776985969773,
+   "rms_axis2_deg": 0.00029908556706962513,
+   "peak_deg": 0.0009702652055964439,
+   "peak_rate_deg_s": 0.4859853835287353
+  },
+  {
+   "mount": "azel",
+   "v": 15.0,
+   "alt_kft": 55,
+   "ff": false,
+   "rms_cross_deg": 0.0004613870407310807,
+   "rms_axis2_deg": 0.0004179854929345055,
+   "peak_deg": 0.0014570853563484255,
+   "peak_rate_deg_s": 0.4859853835287353
+  },
+  {
+   "mount": "xy",
+   "v": 15.0,
+   "alt_kft": 55,
+   "ff": true,
+   "rms_cross_deg": 0.000348219178484062,
+   "rms_axis2_deg": 0.0002862536640080534,
+   "peak_deg": 0.0010302859329535364,
+   "peak_rate_deg_s": 0.06126436565622366
+  },
+  {
+   "mount": "xy",
+   "v": 15.0,
+   "alt_kft": 55,
+   "ff": false,
+   "rms_cross_deg": 0.00045506281055319396,
+   "rms_axis2_deg": 0.00043662029599763664,
+   "peak_deg": 0.0015493891799393624,
+   "peak_rate_deg_s": 0.06126436565622366
+  },
+  {
+   "mount": "azel",
+   "v": 60.0,
+   "alt_kft": 55,
+   "ff": true,
+   "rms_cross_deg": 0.00039351718153175845,
+   "rms_axis2_deg": 0.00043766734769720516,
+   "peak_deg": 0.0011357473019161966,
+   "peak_rate_deg_s": 1.775381058184625
+  },
+  {
+   "mount": "azel",
+   "v": 60.0,
+   "alt_kft": 55,
+   "ff": false,
+   "rms_cross_deg": 0.0005356893621775608,
+   "rms_axis2_deg": 0.0005341693786274715,
+   "peak_deg": 0.001598458231614158,
+   "peak_rate_deg_s": 1.775381058184625
+  },
+  {
+   "mount": "xy",
+   "v": 60.0,
+   "alt_kft": 55,
+   "ff": true,
+   "rms_cross_deg": 0.00034977253609534074,
+   "rms_axis2_deg": 0.0002880073762769299,
+   "peak_deg": 0.0010344843278623532,
+   "peak_rate_deg_s": 0.22392304461419027
+  },
+  {
+   "mount": "xy",
+   "v": 60.0,
+   "alt_kft": 55,
+   "ff": false,
+   "rms_cross_deg": 0.0014657553098452224,
+   "rms_axis2_deg": 0.0011676210505384575,
+   "peak_deg": 0.0029300389693359625,
+   "peak_rate_deg_s": 0.22392304461419027
+  },
+  {
+   "mount": "azel",
+   "v": 15.0,
+   "alt_kft": 75,
+   "ff": true,
+   "rms_cross_deg": 0.0002277996981495797,
+   "rms_axis2_deg": 0.00021624470902153328,
+   "peak_deg": 0.0007015070973571725,
+   "peak_rate_deg_s": 0.4859853835287353
+  },
+  {
+   "mount": "azel",
+   "v": 15.0,
+   "alt_kft": 75,
+   "ff": false,
+   "rms_cross_deg": 0.0003322627563135665,
+   "rms_axis2_deg": 0.00030221550378621597,
+   "peak_deg": 0.0010493298284746965,
+   "peak_rate_deg_s": 0.4859853835287353
+  },
+  {
+   "mount": "xy",
+   "v": 15.0,
+   "alt_kft": 75,
+   "ff": true,
+   "rms_cross_deg": 0.00025101348693979195,
+   "rms_axis2_deg": 0.00020694697673486417,
+   "peak_deg": 0.0007445053600458318,
+   "peak_rate_deg_s": 0.04394509855026605
+  },
+  {
+   "mount": "xy",
+   "v": 15.0,
+   "alt_kft": 75,
+   "ff": false,
+   "rms_cross_deg": 0.00032796038219884063,
+   "rms_axis2_deg": 0.0003152798423067363,
+   "peak_deg": 0.0011156807393929028,
+   "peak_rate_deg_s": 0.04394509855026605
+  },
+  {
+   "mount": "azel",
+   "v": 60.0,
+   "alt_kft": 75,
+   "ff": true,
+   "rms_cross_deg": 0.00028338559074999746,
+   "rms_axis2_deg": 0.0003164474214270369,
+   "peak_deg": 0.000821172476202726,
+   "peak_rate_deg_s": 1.775381058184307
+  },
+  {
+   "mount": "azel",
+   "v": 60.0,
+   "alt_kft": 75,
+   "ff": false,
+   "rms_cross_deg": 0.00038576946430776856,
+   "rms_axis2_deg": 0.00038622307063289937,
+   "peak_deg": 0.0011511187642027818,
+   "peak_rate_deg_s": 1.775381058184307
+  },
+  {
+   "mount": "xy",
+   "v": 60.0,
+   "alt_kft": 75,
+   "ff": true,
+   "rms_cross_deg": 0.00025236415957237824,
+   "rms_axis2_deg": 0.0002075988927741514,
+   "peak_deg": 0.0007462962584420219,
+   "peak_rate_deg_s": 0.1606112617434299
+  },
+  {
+   "mount": "xy",
+   "v": 60.0,
+   "alt_kft": 75,
+   "ff": false,
+   "rms_cross_deg": 0.0010549479157428228,
+   "rms_axis2_deg": 0.0008396456252503896,
+   "peak_deg": 0.002114478739065513,
+   "peak_rate_deg_s": 0.1606112617434299
+  }
+ ],
+ "wind_time_check": [
+  {
+   "U": 5.0,
+   "torque_rms_kNm": 33.92137189118371,
+   "servo_rms_deg_time": 0.00046052767736303715,
+   "servo_rms_deg_psd": 0.0004577908453050502
+  },
+  {
+   "U": 10.0,
+   "torque_rms_kNm": 137.2895084082092,
+   "servo_rms_deg_time": 0.00336021666250202,
+   "servo_rms_deg_psd": 0.003346616869151294
+  },
+  {
+   "U": 15.0,
+   "torque_rms_kNm": 310.0955204020665,
+   "servo_rms_deg_time": 0.010375896152201912,
+   "servo_rms_deg_psd": 0.01035383920642368
+  }
+ ],
+ "requirements": {
+  "max_fine_wn_hz_vs_latency": [
+   {
+    "latency_ms": 5.0,
+    "actuator 5 Hz": 1.019,
+    "actuator 10 Hz": 1.782,
+    "actuator ideal": 7.339
+   },
+   {
+    "latency_ms": 10.0,
+    "actuator 5 Hz": 0.891,
+    "actuator 10 Hz": 1.428,
+    "actuator ideal": 3.67
+   },
+   {
+    "latency_ms": 20.0,
+    "actuator 5 Hz": 0.714,
+    "actuator 10 Hz": 1.025,
+    "actuator ideal": 1.835
+   },
+   {
+    "latency_ms": 30.0,
+    "actuator 5 Hz": 0.596,
+    "actuator 10 Hz": 0.8,
+    "actuator ideal": 1.223
+   },
+   {
+    "latency_ms": 50.0,
+    "actuator 5 Hz": 0.449,
+    "actuator 10 Hz": 0.557,
+    "actuator ideal": 0.734
+   },
+   {
+    "latency_ms": 80.0,
+    "actuator 5 Hz": 0.328,
+    "actuator 10 Hz": 0.383,
+    "actuator ideal": 0.459
+   },
+   {
+    "latency_ms": 100.0,
+    "actuator 5 Hz": 0.278,
+    "actuator 10 Hz": 0.317,
+    "actuator ideal": 0.367
+   },
+   {
+    "latency_ms": 200.0,
+    "actuator 5 Hz": 0.158,
+    "actuator 10 Hz": 0.17,
+    "actuator ideal": 0.183
+   }
+  ],
+  "mount_trade": [
+   {
+    "wn_hz": 0.1,
+    "wr_hz": 1.0,
+    "pm_deg": 56.6,
+    "gust_servo_deg_5": 0.01035,
+    "gust_servo_deg_10": 0.06597,
+    "gust_servo_deg_15": 0.18483
+   },
+   {
+    "wn_hz": 0.1,
+    "wr_hz": 2.0,
+    "pm_deg": 61.0,
+    "gust_servo_deg_5": 0.00512,
+    "gust_servo_deg_10": 0.03244,
+    "gust_servo_deg_15": 0.09055
+   },
+   {
+    "wn_hz": 0.1,
+    "wr_hz": 3.0,
+    "pm_deg": 62.5,
+    "gust_servo_deg_5": 0.0034,
+    "gust_servo_deg_10": 0.02151,
+    "gust_servo_deg_15": 0.05998
+   },
+   {
+    "wn_hz": 0.2,
+    "wr_hz": 1.0,
+    "pm_deg": 48.0,
+    "gust_servo_deg_5": 0.00299,
+    "gust_servo_deg_10": 0.0212,
+    "gust_servo_deg_15": 0.06393
+   },
+   {
+    "wn_hz": 0.2,
+    "wr_hz": 2.0,
+    "pm_deg": 56.6,
+    "gust_servo_deg_5": 0.00148,
+    "gust_servo_deg_10": 0.01035,
+    "gust_servo_deg_15": 0.031
+   },
+   {
+    "wn_hz": 0.2,
+    "wr_hz": 3.0,
+    "pm_deg": 59.5,
+    "gust_servo_deg_5": 0.00098,
+    "gust_servo_deg_10": 0.00685,
+    "gust_servo_deg_15": 0.02047
+   },
+   {
+    "wn_hz": 0.3,
+    "wr_hz": 1.0,
+    "pm_deg": 40.5,
+    "gust_servo_deg_5": 0.0014,
+    "gust_servo_deg_10": 0.01041,
+    "gust_servo_deg_15": 0.03266
+   },
+   {
+    "wn_hz": 0.3,
+    "wr_hz": 2.0,
+    "pm_deg": 52.2,
+    "gust_servo_deg_5": 0.00069,
+    "gust_servo_deg_10": 0.00506,
+    "gust_servo_deg_15": 0.01571
+   },
+   {
+    "wn_hz": 0.3,
+    "wr_hz": 3.0,
+    "pm_deg": 56.6,
+    "gust_servo_deg_5": 0.00046,
+    "gust_servo_deg_10": 0.00335,
+    "gust_servo_deg_15": 0.01035
+   },
+   {
+    "wn_hz": 0.5,
+    "wr_hz": 1.0,
+    "pm_deg": 28.4,
+    "gust_servo_deg_5": 0.00052,
+    "gust_servo_deg_10": 0.0041,
+    "gust_servo_deg_15": 0.01343
+   },
+   {
+    "wn_hz": 0.5,
+    "wr_hz": 2.0,
+    "pm_deg": 44.1,
+    "gust_servo_deg_5": 0.00026,
+    "gust_servo_deg_10": 0.00197,
+    "gust_servo_deg_15": 0.00636
+   },
+   {
+    "wn_hz": 0.5,
+    "wr_hz": 3.0,
+    "pm_deg": 50.8,
+    "gust_servo_deg_5": 0.00017,
+    "gust_servo_deg_10": 0.0013,
+    "gust_servo_deg_15": 0.00418
+   },
+   {
+    "wn_hz": 0.7,
+    "wr_hz": 1.0,
+    "pm_deg": 19.4,
+    "gust_servo_deg_5": 0.00027,
+    "gust_servo_deg_10": 0.00219,
+    "gust_servo_deg_15": 0.00738
+   },
+   {
+    "wn_hz": 0.7,
+    "wr_hz": 2.0,
+    "pm_deg": 37.1,
+    "gust_servo_deg_5": 0.00013,
+    "gust_servo_deg_10": 0.00104,
+    "gust_servo_deg_15": 0.00342
+   },
+   {
+    "wn_hz": 0.7,
+    "wr_hz": 3.0,
+    "pm_deg": 45.4,
+    "gust_servo_deg_5": 9e-05,
+    "gust_servo_deg_10": 0.00069,
+    "gust_servo_deg_15": 0.00225
+   }
+  ],
+  "fine_wn_for_gusts": [
+   {
+    "wind_m_s": 5.0,
+    "open_loop_gust_deg": 0.00069,
+    "fine_wn_hz": 0.05,
+    "gust_residual_deg": 0.00024
+   },
+   {
+    "wind_m_s": 10.0,
+    "open_loop_gust_deg": 0.00324,
+    "fine_wn_hz": 0.3,
+    "gust_residual_deg": 0.001
+   },
+   {
+    "wind_m_s": 15.0,
+    "open_loop_gust_deg": 0.0086,
+    "fine_wn_hz": null
+   },
+   {
+    "wind_m_s": 20.0,
+    "open_loop_gust_deg": 0.0177,
+    "fine_wn_hz": null
+   }
+  ],
+  "open_loop_stiffness": [
+   {
+    "K_Nm_per_rad": 3100000000.0,
+    "mean_deflection_10ms_deg": 0.01,
+    "gust_rms_deg": {
+     "wind gust, servo": 0.00197,
+     "wind gust, structure": 0.00256
+    }
+   },
+   {
+    "K_Nm_per_rad": 6190000000.0,
+    "mean_deflection_10ms_deg": 0.005,
+    "gust_rms_deg": {
+     "wind gust, servo": 0.00197,
+     "wind gust, structure": 0.00128
+    }
+   },
+   {
+    "K_Nm_per_rad": 15500000000.0,
+    "mean_deflection_10ms_deg": 0.002,
+    "gust_rms_deg": {
+     "wind gust, servo": 0.00197,
+     "wind gust, structure": 0.00051
+    }
+   },
+   {
+    "K_Nm_per_rad": 31000000000.0,
+    "mean_deflection_10ms_deg": 0.001,
+    "gust_rms_deg": {
+     "wind gust, servo": 0.00197,
+     "wind gust, structure": 0.00026
+    }
+   },
+   {
+    "K_Nm_per_rad": 61900000000.0,
+    "mean_deflection_10ms_deg": 0.0005,
+    "gust_rms_deg": {
+     "wind gust, servo": 0.00197,
+     "wind gust, structure": 0.00013
+    }
+   },
+   {
+    "K_Nm_per_rad": 155000000000.0,
+    "mean_deflection_10ms_deg": 0.0002,
+    "gust_rms_deg": {
+     "wind gust, servo": 0.00197,
+     "wind gust, structure": 5e-05
+    }
+   }
+  ],
+  "beacon": [
+   {
+    "eirp_dbw": -40,
+    "cn0_dbhz": 61.4,
+    "theta3_deg": 2.19,
+    "sigma_deg_Bn3Hz": 0.001417
+   },
+   {
+    "eirp_dbw": -30,
+    "cn0_dbhz": 71.4,
+    "theta3_deg": 2.19,
+    "sigma_deg_Bn3Hz": 0.000448
+   },
+   {
+    "eirp_dbw": -20,
+    "cn0_dbhz": 81.4,
+    "theta3_deg": 2.19,
+    "sigma_deg_Bn3Hz": 0.000142
+   },
+   {
+    "eirp_dbw": -10,
+    "cn0_dbhz": 91.4,
+    "theta3_deg": 2.19,
+    "sigma_deg_Bn3Hz": 4.5e-05
+   },
+   {
+    "eirp_dbw": 0,
+    "cn0_dbhz": 101.4,
+    "theta3_deg": 2.19,
+    "sigma_deg_Bn3Hz": 1.4e-05
+   },
+   {
+    "eirp_dbw": 10,
+    "cn0_dbhz": 111.4,
+    "theta3_deg": 2.19,
+    "sigma_deg_Bn3Hz": 4e-06
+   }
+  ]
+ },
+ "rectenna_sensor": [
+  {
+   "alt_kft": 55,
+   "range_m": 15593,
+   "coverage_aimed": 0.8537,
+   "y_fore_aft": [
+    {
+     "L_m": 2.0,
+     "slope_per_m": -0.03002,
+     "sigma_y_m_per_sample": 0.0942,
+     "cal_bias_y_m": 0.333
+    },
+    {
+     "L_m": 5.0,
+     "slope_per_m": -0.07567,
+     "sigma_y_m_per_sample": 0.0374,
+     "cal_bias_y_m": 0.132
+    },
+    {
+     "L_m": 8.0,
+     "slope_per_m": -0.12294,
+     "sigma_y_m_per_sample": 0.023,
+     "cal_bias_y_m": 0.081
+    }
+   ],
+   "dlnP_dx_per_m": [
+    0.0546,
+    0.0509,
+    0.047,
+    0.0392,
+    0.0255,
+    0.0092,
+    -0.0089,
+    -0.0282,
+    -0.0477,
+    -0.0609,
+    -0.0685,
+    -0.0762
+   ],
+   "sigma_x_m_per_sample": 0.0122,
+   "sigma_x_deg_per_sample": 4.5e-05,
+   "cal_bias_x_m": 0.061,
+   "y_dither": [
+    {
+     "dither_m": 0.1,
+     "slope_per_m": -0.00075,
+     "sigma_y_m_per_sample": 1.898,
+     "coverage_at_peak_dither": [
+      0.8537,
+      0.8537
+     ]
+    },
+    {
+     "dither_m": 0.25,
+     "slope_per_m": -0.00186,
+     "sigma_y_m_per_sample": 0.759,
+     "coverage_at_peak_dither": [
+      0.8537,
+      0.8537
+     ]
+    },
+    {
+     "dither_m": 0.5,
+     "slope_per_m": -0.00373,
+     "sigma_y_m_per_sample": 0.38,
+     "coverage_at_peak_dither": [
+      0.8537,
+      0.8537
+     ]
+    },
+    {
+     "dither_m": 1.0,
+     "slope_per_m": -0.00745,
+     "sigma_y_m_per_sample": 0.19,
+     "coverage_at_peak_dither": [
+      0.8512,
+      0.8512
+     ]
+    }
+   ]
+  },
+  {
+   "alt_kft": 60,
+   "range_m": 17105,
+   "coverage_aimed": 0.8463,
+   "y_fore_aft": [
+    {
+     "L_m": 2.0,
+     "slope_per_m": -0.0248,
+     "sigma_y_m_per_sample": 0.114,
+     "cal_bias_y_m": 0.403
+    },
+    {
+     "L_m": 5.0,
+     "slope_per_m": -0.0625,
+     "sigma_y_m_per_sample": 0.0453,
+     "cal_bias_y_m": 0.16
+    },
+    {
+     "L_m": 8.0,
+     "slope_per_m": -0.10148,
+     "sigma_y_m_per_sample": 0.0279,
+     "cal_bias_y_m": 0.099
+    }
+   ],
+   "dlnP_dx_per_m": [
+    0.0596,
+    0.0532,
+    0.047,
+    0.0362,
+    0.0197,
+    0.0021,
+    -0.0163,
+    -0.0353,
+    -0.0546,
+    -0.0683,
+    -0.0766,
+    -0.0855
+   ],
+   "sigma_x_m_per_sample": 0.0113,
+   "sigma_x_deg_per_sample": 3.8e-05,
+   "cal_bias_x_m": 0.056,
+   "y_dither": [
+    {
+     "dither_m": 0.1,
+     "slope_per_m": -0.00062,
+     "sigma_y_m_per_sample": 2.267,
+     "coverage_at_peak_dither": [
+      0.8463,
+      0.8463
+     ]
+    },
+    {
+     "dither_m": 0.25,
+     "slope_per_m": -0.00156,
+     "sigma_y_m_per_sample": 0.907,
+     "coverage_at_peak_dither": [
+      0.8463,
+      0.8463
+     ]
+    },
+    {
+     "dither_m": 0.5,
+     "slope_per_m": -0.00312,
+     "sigma_y_m_per_sample": 0.453,
+     "coverage_at_peak_dither": [
+      0.8461,
+      0.8461
+     ]
+    },
+    {
+     "dither_m": 1.0,
+     "slope_per_m": -0.00624,
+     "sigma_y_m_per_sample": 0.227,
+     "coverage_at_peak_dither": [
+      0.8441,
+      0.8441
+     ]
+    }
+   ]
+  },
+  {
+   "alt_kft": 65,
+   "range_m": 18620,
+   "coverage_aimed": 0.8408,
+   "y_fore_aft": [
+    {
+     "L_m": 2.0,
+     "slope_per_m": -0.02058,
+     "sigma_y_m_per_sample": 0.1374,
+     "cal_bias_y_m": 0.486
+    },
+    {
+     "L_m": 5.0,
+     "slope_per_m": -0.05181,
+     "sigma_y_m_per_sample": 0.0546,
+     "cal_bias_y_m": 0.193
+    },
+    {
+     "L_m": 8.0,
+     "slope_per_m": -0.08398,
+     "sigma_y_m_per_sample": 0.0337,
+     "cal_bias_y_m": 0.119
+    }
+   ],
+   "dlnP_dx_per_m": [
+    0.0599,
+    0.0517,
+    0.0444,
+    0.0327,
+    0.0158,
+    -0.0014,
+    -0.0189,
+    -0.037,
+    -0.0558,
+    -0.0696,
+    -0.0784,
+    -0.0887
+   ],
+   "sigma_x_m_per_sample": 0.0113,
+   "sigma_x_deg_per_sample": 3.5e-05,
+   "cal_bias_x_m": 0.056,
+   "y_dither": [
+    {
+     "dither_m": 0.1,
+     "slope_per_m": -0.00052,
+     "sigma_y_m_per_sample": 2.712,
+     "coverage_at_peak_dither": [
+      0.8408,
+      0.8408
+     ]
+    },
+    {
+     "dither_m": 0.25,
+     "slope_per_m": -0.0013,
+     "sigma_y_m_per_sample": 1.085,
+     "coverage_at_peak_dither": [
+      0.8408,
+      0.8408
+     ]
+    },
+    {
+     "dither_m": 0.5,
+     "slope_per_m": -0.00261,
+     "sigma_y_m_per_sample": 0.542,
+     "coverage_at_peak_dither": [
+      0.8408,
+      0.8408
+     ]
+    },
+    {
+     "dither_m": 1.0,
+     "slope_per_m": -0.00522,
+     "sigma_y_m_per_sample": 0.271,
+     "coverage_at_peak_dither": [
+      0.8395,
+      0.8395
+     ]
+    }
+   ]
+  },
+  {
+   "alt_kft": 70,
+   "range_m": 20136,
+   "coverage_aimed": 0.8525,
+   "y_fore_aft": [
+    {
+     "L_m": 2.0,
+     "slope_per_m": -0.01738,
+     "sigma_y_m_per_sample": 0.1627,
+     "cal_bias_y_m": 0.575
+    },
+    {
+     "L_m": 5.0,
+     "slope_per_m": -0.0437,
+     "sigma_y_m_per_sample": 0.0647,
+     "cal_bias_y_m": 0.229
+    },
+    {
+     "L_m": 8.0,
+     "slope_per_m": -0.0707,
+     "sigma_y_m_per_sample": 0.04,
+     "cal_bias_y_m": 0.141
+    }
+   ],
+   "dlnP_dx_per_m": [
+    0.0631,
+    0.0541,
+    0.0464,
+    0.0346,
+    0.0182,
+    0.002,
+    -0.0143,
+    -0.031,
+    -0.0485,
+    -0.0615,
+    -0.0701,
+    -0.0804
+   ],
+   "sigma_x_m_per_sample": 0.0118,
+   "sigma_x_deg_per_sample": 3.4e-05,
+   "cal_bias_x_m": 0.059,
+   "y_dither": [
+    {
+     "dither_m": 0.1,
+     "slope_per_m": -0.00044,
+     "sigma_y_m_per_sample": 3.199,
+     "coverage_at_peak_dither": [
+      0.8525,
+      0.8525
+     ]
+    },
+    {
+     "dither_m": 0.25,
+     "slope_per_m": -0.00111,
+     "sigma_y_m_per_sample": 1.279,
+     "coverage_at_peak_dither": [
+      0.8525,
+      0.8525
+     ]
+    },
+    {
+     "dither_m": 0.5,
+     "slope_per_m": -0.00221,
+     "sigma_y_m_per_sample": 0.64,
+     "coverage_at_peak_dither": [
+      0.8525,
+      0.8525
+     ]
+    },
+    {
+     "dither_m": 1.0,
+     "slope_per_m": -0.00442,
+     "sigma_y_m_per_sample": 0.32,
+     "coverage_at_peak_dither": [
+      0.8524,
+      0.8524
+     ]
+    }
+   ]
+  },
+  {
+   "alt_kft": 75,
+   "range_m": 21653,
+   "coverage_aimed": 0.8585,
+   "y_fore_aft": [
+    {
+     "L_m": 2.0,
+     "slope_per_m": -0.0149,
+     "sigma_y_m_per_sample": 0.1899,
+     "cal_bias_y_m": 0.671
+    },
+    {
+     "L_m": 5.0,
+     "slope_per_m": -0.03742,
+     "sigma_y_m_per_sample": 0.0756,
+     "cal_bias_y_m": 0.267
+    },
+    {
+     "L_m": 8.0,
+     "slope_per_m": -0.06041,
+     "sigma_y_m_per_sample": 0.0468,
+     "cal_bias_y_m": 0.166
+    }
+   ],
+   "dlnP_dx_per_m": [
+    0.0618,
+    0.0532,
+    0.046,
+    0.035,
+    0.0198,
+    0.0051,
+    -0.0096,
+    -0.0244,
+    -0.0399,
+    -0.0513,
+    -0.0588,
+    -0.0678
+   ],
+   "sigma_x_m_per_sample": 0.0131,
+   "sigma_x_deg_per_sample": 3.5e-05,
+   "cal_bias_x_m": 0.066,
+   "y_dither": [
+    {
+     "dither_m": 0.1,
+     "slope_per_m": -0.00038,
+     "sigma_y_m_per_sample": 3.734,
+     "coverage_at_peak_dither": [
+      0.8585,
+      0.8585
+     ]
+    },
+    {
+     "dither_m": 0.25,
+     "slope_per_m": -0.00095,
+     "sigma_y_m_per_sample": 1.494,
+     "coverage_at_peak_dither": [
+      0.8585,
+      0.8585
+     ]
+    },
+    {
+     "dither_m": 0.5,
+     "slope_per_m": -0.00189,
+     "sigma_y_m_per_sample": 0.747,
+     "coverage_at_peak_dither": [
+      0.8582,
+      0.8582
+     ]
+    },
+    {
+     "dither_m": 1.0,
+     "slope_per_m": -0.00379,
+     "sigma_y_m_per_sample": 0.373,
+     "coverage_at_peak_dither": [
+      0.8563,
+      0.8563
+     ]
+    }
+   ]
+  }
+ ],
+ "fine_steer": [
+  {
+   "alt_kft": 55,
+   "range_m": 15593,
+   "coverage_aimed": 0.8537,
+   "coverage_best_centre": 0.8573,
+   "best_centre_m": [
+    -0.5,
+    0.0
+   ],
+   "steer": [
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -1.31,
+      -0.0
+     ],
+     "beam_deg": 0.0048,
+     "coverage_recentred": 0.8563,
+     "loss_pts": 0.1
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -3.0,
+      -0.0
+     ],
+     "beam_deg": 0.011,
+     "coverage_recentred": 0.8547,
+     "loss_pts": 0.26
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -6.13,
+      -0.0
+     ],
+     "beam_deg": 0.0225,
+     "coverage_recentred": 0.8522,
+     "loss_pts": 0.52
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -12.3,
+      -0.0
+     ],
+     "beam_deg": 0.0452,
+     "coverage_recentred": 0.8484,
+     "loss_pts": 0.89
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -17.4,
+      -0.0
+     ],
+     "beam_deg": 0.0639,
+     "coverage_recentred": 0.8425,
+     "loss_pts": 1.48
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.04,
+      1.05
+     ],
+     "beam_deg": 0.0039,
+     "coverage_recentred": 0.856,
+     "loss_pts": 0.13
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -0.06,
+      2.21
+     ],
+     "beam_deg": 0.0081,
+     "coverage_recentred": 0.8566,
+     "loss_pts": 0.07
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -0.02,
+      4.58
+     ],
+     "beam_deg": 0.0168,
+     "coverage_recentred": 0.8573,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.04,
+      9.25
+     ],
+     "beam_deg": 0.034,
+     "coverage_recentred": 0.8551,
+     "loss_pts": 0.22
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -0.05,
+      13.85
+     ],
+     "beam_deg": 0.0509,
+     "coverage_recentred": 0.854,
+     "loss_pts": 0.33
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.65,
+      -0.0
+     ],
+     "beam_deg": 0.0024,
+     "coverage_recentred": 0.8573,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -1.82,
+      0.0
+     ],
+     "beam_deg": 0.0067,
+     "coverage_recentred": 0.8595,
+     "loss_pts": -0.22
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -3.53,
+      -0.0
+     ],
+     "beam_deg": 0.013,
+     "coverage_recentred": 0.8618,
+     "loss_pts": -0.45
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -6.87,
+      -0.0
+     ],
+     "beam_deg": 0.0253,
+     "coverage_recentred": 0.8663,
+     "loss_pts": -0.89
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -10.57,
+      -0.0
+     ],
+     "beam_deg": 0.0388,
+     "coverage_recentred": 0.8707,
+     "loss_pts": -1.34
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.05,
+      0.66
+     ],
+     "beam_deg": 0.0024,
+     "coverage_recentred": 0.8563,
+     "loss_pts": 0.1
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -0.05,
+      1.85
+     ],
+     "beam_deg": 0.0068,
+     "coverage_recentred": 0.8563,
+     "loss_pts": 0.1
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -0.03,
+      3.64
+     ],
+     "beam_deg": 0.0134,
+     "coverage_recentred": 0.8563,
+     "loss_pts": 0.1
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.06,
+      7.45
+     ],
+     "beam_deg": 0.0274,
+     "coverage_recentred": 0.8551,
+     "loss_pts": 0.22
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      0.01,
+      11.12
+     ],
+     "beam_deg": 0.0409,
+     "coverage_recentred": 0.8544,
+     "loss_pts": 0.29
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.82,
+      -0.0
+     ],
+     "beam_deg": 0.003,
+     "coverage_recentred": 0.8618,
+     "loss_pts": -0.45
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -1.89,
+      -0.0
+     ],
+     "beam_deg": 0.007,
+     "coverage_recentred": 0.8685,
+     "loss_pts": -1.12
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -4.04,
+      -0.0
+     ],
+     "beam_deg": 0.0149,
+     "coverage_recentred": 0.8797,
+     "loss_pts": -2.23
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -7.88,
+      -0.0
+     ],
+     "beam_deg": 0.029,
+     "coverage_recentred": 0.6515,
+     "loss_pts": 20.59
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -11.94,
+      -0.0
+     ],
+     "beam_deg": 0.0439,
+     "coverage_recentred": 0.5362,
+     "loss_pts": 32.11
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.04,
+      1.29
+     ],
+     "beam_deg": 0.0048,
+     "coverage_recentred": 0.8566,
+     "loss_pts": 0.07
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -0.06,
+      3.17
+     ],
+     "beam_deg": 0.0117,
+     "coverage_recentred": 0.8565,
+     "loss_pts": 0.09
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      0.01,
+      6.3
+     ],
+     "beam_deg": 0.0232,
+     "coverage_recentred": 0.8554,
+     "loss_pts": 0.19
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.03,
+      12.69
+     ],
+     "beam_deg": 0.0466,
+     "coverage_recentred": 0.8542,
+     "loss_pts": 0.31
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -0.07,
+      19.04
+     ],
+     "beam_deg": 0.0699,
+     "coverage_recentred": 0.8543,
+     "loss_pts": 0.3
+    }
+   ]
+  },
+  {
+   "alt_kft": 60,
+   "range_m": 17105,
+   "coverage_aimed": 0.8463,
+   "coverage_best_centre": 0.8527,
+   "best_centre_m": [
+    -1.0,
+    0.0
+   ],
+   "steer": [
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -1.45,
+      0.0
+     ],
+     "beam_deg": 0.0049,
+     "coverage_recentred": 0.8528,
+     "loss_pts": -0.02
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -3.44,
+      -0.0
+     ],
+     "beam_deg": 0.0115,
+     "coverage_recentred": 0.8528,
+     "loss_pts": -0.02
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -6.84,
+      -0.0
+     ],
+     "beam_deg": 0.0229,
+     "coverage_recentred": 0.8525,
+     "loss_pts": 0.02
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -13.38,
+      -0.0
+     ],
+     "beam_deg": 0.0448,
+     "coverage_recentred": 0.8484,
+     "loss_pts": 0.43
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -18.35,
+      -0.0
+     ],
+     "beam_deg": 0.0615,
+     "coverage_recentred": 0.8417,
+     "loss_pts": 1.1
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.16,
+      0.91
+     ],
+     "beam_deg": 0.0031,
+     "coverage_recentred": 0.8528,
+     "loss_pts": -0.02
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -0.17,
+      2.47
+     ],
+     "beam_deg": 0.0083,
+     "coverage_recentred": 0.8528,
+     "loss_pts": -0.02
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -0.09,
+      5.07
+     ],
+     "beam_deg": 0.017,
+     "coverage_recentred": 0.8525,
+     "loss_pts": 0.02
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.16,
+      10.16
+     ],
+     "beam_deg": 0.034,
+     "coverage_recentred": 0.8528,
+     "loss_pts": -0.02
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -0.11,
+      15.07
+     ],
+     "beam_deg": 0.0505,
+     "coverage_recentred": 0.8519,
+     "loss_pts": 0.08
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.87,
+      -0.0
+     ],
+     "beam_deg": 0.0029,
+     "coverage_recentred": 0.8534,
+     "loss_pts": -0.07
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -1.96,
+      -0.0
+     ],
+     "beam_deg": 0.0066,
+     "coverage_recentred": 0.8551,
+     "loss_pts": -0.24
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -3.92,
+      -0.0
+     ],
+     "beam_deg": 0.0131,
+     "coverage_recentred": 0.8587,
+     "loss_pts": -0.6
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -7.8,
+      -0.0
+     ],
+     "beam_deg": 0.0261,
+     "coverage_recentred": 0.8618,
+     "loss_pts": -0.91
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -11.66,
+      0.0
+     ],
+     "beam_deg": 0.0391,
+     "coverage_recentred": 0.8659,
+     "loss_pts": -1.32
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.13,
+      0.79
+     ],
+     "beam_deg": 0.0027,
+     "coverage_recentred": 0.8541,
+     "loss_pts": -0.15
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -0.16,
+      2.07
+     ],
+     "beam_deg": 0.007,
+     "coverage_recentred": 0.8528,
+     "loss_pts": -0.02
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -0.13,
+      3.97
+     ],
+     "beam_deg": 0.0133,
+     "coverage_recentred": 0.8525,
+     "loss_pts": 0.02
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.05,
+      8.06
+     ],
+     "beam_deg": 0.027,
+     "coverage_recentred": 0.8507,
+     "loss_pts": 0.2
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -0.11,
+      12.12
+     ],
+     "beam_deg": 0.0406,
+     "coverage_recentred": 0.8525,
+     "loss_pts": 0.02
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -1.09,
+      -0.0
+     ],
+     "beam_deg": 0.0036,
+     "coverage_recentred": 0.8595,
+     "loss_pts": -0.69
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -2.26,
+      -0.0
+     ],
+     "beam_deg": 0.0076,
+     "coverage_recentred": 0.864,
+     "loss_pts": -1.13
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -4.58,
+      -0.0
+     ],
+     "beam_deg": 0.0153,
+     "coverage_recentred": 0.8752,
+     "loss_pts": -2.25
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -9.1,
+      -0.0
+     ],
+     "beam_deg": 0.0305,
+     "coverage_recentred": 0.6784,
+     "loss_pts": 17.43
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -13.8,
+      -0.0
+     ],
+     "beam_deg": 0.0462,
+     "coverage_recentred": 0.5639,
+     "loss_pts": 28.88
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.03,
+      1.43
+     ],
+     "beam_deg": 0.0048,
+     "coverage_recentred": 0.8528,
+     "loss_pts": -0.02
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -0.09,
+      3.51
+     ],
+     "beam_deg": 0.0118,
+     "coverage_recentred": 0.8525,
+     "loss_pts": 0.02
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -0.17,
+      7.02
+     ],
+     "beam_deg": 0.0235,
+     "coverage_recentred": 0.8525,
+     "loss_pts": 0.02
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.13,
+      14.0
+     ],
+     "beam_deg": 0.0469,
+     "coverage_recentred": 0.8503,
+     "loss_pts": 0.24
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -0.1,
+      20.36
+     ],
+     "beam_deg": 0.0682,
+     "coverage_recentred": 0.8503,
+     "loss_pts": 0.24
+    }
+   ]
+  },
+  {
+   "alt_kft": 65,
+   "range_m": 18620,
+   "coverage_aimed": 0.8408,
+   "coverage_best_centre": 0.8546,
+   "best_centre_m": [
+    -1.5,
+    0.0
+   ],
+   "steer": [
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -1.49,
+      -0.0
+     ],
+     "beam_deg": 0.0046,
+     "coverage_recentred": 0.8589,
+     "loss_pts": -0.43
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -3.76,
+      -0.0
+     ],
+     "beam_deg": 0.0116,
+     "coverage_recentred": 0.8592,
+     "loss_pts": -0.46
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -7.54,
+      0.0
+     ],
+     "beam_deg": 0.0232,
+     "coverage_recentred": 0.8595,
+     "loss_pts": -0.5
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -14.3,
+      0.0
+     ],
+     "beam_deg": 0.044,
+     "coverage_recentred": 0.8575,
+     "loss_pts": -0.29
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -19.09,
+      -0.0
+     ],
+     "beam_deg": 0.0587,
+     "coverage_recentred": 0.8422,
+     "loss_pts": 1.24
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.03,
+      1.11
+     ],
+     "beam_deg": 0.0034,
+     "coverage_recentred": 0.8595,
+     "loss_pts": -0.5
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      0.0,
+      2.76
+     ],
+     "beam_deg": 0.0085,
+     "coverage_recentred": 0.8589,
+     "loss_pts": -0.43
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -0.06,
+      5.51
+     ],
+     "beam_deg": 0.017,
+     "coverage_recentred": 0.8595,
+     "loss_pts": -0.5
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.01,
+      11.02
+     ],
+     "beam_deg": 0.0339,
+     "coverage_recentred": 0.8589,
+     "loss_pts": -0.43
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -0.07,
+      16.53
+     ],
+     "beam_deg": 0.0509,
+     "coverage_recentred": 0.8566,
+     "loss_pts": -0.21
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.91,
+      0.0
+     ],
+     "beam_deg": 0.0028,
+     "coverage_recentred": 0.8611,
+     "loss_pts": -0.65
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -2.18,
+      -0.0
+     ],
+     "beam_deg": 0.0067,
+     "coverage_recentred": 0.8618,
+     "loss_pts": -0.72
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -4.4,
+      -0.0
+     ],
+     "beam_deg": 0.0135,
+     "coverage_recentred": 0.863,
+     "loss_pts": -0.84
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -8.47,
+      -0.0
+     ],
+     "beam_deg": 0.0261,
+     "coverage_recentred": 0.8663,
+     "loss_pts": -1.17
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -12.53,
+      0.0
+     ],
+     "beam_deg": 0.0385,
+     "coverage_recentred": 0.8685,
+     "loss_pts": -1.39
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.08,
+      0.84
+     ],
+     "beam_deg": 0.0026,
+     "coverage_recentred": 0.8592,
+     "loss_pts": -0.46
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -0.11,
+      2.27
+     ],
+     "beam_deg": 0.007,
+     "coverage_recentred": 0.8595,
+     "loss_pts": -0.5
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      0.0,
+      4.35
+     ],
+     "beam_deg": 0.0134,
+     "coverage_recentred": 0.8589,
+     "loss_pts": -0.43
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.11,
+      8.75
+     ],
+     "beam_deg": 0.0269,
+     "coverage_recentred": 0.8573,
+     "loss_pts": -0.28
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -0.07,
+      13.17
+     ],
+     "beam_deg": 0.0405,
+     "coverage_recentred": 0.8573,
+     "loss_pts": -0.28
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -1.24,
+      -0.0
+     ],
+     "beam_deg": 0.0038,
+     "coverage_recentred": 0.863,
+     "loss_pts": -0.84
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -2.67,
+      -0.0
+     ],
+     "beam_deg": 0.0082,
+     "coverage_recentred": 0.8685,
+     "loss_pts": -1.39
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -5.04,
+      0.0
+     ],
+     "beam_deg": 0.0155,
+     "coverage_recentred": 0.8774,
+     "loss_pts": -2.29
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -10.32,
+      -0.0
+     ],
+     "beam_deg": 0.0318,
+     "coverage_recentred": 0.8793,
+     "loss_pts": -2.48
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -14.94,
+      -0.0
+     ],
+     "beam_deg": 0.046,
+     "coverage_recentred": 0.6778,
+     "loss_pts": 17.67
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.0,
+      1.56
+     ],
+     "beam_deg": 0.0048,
+     "coverage_recentred": 0.8589,
+     "loss_pts": -0.43
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -0.09,
+      3.88
+     ],
+     "beam_deg": 0.0119,
+     "coverage_recentred": 0.8595,
+     "loss_pts": -0.5
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -0.02,
+      7.66
+     ],
+     "beam_deg": 0.0236,
+     "coverage_recentred": 0.8589,
+     "loss_pts": -0.43
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.07,
+      15.26
+     ],
+     "beam_deg": 0.047,
+     "coverage_recentred": 0.8566,
+     "loss_pts": -0.21
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -0.07,
+      21.14
+     ],
+     "beam_deg": 0.0651,
+     "coverage_recentred": 0.856,
+     "loss_pts": -0.15
+    }
+   ]
+  },
+  {
+   "alt_kft": 70,
+   "range_m": 20136,
+   "coverage_aimed": 0.8525,
+   "coverage_best_centre": 0.8595,
+   "best_centre_m": [
+    -1.5,
+    0.0
+   ],
+   "steer": [
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -1.58,
+      0.0
+     ],
+     "beam_deg": 0.0045,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -4.0,
+      0.0
+     ],
+     "beam_deg": 0.0114,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -7.91,
+      0.0
+     ],
+     "beam_deg": 0.0225,
+     "coverage_recentred": 0.8611,
+     "loss_pts": -0.15
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -15.21,
+      0.0
+     ],
+     "beam_deg": 0.0433,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -20.19,
+      0.0
+     ],
+     "beam_deg": 0.0575,
+     "coverage_recentred": 0.8477,
+     "loss_pts": 1.19
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.06,
+      1.12
+     ],
+     "beam_deg": 0.0032,
+     "coverage_recentred": 0.8589,
+     "loss_pts": 0.07
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -0.03,
+      2.81
+     ],
+     "beam_deg": 0.008,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -0.06,
+      5.85
+     ],
+     "beam_deg": 0.0166,
+     "coverage_recentred": 0.8589,
+     "loss_pts": 0.07
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.02,
+      11.92
+     ],
+     "beam_deg": 0.0339,
+     "coverage_recentred": 0.8573,
+     "loss_pts": 0.22
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -0.02,
+      17.34
+     ],
+     "beam_deg": 0.0493,
+     "coverage_recentred": 0.8566,
+     "loss_pts": 0.29
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.94,
+      0.0
+     ],
+     "beam_deg": 0.0027,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -2.25,
+      0.0
+     ],
+     "beam_deg": 0.0064,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -4.49,
+      0.0
+     ],
+     "beam_deg": 0.0128,
+     "coverage_recentred": 0.8614,
+     "loss_pts": -0.19
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -8.92,
+      0.0
+     ],
+     "beam_deg": 0.0254,
+     "coverage_recentred": 0.8618,
+     "loss_pts": -0.22
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -13.39,
+      0.0
+     ],
+     "beam_deg": 0.0381,
+     "coverage_recentred": 0.8618,
+     "loss_pts": -0.22
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.03,
+      0.97
+     ],
+     "beam_deg": 0.0028,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -0.08,
+      2.36
+     ],
+     "beam_deg": 0.0067,
+     "coverage_recentred": 0.8589,
+     "loss_pts": 0.07
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -0.01,
+      4.7
+     ],
+     "beam_deg": 0.0134,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.01,
+      9.48
+     ],
+     "beam_deg": 0.027,
+     "coverage_recentred": 0.8573,
+     "loss_pts": 0.22
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      0.01,
+      14.18
+     ],
+     "beam_deg": 0.0404,
+     "coverage_recentred": 0.8573,
+     "loss_pts": 0.22
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -1.18,
+      0.0
+     ],
+     "beam_deg": 0.0034,
+     "coverage_recentred": 0.8618,
+     "loss_pts": -0.22
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -2.82,
+      0.0
+     ],
+     "beam_deg": 0.008,
+     "coverage_recentred": 0.8645,
+     "loss_pts": -0.5
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -5.53,
+      0.0
+     ],
+     "beam_deg": 0.0157,
+     "coverage_recentred": 0.8663,
+     "loss_pts": -0.67
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -11.06,
+      0.0
+     ],
+     "beam_deg": 0.0315,
+     "coverage_recentred": 0.8707,
+     "loss_pts": -1.12
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -15.9,
+      0.0
+     ],
+     "beam_deg": 0.0452,
+     "coverage_recentred": 0.8774,
+     "loss_pts": -1.79
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.03,
+      1.7
+     ],
+     "beam_deg": 0.0048,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -0.03,
+      4.14
+     ],
+     "beam_deg": 0.0118,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -0.05,
+      8.36
+     ],
+     "beam_deg": 0.0238,
+     "coverage_recentred": 0.8573,
+     "loss_pts": 0.22
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.03,
+      16.32
+     ],
+     "beam_deg": 0.0464,
+     "coverage_recentred": 0.8562,
+     "loss_pts": 0.34
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -0.01,
+      21.67
+     ],
+     "beam_deg": 0.0617,
+     "coverage_recentred": 0.8505,
+     "loss_pts": 0.9
+    }
+   ]
+  },
+  {
+   "alt_kft": 75,
+   "range_m": 21653,
+   "coverage_aimed": 0.8585,
+   "coverage_best_centre": 0.8595,
+   "best_centre_m": [
+    -0.5,
+    0.0
+   ],
+   "steer": [
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -1.66,
+      0.0
+     ],
+     "beam_deg": 0.0044,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -4.3,
+      0.0
+     ],
+     "beam_deg": 0.0114,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -8.3,
+      0.0
+     ],
+     "beam_deg": 0.022,
+     "coverage_recentred": 0.8618,
+     "loss_pts": -0.22
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -16.12,
+      0.0
+     ],
+     "beam_deg": 0.0427,
+     "coverage_recentred": 0.8618,
+     "loss_pts": -0.22
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -21.07,
+      0.0
+     ],
+     "beam_deg": 0.0558,
+     "coverage_recentred": 0.8367,
+     "loss_pts": 2.29
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      0.0,
+      1.24
+     ],
+     "beam_deg": 0.0033,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -0.0,
+      3.22
+     ],
+     "beam_deg": 0.0085,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      0.02,
+      6.41
+     ],
+     "beam_deg": 0.0169,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      0.06,
+      12.82
+     ],
+     "beam_deg": 0.0339,
+     "coverage_recentred": 0.859,
+     "loss_pts": 0.05
+    },
+    {
+     "pivot": "sub centre",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      0.07,
+      17.84
+     ],
+     "beam_deg": 0.0472,
+     "coverage_recentred": 0.8586,
+     "loss_pts": 0.09
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -0.85,
+      0.0
+     ],
+     "beam_deg": 0.0022,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -2.19,
+      0.0
+     ],
+     "beam_deg": 0.0058,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -4.73,
+      0.0
+     ],
+     "beam_deg": 0.0125,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -9.47,
+      0.0
+     ],
+     "beam_deg": 0.0251,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -14.01,
+      0.0
+     ],
+     "beam_deg": 0.0371,
+     "coverage_recentred": 0.8573,
+     "loss_pts": 0.22
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      0.03,
+      1.03
+     ],
+     "beam_deg": 0.0027,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      0.04,
+      2.54
+     ],
+     "beam_deg": 0.0067,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      0.0,
+      5.07
+     ],
+     "beam_deg": 0.0134,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      0.09,
+      10.11
+     ],
+     "beam_deg": 0.0268,
+     "coverage_recentred": 0.8577,
+     "loss_pts": 0.18
+    },
+    {
+     "pivot": "main focus F",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      0.04,
+      14.98
+     ],
+     "beam_deg": 0.0396,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      -1.24,
+      0.0
+     ],
+     "beam_deg": 0.0033,
+     "coverage_recentred": 0.8592,
+     "loss_pts": 0.03
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      -2.95,
+      0.0
+     ],
+     "beam_deg": 0.0078,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      -5.98,
+      0.0
+     ],
+     "beam_deg": 0.0158,
+     "coverage_recentred": 0.8592,
+     "loss_pts": 0.03
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -11.7,
+      0.0
+     ],
+     "beam_deg": 0.031,
+     "coverage_recentred": 0.8511,
+     "loss_pts": 0.84
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about y (steers x, span)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      -16.64,
+      0.0
+     ],
+     "beam_deg": 0.044,
+     "coverage_recentred": 0.8451,
+     "loss_pts": 1.44
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.02,
+     "shift_m": [
+      0.03,
+      1.83
+     ],
+     "beam_deg": 0.0048,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.05,
+     "shift_m": [
+      0.03,
+      4.45
+     ],
+     "beam_deg": 0.0118,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.1,
+     "shift_m": [
+      0.05,
+      8.86
+     ],
+     "beam_deg": 0.0235,
+     "coverage_recentred": 0.8595,
+     "loss_pts": 0.0
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.2,
+     "shift_m": [
+      -0.02,
+      16.89
+     ],
+     "beam_deg": 0.0447,
+     "coverage_recentred": 0.8573,
+     "loss_pts": 0.22
+    },
+    {
+     "pivot": "feed focus F'",
+     "motion": "tilt about x (steers y, chord)",
+     "tilt_deg": 0.3,
+     "shift_m": [
+      0.03,
+      22.2
+     ],
+     "beam_deg": 0.0588,
+     "coverage_recentred": 0.8391,
+     "loss_pts": 2.05
+    }
+   ]
+  }
+ ],
+ "budgets": {
+  "5 m/s": {
+   "55 kft": {
+    "loops_wn_hz": {
+     "beacon": 1.0,
+     "rectenna x": 0.596,
+     "conscan y": 0.328
+    },
+    "arch": {
+     "open loop: program track on RTK/INS telemetry": {
+      "parts_deg": {
+       "wind gust, servo": 0.00026,
+       "wind gust, structure": 0.00064,
+       "telemetry (RTK/INS)": 0.00036,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.003,
+       "thermal drift between calibrations": 0.002,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.00075,
+       "refraction residual": 0.0002
+      },
+      "total_deg": 0.00377
+     },
+     "beacon monopulse, separate tracking antenna": {
+      "parts_deg": {
+       "wind gust, servo": 2e-05,
+       "wind gust, structure": 0.00064,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.00075,
+       "refraction residual": 0.0,
+       "sensor noise": 4e-05,
+       "sensor bias": 0.003
+      },
+      "total_deg": 0.00316
+     },
+     "beacon monopulse, boresight calibrated by rectenna conscan": {
+      "parts_deg": {
+       "wind gust, servo": 2e-05,
+       "wind gust, structure": 0.00064,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 4e-05,
+       "sensor bias": 0.0005
+      },
+      "total_deg": 0.00081
+     },
+     "x (span): sub fine loop on rectenna panel imbalance": {
+      "parts_deg": {
+       "wind gust, servo": 5e-05,
+       "wind gust, structure": 1e-05,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 4e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 1e-05,
+       "sensor bias": 0.00022
+      },
+      "total_deg": 0.00023
+     },
+     "y (chord): fore/aft power detectors +-5 m": {
+      "parts_deg": {
+       "wind gust, servo": 5e-05,
+       "wind gust, structure": 1e-05,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 4e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 3e-05,
+       "sensor bias": 0.00049
+      },
+      "total_deg": 0.00049
+     },
+     "y (chord): conscan by sub nutation, rectenna power": {
+      "parts_deg": {
+       "wind gust, servo": 9e-05,
+       "wind gust, structure": 2e-05,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 5e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 0.00079,
+       "sensor bias": 0.0,
+       "dither (beam nutation)": 0.0013
+      },
+      "total_deg": 0.00152
+     }
+    }
+   },
+   "75 kft": {
+    "loops_wn_hz": {
+     "beacon": 1.0,
+     "rectenna x": 0.596,
+     "conscan y": 0.328
+    },
+    "arch": {
+     "open loop: program track on RTK/INS telemetry": {
+      "parts_deg": {
+       "wind gust, servo": 0.00026,
+       "wind gust, structure": 0.00064,
+       "telemetry (RTK/INS)": 0.00026,
+       "aircraft motion, servo lag": 2e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.003,
+       "thermal drift between calibrations": 0.002,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.00075,
+       "refraction residual": 0.0002
+      },
+      "total_deg": 0.00376
+     },
+     "beacon monopulse, separate tracking antenna": {
+      "parts_deg": {
+       "wind gust, servo": 2e-05,
+       "wind gust, structure": 0.00064,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 2e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.00075,
+       "refraction residual": 0.0,
+       "sensor noise": 5e-05,
+       "sensor bias": 0.003
+      },
+      "total_deg": 0.00316
+     },
+     "beacon monopulse, boresight calibrated by rectenna conscan": {
+      "parts_deg": {
+       "wind gust, servo": 2e-05,
+       "wind gust, structure": 0.00064,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 2e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 5e-05,
+       "sensor bias": 0.0005
+      },
+      "total_deg": 0.00081
+     },
+     "x (span): sub fine loop on rectenna panel imbalance": {
+      "parts_deg": {
+       "wind gust, servo": 5e-05,
+       "wind gust, structure": 1e-05,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 1e-05,
+       "sensor bias": 0.00017
+      },
+      "total_deg": 0.00018
+     },
+     "y (chord): fore/aft power detectors +-5 m": {
+      "parts_deg": {
+       "wind gust, servo": 5e-05,
+       "wind gust, structure": 1e-05,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 5e-05,
+       "sensor bias": 0.00071
+      },
+      "total_deg": 0.00071
+     },
+     "y (chord): conscan by sub nutation, rectenna power": {
+      "parts_deg": {
+       "wind gust, servo": 9e-05,
+       "wind gust, structure": 2e-05,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 0.00112,
+       "sensor bias": 0.0,
+       "dither (beam nutation)": 0.00094
+      },
+      "total_deg": 0.00146
+     }
+    }
+   }
+  },
+  "10 m/s": {
+   "55 kft": {
+    "loops_wn_hz": {
+     "beacon": 1.0,
+     "rectenna x": 0.596,
+     "conscan y": 0.328
+    },
+    "arch": {
+     "open loop: program track on RTK/INS telemetry": {
+      "parts_deg": {
+       "wind gust, servo": 0.00197,
+       "wind gust, structure": 0.00256,
+       "telemetry (RTK/INS)": 0.00036,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.003,
+       "thermal drift between calibrations": 0.002,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.003,
+       "refraction residual": 0.0002
+      },
+      "total_deg": 0.00571
+     },
+     "beacon monopulse, separate tracking antenna": {
+      "parts_deg": {
+       "wind gust, servo": 0.00023,
+       "wind gust, structure": 0.00256,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.003,
+       "refraction residual": 0.0,
+       "sensor noise": 4e-05,
+       "sensor bias": 0.003
+      },
+      "total_deg": 0.00496
+     },
+     "beacon monopulse, boresight calibrated by rectenna conscan": {
+      "parts_deg": {
+       "wind gust, servo": 0.00023,
+       "wind gust, structure": 0.00256,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 4e-05,
+       "sensor bias": 0.0005
+      },
+      "total_deg": 0.00262
+     },
+     "x (span): sub fine loop on rectenna panel imbalance": {
+      "parts_deg": {
+       "wind gust, servo": 0.00052,
+       "wind gust, structure": 0.00013,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 4e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 1e-05,
+       "sensor bias": 0.00022
+      },
+      "total_deg": 0.00058
+     },
+     "y (chord): fore/aft power detectors +-5 m": {
+      "parts_deg": {
+       "wind gust, servo": 0.00052,
+       "wind gust, structure": 0.00013,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 4e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 3e-05,
+       "sensor bias": 0.00049
+      },
+      "total_deg": 0.00073
+     },
+     "y (chord): conscan by sub nutation, rectenna power": {
+      "parts_deg": {
+       "wind gust, servo": 0.00104,
+       "wind gust, structure": 0.0002,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 5e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 0.00079,
+       "sensor bias": 0.0,
+       "dither (beam nutation)": 0.0013
+      },
+      "total_deg": 0.00185
+     }
+    }
+   },
+   "75 kft": {
+    "loops_wn_hz": {
+     "beacon": 1.0,
+     "rectenna x": 0.596,
+     "conscan y": 0.328
+    },
+    "arch": {
+     "open loop: program track on RTK/INS telemetry": {
+      "parts_deg": {
+       "wind gust, servo": 0.00197,
+       "wind gust, structure": 0.00256,
+       "telemetry (RTK/INS)": 0.00026,
+       "aircraft motion, servo lag": 2e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.003,
+       "thermal drift between calibrations": 0.002,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.003,
+       "refraction residual": 0.0002
+      },
+      "total_deg": 0.00571
+     },
+     "beacon monopulse, separate tracking antenna": {
+      "parts_deg": {
+       "wind gust, servo": 0.00023,
+       "wind gust, structure": 0.00256,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 2e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.003,
+       "refraction residual": 0.0,
+       "sensor noise": 5e-05,
+       "sensor bias": 0.003
+      },
+      "total_deg": 0.00496
+     },
+     "beacon monopulse, boresight calibrated by rectenna conscan": {
+      "parts_deg": {
+       "wind gust, servo": 0.00023,
+       "wind gust, structure": 0.00256,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 2e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 5e-05,
+       "sensor bias": 0.0005
+      },
+      "total_deg": 0.00262
+     },
+     "x (span): sub fine loop on rectenna panel imbalance": {
+      "parts_deg": {
+       "wind gust, servo": 0.00052,
+       "wind gust, structure": 0.00013,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 1e-05,
+       "sensor bias": 0.00017
+      },
+      "total_deg": 0.00057
+     },
+     "y (chord): fore/aft power detectors +-5 m": {
+      "parts_deg": {
+       "wind gust, servo": 0.00052,
+       "wind gust, structure": 0.00013,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 5e-05,
+       "sensor bias": 0.00071
+      },
+      "total_deg": 0.00089
+     },
+     "y (chord): conscan by sub nutation, rectenna power": {
+      "parts_deg": {
+       "wind gust, servo": 0.00104,
+       "wind gust, structure": 0.0002,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 0.00112,
+       "sensor bias": 0.0,
+       "dither (beam nutation)": 0.00094
+      },
+      "total_deg": 0.0018
+     }
+    }
+   }
+  },
+  "15 m/s": {
+   "55 kft": {
+    "loops_wn_hz": {
+     "beacon": 1.0,
+     "rectenna x": 0.596,
+     "conscan y": 0.328
+    },
+    "arch": {
+     "open loop: program track on RTK/INS telemetry": {
+      "parts_deg": {
+       "wind gust, servo": 0.00636,
+       "wind gust, structure": 0.00578,
+       "telemetry (RTK/INS)": 0.00036,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.003,
+       "thermal drift between calibrations": 0.002,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.00675,
+       "refraction residual": 0.0002
+      },
+      "total_deg": 0.01152
+     },
+     "beacon monopulse, separate tracking antenna": {
+      "parts_deg": {
+       "wind gust, servo": 0.00094,
+       "wind gust, structure": 0.00578,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.00675,
+       "refraction residual": 0.0,
+       "sensor noise": 4e-05,
+       "sensor bias": 0.003
+      },
+      "total_deg": 0.00943
+     },
+     "beacon monopulse, boresight calibrated by rectenna conscan": {
+      "parts_deg": {
+       "wind gust, servo": 0.00094,
+       "wind gust, structure": 0.00578,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 4e-05,
+       "sensor bias": 0.0005
+      },
+      "total_deg": 0.00588
+     },
+     "x (span): sub fine loop on rectenna panel imbalance": {
+      "parts_deg": {
+       "wind gust, servo": 0.00209,
+       "wind gust, structure": 0.00054,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 4e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 1e-05,
+       "sensor bias": 0.00022
+      },
+      "total_deg": 0.00217
+     },
+     "y (chord): fore/aft power detectors +-5 m": {
+      "parts_deg": {
+       "wind gust, servo": 0.00209,
+       "wind gust, structure": 0.00054,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 4e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 3e-05,
+       "sensor bias": 0.00049
+      },
+      "total_deg": 0.00221
+     },
+     "y (chord): conscan by sub nutation, rectenna power": {
+      "parts_deg": {
+       "wind gust, servo": 0.00403,
+       "wind gust, structure": 0.00076,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 5e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 0.00079,
+       "sensor bias": 0.0,
+       "dither (beam nutation)": 0.0013
+      },
+      "total_deg": 0.00437
+     }
+    }
+   },
+   "75 kft": {
+    "loops_wn_hz": {
+     "beacon": 1.0,
+     "rectenna x": 0.596,
+     "conscan y": 0.328
+    },
+    "arch": {
+     "open loop: program track on RTK/INS telemetry": {
+      "parts_deg": {
+       "wind gust, servo": 0.00636,
+       "wind gust, structure": 0.00578,
+       "telemetry (RTK/INS)": 0.00026,
+       "aircraft motion, servo lag": 2e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.003,
+       "thermal drift between calibrations": 0.002,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.00675,
+       "refraction residual": 0.0002
+      },
+      "total_deg": 0.01151
+     },
+     "beacon monopulse, separate tracking antenna": {
+      "parts_deg": {
+       "wind gust, servo": 0.00094,
+       "wind gust, structure": 0.00578,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 2e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.00675,
+       "refraction residual": 0.0,
+       "sensor noise": 5e-05,
+       "sensor bias": 0.003
+      },
+      "total_deg": 0.00943
+     },
+     "beacon monopulse, boresight calibrated by rectenna conscan": {
+      "parts_deg": {
+       "wind gust, servo": 0.00094,
+       "wind gust, structure": 0.00578,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 2e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 5e-05,
+       "sensor bias": 0.0005
+      },
+      "total_deg": 0.00588
+     },
+     "x (span): sub fine loop on rectenna panel imbalance": {
+      "parts_deg": {
+       "wind gust, servo": 0.00209,
+       "wind gust, structure": 0.00054,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 1e-05,
+       "sensor bias": 0.00017
+      },
+      "total_deg": 0.00216
+     },
+     "y (chord): fore/aft power detectors +-5 m": {
+      "parts_deg": {
+       "wind gust, servo": 0.00209,
+       "wind gust, structure": 0.00054,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 5e-05,
+       "sensor bias": 0.00071
+      },
+      "total_deg": 0.00227
+     },
+     "y (chord): conscan by sub nutation, rectenna power": {
+      "parts_deg": {
+       "wind gust, servo": 0.00403,
+       "wind gust, structure": 0.00076,
+       "telemetry (RTK/INS)": 0.0,
+       "aircraft motion, servo lag": 3e-05,
+       "pointing model residual (gravity, axes, encoders, foundation)": 0.0,
+       "thermal drift between calibrations": 0.0,
+       "mean-wind deflection, 70 % modelled (10 m/s)": 0.0,
+       "refraction residual": 0.0,
+       "sensor noise": 0.00112,
+       "sensor bias": 0.0,
+       "dither (beam nutation)": 0.00094
+      },
+      "total_deg": 0.00435
+     }
+    }
+   }
+  }
+ },
+ "elapsed_s": 49
+}

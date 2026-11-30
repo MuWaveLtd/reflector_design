@@ -1,0 +1,55 @@
+{
+ "R 15.0 km / psi 0.0 deg / phi 0 deg": {
+  "min_kW": 65.08,
+  "along_mm": -450.0,
+  "across_mm": -25.0,
+  "line_min_kW": 65.49
+ },
+ "R 15.0 km / psi 0.0 deg / phi 90 deg": {
+  "min_kW": 141.5,
+  "along_mm": 275.0,
+  "across_mm": -25.0,
+  "line_min_kW": 199.36
+ },
+ "R 15.0 km / psi 30.0 deg / phi 0 deg": {
+  "min_kW": 47.35,
+  "along_mm": -175.0,
+  "across_mm": -0.0,
+  "line_min_kW": 47.35
+ },
+ "R 15.0 km / psi 30.0 deg / phi 90 deg": {
+  "min_kW": 163.41,
+  "along_mm": 275.0,
+  "across_mm": -25.0,
+  "line_min_kW": 230.2
+ },
+ "R 16.0 km / psi 0.0 deg / phi 0 deg": {
+  "min_kW": 58.18,
+  "along_mm": -325.0,
+  "across_mm": -0.0,
+  "line_min_kW": 58.18
+ },
+ "R 16.0 km / psi 0.0 deg / phi 90 deg": {
+  "min_kW": 131.45,
+  "along_mm": 225.0,
+  "across_mm": -25.0,
+  "line_min_kW": 167.52
+ },
+ "R 16.0 km / psi 30.0 deg / phi 0 deg": {
+  "min_kW": 50.33,
+  "along_mm": -125.0,
+  "across_mm": -0.0,
+  "line_min_kW": 50.33
+ },
+ "R 16.0 km / psi 30.0 deg / phi 90 deg": {
+  "min_kW": 151.78,
+  "along_mm": 225.0,
+  "across_mm": -25.0,
+  "line_min_kW": 193.44
+ },
+ "grid": {
+  "step_mm": 25.0,
+  "n": 10795,
+  "s": 446
+ }
+}

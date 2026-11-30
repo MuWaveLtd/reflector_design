@@ -1,0 +1,53 @@
+{
+ "_comment": "GUI library groups (read by beamdesign/gui/server.py; a copy at <root>/designs/library_groups.json overrides this file). scoping: top groups, shown first, globs match the design folder relative to the GUI root. archive: old results under one collapsed 'Archive' group; new results go to designs/archive/ (moved, never deleted). First match wins: scoping, then archive. See docs/GUI_LIBRARY_GROUPS.md.",
+ "scoping": [
+  {
+   "name": "Phase 3 scoping",
+   "phase": 3,
+   "match": [
+    "designs/oc35_*/**",
+    "designs/design_review_opt*/**",
+    "designs/phase3_scoping/**",
+    "designs/offset_cassegrain_35m/**"
+   ]
+  },
+  {
+   "name": "Phase 1 scoping",
+   "phase": 1,
+   "match": [
+    "designs/phase1_scoping/**",
+    "designs/phase1_sweep*/**"
+   ]
+  }
+ ],
+ "archive": [
+  "designs/archive/**",
+  "designs/band25_35/**",
+  "designs/check_otherpc_fixed_focus/**",
+  "designs/compare35_newphysics/**",
+  "designs/phase1_20m_dual_fixed/**",
+  "designs/phase1_80W_5-10m/**",
+  "designs/phase1_final_1m_5-25m_200W/**",
+  "designs/phase1_final_shorthorns_1m_5-25m_200W/**",
+  "designs/phase1_replan/**",
+  "designs/phase2_1x5m_100-150m/**",
+  "designs/phase2_1x5m_160m_ground/**",
+  "designs/phase3_1x29m_50-75kft/**",
+  "designs/phase3_final_1x25.5m_55-75kft_2km_site1300m/**",
+  "designs/phase3_slant_1x25.5m_55-75kft_0-20km/**",
+  "designs/presentation_oct/**",
+  "designs/range15_30/**",
+  "designs/req_oct8/**",
+  "designs/slant_scan/**",
+  "designs/squint_fix_check/**",
+  "designs/study_15-20km_50kW/**",
+  "designs/trade_results/**",
+  "designs/tradeoff_25-40/**",
+  "designs/v4_phase1_1m_5-25m_200W/**",
+  "designs/v4_phase1_1m_5-25m_200W_dualmode_horn/**",
+  "designs/v4_phase2_1x5m_160m_ground/**",
+  "designs/v4_phase2_1x5m_160m_ground_reflection_3m_mounts/**",
+  "designs/v4_phase3_1x25.5m_55-75kft_2km_site1300m/**",
+  "designs/v4_phase3_fixed_focus_duals/**"
+ ]
+}

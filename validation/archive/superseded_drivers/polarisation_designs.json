@@ -1,0 +1,512 @@
+{
+ "phase1_0.7m_offset_gregorian_20m": {
+  "horn": {
+   "boresight": 0.0,
+   "at_cone_edge": 10.669,
+   "cone_deg": 38.0,
+   "max_within_30deg": 4.805,
+   "theta_where_AR_reaches_3dB": 25.5
+  },
+  "rectenna": {
+   "polariser_AR_0dB": [
+    {
+     "mean": 0.163,
+     "max": 0.481,
+     "p95": 0.359,
+     "frac_below_3dB": 1.0,
+     "range_m": 20.0,
+     "cross_dB_power_weighted": -39.47
+    }
+   ],
+   "polariser_AR_0.5dB": [
+    {
+     "mean": 0.498,
+     "max": 0.921,
+     "p95": 0.759,
+     "frac_below_3dB": 1.0,
+     "range_m": 20.0,
+     "cross_dB_power_weighted": -30.57
+    }
+   ],
+   "polariser_AR_1dB": [
+    {
+     "mean": 0.978,
+     "max": 1.4,
+     "p95": 1.235,
+     "frac_below_3dB": 1.0,
+     "range_m": 20.0,
+     "cross_dB_power_weighted": -24.92
+    }
+   ]
+  },
+  "aperture_hand": "L",
+  "aperture_cross_dB_power_weighted": -16.05,
+  "PO_rectenna": {
+   "mean": 0.09,
+   "max": 0.262,
+   "p95": 0.209,
+   "frac_below_3dB": 1.0,
+   "cross_dB_power_weighted": -44.32
+  }
+ },
+ "phase2_5m_offset_single_160m": {
+  "horn": {
+   "boresight": 0.0,
+   "at_cone_edge": 10.567,
+   "cone_deg": 38.0,
+   "max_within_30deg": 4.67,
+   "theta_where_AR_reaches_3dB": 25.5
+  },
+  "rectenna": {
+   "polariser_AR_0dB": [
+    {
+     "mean": 1.725,
+     "max": 4.474,
+     "p95": 4.01,
+     "frac_below_3dB": 0.7383,
+     "range_m": 160.0,
+     "cross_dB_power_weighted": -22.83
+    }
+   ],
+   "polariser_AR_0.5dB": [
+    {
+     "mean": 1.517,
+     "max": 4.344,
+     "p95": 3.585,
+     "frac_below_3dB": 0.8198,
+     "range_m": 160.0,
+     "cross_dB_power_weighted": -24.0
+    }
+   ],
+   "polariser_AR_1dB": [
+    {
+     "mean": 1.459,
+     "max": 4.25,
+     "p95": 3.147,
+     "frac_below_3dB": 0.921,
+     "range_m": 160.0,
+     "cross_dB_power_weighted": -23.57
+    }
+   ]
+  },
+  "aperture_hand": "L",
+  "aperture_cross_dB_power_weighted": -16.48
+ },
+ "phase3_35m_cassegrain": {
+  "horn": {
+   "boresight": 0.0,
+   "at_cone_edge": 28.143,
+   "cone_deg": 22.0,
+   "max_within_30deg": 48.323,
+   "theta_where_AR_reaches_3dB": 13.5
+  },
+  "rectenna": {
+   "polariser_AR_0dB": [
+    {
+     "mean": 0.419,
+     "max": 1.613,
+     "p95": 1.281,
+     "frac_below_3dB": 1.0,
+     "range_m": 15592.8,
+     "cross_dB_power_weighted": -31.03
+    },
+    {
+     "mean": 0.346,
+     "max": 1.315,
+     "p95": 1.049,
+     "frac_below_3dB": 1.0,
+     "range_m": 17105.3,
+     "cross_dB_power_weighted": -32.44
+    },
+    {
+     "mean": 0.29,
+     "max": 1.093,
+     "p95": 0.875,
+     "frac_below_3dB": 1.0,
+     "range_m": 18619.7,
+     "cross_dB_power_weighted": -33.76
+    },
+    {
+     "mean": 0.247,
+     "max": 0.923,
+     "p95": 0.742,
+     "frac_below_3dB": 1.0,
+     "range_m": 20135.6,
+     "cross_dB_power_weighted": -35.0
+    },
+    {
+     "mean": 0.212,
+     "max": 0.791,
+     "p95": 0.637,
+     "frac_below_3dB": 1.0,
+     "range_m": 21652.6,
+     "cross_dB_power_weighted": -36.17
+    }
+   ],
+   "polariser_AR_0.5dB": [
+    {
+     "mean": 0.904,
+     "max": 2.082,
+     "p95": 1.749,
+     "frac_below_3dB": 1.0,
+     "range_m": 15592.8,
+     "cross_dB_power_weighted": -25.87
+    },
+    {
+     "mean": 0.827,
+     "max": 1.775,
+     "p95": 1.51,
+     "frac_below_3dB": 1.0,
+     "range_m": 17105.3,
+     "cross_dB_power_weighted": -26.56
+    },
+    {
+     "mean": 0.769,
+     "max": 1.547,
+     "p95": 1.331,
+     "frac_below_3dB": 1.0,
+     "range_m": 18619.7,
+     "cross_dB_power_weighted": -27.13
+    },
+    {
+     "mean": 0.725,
+     "max": 1.373,
+     "p95": 1.194,
+     "frac_below_3dB": 1.0,
+     "range_m": 20135.6,
+     "cross_dB_power_weighted": -27.62
+    },
+    {
+     "mean": 0.69,
+     "max": 1.238,
+     "p95": 1.087,
+     "frac_below_3dB": 1.0,
+     "range_m": 21652.6,
+     "cross_dB_power_weighted": -28.04
+    }
+   ],
+   "polariser_AR_1dB": [
+    {
+     "mean": 1.403,
+     "max": 2.568,
+     "p95": 2.236,
+     "frac_below_3dB": 1.0,
+     "range_m": 15592.8,
+     "cross_dB_power_weighted": -22.17
+    },
+    {
+     "mean": 1.324,
+     "max": 2.258,
+     "p95": 1.994,
+     "frac_below_3dB": 1.0,
+     "range_m": 17105.3,
+     "cross_dB_power_weighted": -22.58
+    },
+    {
+     "mean": 1.266,
+     "max": 2.027,
+     "p95": 1.814,
+     "frac_below_3dB": 1.0,
+     "range_m": 18619.7,
+     "cross_dB_power_weighted": -22.91
+    },
+    {
+     "mean": 1.221,
+     "max": 1.852,
+     "p95": 1.676,
+     "frac_below_3dB": 1.0,
+     "range_m": 20135.6,
+     "cross_dB_power_weighted": -23.19
+    },
+    {
+     "mean": 1.185,
+     "max": 1.717,
+     "p95": 1.569,
+     "frac_below_3dB": 1.0,
+     "range_m": 21652.6,
+     "cross_dB_power_weighted": -23.41
+    }
+   ]
+  },
+  "aperture_hand": "L",
+  "aperture_cross_dB_power_weighted": -14.61
+ },
+ "phase3_35m_offset_cassegrain": {
+  "horn": {
+   "boresight": 0.0,
+   "at_cone_edge": 16.697,
+   "cone_deg": 22.0,
+   "max_within_30deg": 41.205,
+   "theta_where_AR_reaches_3dB": 14.0
+  },
+  "rectenna": {
+   "polariser_AR_0dB": [
+    {
+     "mean": 0.396,
+     "max": 1.535,
+     "p95": 1.214,
+     "frac_below_3dB": 1.0,
+     "range_m": 15592.8,
+     "cross_dB_power_weighted": -31.6
+    },
+    {
+     "mean": 0.325,
+     "max": 1.246,
+     "p95": 0.991,
+     "frac_below_3dB": 1.0,
+     "range_m": 17105.3,
+     "cross_dB_power_weighted": -33.03
+    },
+    {
+     "mean": 0.272,
+     "max": 1.032,
+     "p95": 0.824,
+     "frac_below_3dB": 1.0,
+     "range_m": 18619.7,
+     "cross_dB_power_weighted": -34.36
+    },
+    {
+     "mean": 0.231,
+     "max": 0.869,
+     "p95": 0.696,
+     "frac_below_3dB": 1.0,
+     "range_m": 20135.6,
+     "cross_dB_power_weighted": -35.61
+    },
+    {
+     "mean": 0.199,
+     "max": 0.743,
+     "p95": 0.597,
+     "frac_below_3dB": 1.0,
+     "range_m": 21652.6,
+     "cross_dB_power_weighted": -36.79
+    }
+   ],
+   "polariser_AR_0.5dB": [
+    {
+     "mean": 0.87,
+     "max": 1.993,
+     "p95": 1.671,
+     "frac_below_3dB": 1.0,
+     "range_m": 15592.8,
+     "cross_dB_power_weighted": -26.25
+    },
+    {
+     "mean": 0.797,
+     "max": 1.694,
+     "p95": 1.439,
+     "frac_below_3dB": 1.0,
+     "range_m": 17105.3,
+     "cross_dB_power_weighted": -26.92
+    },
+    {
+     "mean": 0.742,
+     "max": 1.473,
+     "p95": 1.266,
+     "frac_below_3dB": 1.0,
+     "range_m": 18619.7,
+     "cross_dB_power_weighted": -27.49
+    },
+    {
+     "mean": 0.7,
+     "max": 1.305,
+     "p95": 1.136,
+     "frac_below_3dB": 1.0,
+     "range_m": 20135.6,
+     "cross_dB_power_weighted": -27.96
+    },
+    {
+     "mean": 0.668,
+     "max": 1.176,
+     "p95": 1.034,
+     "frac_below_3dB": 1.0,
+     "range_m": 21652.6,
+     "cross_dB_power_weighted": -28.35
+    }
+   ],
+   "polariser_AR_1dB": [
+    {
+     "mean": 1.363,
+     "max": 2.473,
+     "p95": 2.151,
+     "frac_below_3dB": 1.0,
+     "range_m": 15592.8,
+     "cross_dB_power_weighted": -22.44
+    },
+    {
+     "mean": 1.288,
+     "max": 2.169,
+     "p95": 1.916,
+     "frac_below_3dB": 1.0,
+     "range_m": 17105.3,
+     "cross_dB_power_weighted": -22.83
+    },
+    {
+     "mean": 1.233,
+     "max": 1.945,
+     "p95": 1.742,
+     "frac_below_3dB": 1.0,
+     "range_m": 18619.7,
+     "cross_dB_power_weighted": -23.15
+    },
+    {
+     "mean": 1.191,
+     "max": 1.777,
+     "p95": 1.61,
+     "frac_below_3dB": 1.0,
+     "range_m": 20135.6,
+     "cross_dB_power_weighted": -23.41
+    },
+    {
+     "mean": 1.158,
+     "max": 1.648,
+     "p95": 1.509,
+     "frac_below_3dB": 1.0,
+     "range_m": 21652.6,
+     "cross_dB_power_weighted": -23.62
+    }
+   ]
+  },
+  "aperture_hand": "L",
+  "aperture_cross_dB_power_weighted": -15.26
+ },
+ "phase3_35m_offset_single": {
+  "horn": {
+   "boresight": 0.0,
+   "at_cone_edge": 24.192,
+   "cone_deg": 22.0,
+   "max_within_30deg": 41.081,
+   "theta_where_AR_reaches_3dB": 13.0
+  },
+  "rectenna": {
+   "polariser_AR_0dB": [
+    {
+     "mean": 0.442,
+     "max": 1.752,
+     "p95": 1.344,
+     "frac_below_3dB": 1.0,
+     "range_m": 15592.8,
+     "cross_dB_power_weighted": -30.5
+    },
+    {
+     "mean": 0.366,
+     "max": 1.432,
+     "p95": 1.104,
+     "frac_below_3dB": 1.0,
+     "range_m": 17105.3,
+     "cross_dB_power_weighted": -31.89
+    },
+    {
+     "mean": 0.308,
+     "max": 1.193,
+     "p95": 0.924,
+     "frac_below_3dB": 1.0,
+     "range_m": 18619.7,
+     "cross_dB_power_weighted": -33.19
+    },
+    {
+     "mean": 0.263,
+     "max": 1.01,
+     "p95": 0.786,
+     "frac_below_3dB": 1.0,
+     "range_m": 20135.6,
+     "cross_dB_power_weighted": -34.42
+    },
+    {
+     "mean": 0.227,
+     "max": 0.867,
+     "p95": 0.678,
+     "frac_below_3dB": 1.0,
+     "range_m": 21652.6,
+     "cross_dB_power_weighted": -35.57
+    }
+   ],
+   "polariser_AR_0.5dB": [
+    {
+     "mean": 0.942,
+     "max": 2.229,
+     "p95": 1.824,
+     "frac_below_3dB": 1.0,
+     "range_m": 15592.8,
+     "cross_dB_power_weighted": -25.46
+    },
+    {
+     "mean": 0.863,
+     "max": 1.904,
+     "p95": 1.583,
+     "frac_below_3dB": 1.0,
+     "range_m": 17105.3,
+     "cross_dB_power_weighted": -26.14
+    },
+    {
+     "mean": 0.803,
+     "max": 1.661,
+     "p95": 1.402,
+     "frac_below_3dB": 1.0,
+     "range_m": 18619.7,
+     "cross_dB_power_weighted": -26.72
+    },
+    {
+     "mean": 0.756,
+     "max": 1.475,
+     "p95": 1.26,
+     "frac_below_3dB": 1.0,
+     "range_m": 20135.6,
+     "cross_dB_power_weighted": -27.22
+    },
+    {
+     "mean": 0.719,
+     "max": 1.329,
+     "p95": 1.148,
+     "frac_below_3dB": 1.0,
+     "range_m": 21652.6,
+     "cross_dB_power_weighted": -27.64
+    }
+   ],
+   "polariser_AR_1dB": [
+    {
+     "mean": 1.452,
+     "max": 2.723,
+     "p95": 2.322,
+     "frac_below_3dB": 1.0,
+     "range_m": 15592.8,
+     "cross_dB_power_weighted": -21.84
+    },
+    {
+     "mean": 1.371,
+     "max": 2.394,
+     "p95": 2.08,
+     "frac_below_3dB": 1.0,
+     "range_m": 17105.3,
+     "cross_dB_power_weighted": -22.25
+    },
+    {
+     "mean": 1.31,
+     "max": 2.15,
+     "p95": 1.896,
+     "frac_below_3dB": 1.0,
+     "range_m": 18619.7,
+     "cross_dB_power_weighted": -22.59
+    },
+    {
+     "mean": 1.263,
+     "max": 1.963,
+     "p95": 1.753,
+     "frac_below_3dB": 1.0,
+     "range_m": 20135.6,
+     "cross_dB_power_weighted": -22.88
+    },
+    {
+     "mean": 1.225,
+     "max": 1.818,
+     "p95": 1.642,
+     "frac_below_3dB": 1.0,
+     "range_m": 21652.6,
+     "cross_dB_power_weighted": -23.12
+    }
+   ]
+  },
+  "aperture_hand": "L",
+  "aperture_cross_dB_power_weighted": -14.01
+ }
+}

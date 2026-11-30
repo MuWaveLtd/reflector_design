@@ -1,0 +1,514 @@
+<title>Power-Beaming Reflector Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single reading column of design steps; each step = short argument + its evidence chart(s). */
+:root {
+  --bg: #f4f6f7;
+  --surface: #fcfcfb;
+  --ink: #0f1417;
+  --ink-2: #4b5459;
+  --muted: #7d878c;
+  --grid: #e1e4e3;
+  --axis: #c3c8c7;
+  --accent: #0b6e8a;
+  --accent-wash: #e2eff3;
+  --ring: rgba(15,20,23,0.10);
+  --band: rgba(27,175,122,0.13);
+  --band-edge: #1baf7a;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100; --s5: #e87ba4; --s6: #008300;
+  --q100: #cde2fb; --q200: #9ec5f4; --q300: #6da7ec; --q400: #3987e5; --q500: #256abf; --q600: #184f95; --q700: #0d366b;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0e1214; --surface: #171c1e; --ink: #f2f5f5; --ink-2: #c1c9cb; --muted: #8b9497;
+  --grid: #263033; --axis: #3a4548; --accent: #5fb7d1; --accent-wash: #16313a; --ring: rgba(255,255,255,0.10);
+  --band: rgba(25,158,112,0.20); --band-edge: #199e70;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #008300;
+  --q100: #12243a; --q200: #133a63; --q300: #184f95; --q400: #256abf; --q500: #3987e5; --q600: #6da7ec; --q700: #b7d3f6;
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0e1214; --surface: #171c1e; --ink: #f2f5f5; --ink-2: #c1c9cb; --muted: #8b9497;
+  --grid: #263033; --axis: #3a4548; --accent: #5fb7d1; --accent-wash: #16313a; --ring: rgba(255,255,255,0.10);
+  --band: rgba(25,158,112,0.20); --band-edge: #199e70;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #008300;
+  --q100: #12243a; --q200: #133a63; --q300: #184f95; --q400: #256abf; --q500: #3987e5; --q600: #6da7ec; --q700: #b7d3f6;
+  color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; margin: 0; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-inline: 20px; padding-block: 40px 72px; display: grid; gap: 56px; }
+header { display: grid; gap: 14px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+h1 { font-family: var(--display); font-weight: 800; font-size: clamp(30px, 5vw, 46px); line-height: 1.05; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 24px; margin: 0; text-wrap: balance; }
+h3 { font-family: var(--body); font-weight: 600; font-size: 15px; margin: 0; }
+p { margin: 0; max-width: 68ch; color: var(--ink-2); }
+.lede { font-size: 17px; color: var(--ink-2); max-width: 70ch; }
+.specs { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font-family: var(--mono); font-size: 12.5px; padding: 4px 10px; border-radius: 999px; background: var(--accent-wash); color: var(--ink); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.tile { background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; padding: 16px 18px; display: grid; gap: 4px; align-content: start; }
+.tile .label { font-size: 13px; color: var(--muted); }
+.tile .value { font-family: var(--body); font-weight: 600; font-size: 30px; line-height: 1.1; }
+.tile .note { font-size: 13px; color: var(--ink-2); }
+section.step { display: grid; gap: 18px; }
+.step-head { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: baseline; border-top: 1px solid var(--axis); padding-top: 18px; }
+.step-no { font-family: var(--mono); font-size: 13px; color: var(--accent); grid-row: span 2; padding-top: 6px; }
+.step-head p { grid-column: 2; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; padding: 16px 16px 12px; display: grid; gap: 10px; min-width: 0; }
+.card .sub { font-size: 13px; color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { display: inline-block; width: 16px; height: 0; border-top: 2px solid; }
+.legend i.sw { width: 12px; height: 12px; border: 0; border-radius: 3px; }
+.legend i.dash { border-top-style: dashed; }
+.chart { position: relative; width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart text { font-family: var(--body); }
+.tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--ring); box-shadow: 0 4px 16px rgba(0,0,0,0.12); border-radius: 8px; padding: 8px 10px; font-size: 12.5px; min-width: 150px; z-index: 5; display: grid; gap: 3px; }
+.tip[hidden] { display: none; }
+.tip .tx { font-family: var(--mono); font-size: 11.5px; color: var(--muted); }
+.tip .row { display: grid; grid-template-columns: 14px auto 1fr; gap: 6px; align-items: center; }
+.tip .row b { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink); }
+.tip .row span { color: var(--ink-2); }
+.tip .key { width: 12px; height: 0; border-top: 2px solid; }
+details { font-size: 13px; }
+details summary { cursor: pointer; color: var(--accent); width: fit-content; }
+details summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+.tbl { overflow-x: auto; margin-top: 8px; }
+table { border-collapse: collapse; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+th, td { padding: 4px 10px; text-align: right; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th { color: var(--muted); font-weight: 500; }
+td:first-child, th:first-child { text-align: left; }
+.callout { background: var(--accent-wash); border-radius: 10px; padding: 14px 16px; display: grid; gap: 6px; }
+.callout p { color: var(--ink); }
+.maps { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.maps figure { margin: 0; display: grid; gap: 4px; }
+.maps figcaption { font-size: 12.5px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px; }
+.facts dl { margin: 0; display: grid; grid-template-columns: 1fr auto; gap: 4px 14px; font-size: 13.5px; background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; padding: 14px 16px; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; text-align: right; white-space: nowrap; font-family: var(--mono); font-size: 13px; }
+.facts h3 { grid-column: 1 / -1; margin-bottom: 4px; }
+footer p { font-size: 13px; color: var(--muted); }
+code { font-family: var(--mono); font-size: 0.92em; }
+@media (prefers-reduced-motion: no-preference) { .chart svg .hov { transition: opacity .12s; } }
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">5.79 GHz · LHCP · 1 m² rectenna · 5–25 m</div>
+  <h1>Power-beaming reflector: design process and feasibility</h1>
+  <p class="lede">How small can the transmit dish be while holding a 1 m × 1 m rectenna at 25–35 W/m², for a 100 W or 200 W solid-state source, at every range from 5 to 25 m? Each step below shows the parameter sweep that drove the decision. Steps 3–7 develop the ring-focus baseline; Step 8 compares it with five other architectures and changes the recommendation; Step 9 is the resulting offset-reflector design.</p>
+  <div class="specs">
+    <span class="chip">Recommended: offset reflector, Gaussian taper</span>
+    <span class="chip">Baseline: ring-focus Gregorian</span>
+    <span class="chip">Smooth-wall TE11 horn, Ø 121 mm</span>
+    <span class="chip">f/D 0.25 · Ds 180 mm</span>
+    <span class="chip">Method: Milligan, Modern Antenna Design 2e</span>
+  </div>
+</header>
+
+<section class="tiles" aria-label="Headline results">
+  <div class="tile"><span class="label">Best architecture for a 1 m² rectenna</span><span class="value">Offset reflector</span><span class="note">tapered illumination, no blockage (Step 8)</span></div>
+  <div class="tile"><span class="label">Smallest dish, 200 W, all ranges</span><span class="value">0.8 m</span><span class="note">offset reflector: 87% average in band over 5–25 m, 76–99.5% from 7.5 m out</span></div>
+  <div class="tile"><span class="label">Best coverage at 25 m, 100 W</span><span class="value">72%</span><span class="note">1.2 m offset reflector (ring focus: 52%)</span></div>
+  <div class="tile"><span class="label">Feed-line loss, source to horn</span><span class="value">0.94 dB</span><span class="note">typical; 0.57–1.57 dB best to worst</span></div>
+</section>
+
+<section class="step" id="s1">
+  <div class="step-head"><span class="step-no">Step 1</span><h2>Power budget from source to horn</h2>
+  <p>Two circulators, a polariser, a WR159 run, the WR159 to circular transition and the flanges cost about 0.94 dB. That leaves 80.5 W of the 100 W source and 161 W of the 200 W source at the horn.</p></div>
+  <div class="card"><h3>Insertion loss by component (dB)</h3><div class="sub">Bar: typical. Whisker: best to worst catalogue value. WR159 conductor loss from the TE10 formula, 1.5 m of aluminium.</div>
+  <div class="chart" id="c-loss"></div></div>
+</section>
+
+<section class="step" id="s2">
+  <div class="step-head"><span class="step-no">Step 2</span><h2>Feed horn without corrugations</h2>
+  <p>A smooth conical TE11 horn is sized so the circularly polarised pattern is 18 dB down at the subreflector rim (32°). The E- and H-plane beamwidths differ, which costs 0.29 dB of cross-polar power compared with a corrugated horn. The model reproduces Milligan's Table 7-4 beamwidths to four decimals.</p></div>
+  <div class="grid2">
+    <div class="card"><h3>Horn radiation pattern (dB)</h3><div class="sub">Aperture Ø 121.3 mm, quadratic phase S = 0.12, 16.5 dBic</div><div class="legend" id="l-horn"></div><div class="chart" id="c-horn"></div></div>
+    <div class="card"><h3>Horn aperture needed vs feed half-angle (mm)</h3><div class="sub">Wider subreflector angle means a smaller horn and less central blockage</div><div class="legend" id="l-hornsize"></div><div class="chart" id="c-hornsize"></div></div>
+  </div>
+</section>
+
+<section class="step" id="s3">
+  <div class="step-head"><span class="step-no">Step 3</span><h2>Reflector geometry: classical Cassegrain vs ring focus</h2>
+  <p>At 8–30 wavelengths across, a classical Cassegrain loses heavily to subreflector and feed blockage (16–31% of the diameter). In the ring-focus (displaced-axis) geometry the rays leaving the main dish pass around the subreflector, which recovers 1.1–1.9 dB. The edge-taper sweep shows a broad optimum near 20 dB; the design uses 18 dB, within 0.03 dB of the best.</p></div>
+  <div class="grid2">
+    <div class="card"><h3>Antenna efficiency vs dish diameter (dB)</h3><div class="sub">Best design per diameter: spillover, taper, phase, blockage, cross-pol and diffraction</div><div class="legend" id="l-eff"></div><div class="chart" id="c-eff"></div></div>
+    <div class="card"><h3>Ring-focus efficiency vs feed edge taper, D = 0.8 m (dB)</h3><div class="sub">Illumination only, and with subreflector diffraction (Milligan Table 8-4)</div><div class="legend" id="l-taper"></div><div class="chart" id="c-taper"></div></div>
+  </div>
+</section>
+
+<section class="step" id="s4">
+  <div class="step-head"><span class="step-no">Step 4</span><h2>Reach: peak power density vs range</h2>
+  <p>Peak on-axis density at full source power with the best focus. The shaded band is the 25–35 W/m² target. Every curve sits inside the radiating near field, so these come from a Fresnel integral of the ray-traced aperture field, not far-field gain.</p></div>
+  <div class="grid2">
+    <div class="card"><h3>100 W source (W/m², log scale)</h3><div class="legend" id="l-peak100"></div><div class="chart" id="c-peak100"></div></div>
+    <div class="card"><h3>200 W source (W/m², log scale)</h3><div class="legend" id="l-peak200"></div><div class="chart" id="c-peak200"></div></div>
+  </div>
+</section>
+
+<section class="step" id="s5">
+  <div class="step-head"><span class="step-no">Step 5</span><h2>The design window: share of the 1 m² rectenna held at 25–35 W/m²</h2>
+  <p>For every dish and range, the subreflector shift, horn shift and source power were optimised to put as much of the square as possible in band. Two good regions appear: dish diameter growing with range (about 0.036 m per metre for 200 W), and a large dish at short range, where the beam is still a near-field column. The outlined cell is the best dish at each range.</p></div>
+  <div class="grid2">
+    <div class="card"><h3>100 W source, % of rectenna in band</h3><div class="legend l-heat"></div><div class="chart" id="h-100"></div></div>
+    <div class="card"><h3>200 W source, % of rectenna in band</h3><div class="legend l-heat"></div><div class="chart" id="h-200"></div></div>
+  </div>
+</section>
+
+<section class="step" id="s6">
+  <div class="step-head"><span class="step-no">Step 6</span><h2>Smallest dish at each range</h2>
+  <p>Minimum diameter that reaches a given in-band share. With 200 W, 0.6–0.9 m covers 15–25 m. At 7.5–12.5 m a small dish leaves visible ripple across the square, and only a 1.0–1.5 m dish reaches 75% there. The 100 W source peaks near 50% coverage, so its curve uses a 40% threshold.</p></div>
+  <div class="card"><h3>Minimum dish diameter (m)</h3><div class="sub">Gaps mean no dish from 0.4 to 1.6 m reaches the threshold</div><div class="legend" id="l-mind"></div><div class="chart" id="c-mind"></div></div>
+</section>
+
+<section class="step" id="s7">
+  <div class="step-head"><span class="step-no">Step 7</span><h2>One dish for every range: candidate performance</h2>
+  <p>A single antenna has to cover all ranges, so the choice is a compromise. For 200 W, 0.9 m is the smallest dish that holds 75% or more at 25 m. 0.8 m is better from 15 to 22.5 m but drops to 67% at 25 m. For 100 W, 1.2 m is needed to reach about 50% at 25 m.</p></div>
+  <div class="grid2">
+    <div class="card"><h3>Rectenna area in band (%)</h3><div class="legend" id="l-cand"></div><div class="chart" id="c-cand"></div></div>
+    <div class="card"><h3>0.9 m dish, 200 W: operating point (W)</h3><div class="sub">Source power to set, and power landing on the 1 m² rectenna</div><div class="legend" id="l-oppow"></div><div class="chart" id="c-oppow"></div></div>
+    <div class="card"><h3>0.9 m dish: focus settings (mm)</h3><div class="sub">Axial shifts from the nominal design; positive is towards the target</div><div class="legend" id="l-focus"></div><div class="chart" id="c-focus"></div></div>
+    <div class="card"><h3>0.9 m dish, 200 W: density across the rectenna (W/m²)</h3><div class="sub">Radial cut. Dashed verticals: rectenna edge (0.5 m) and corner (0.707 m)</div><div class="legend" id="l-prof"></div><div class="chart" id="c-prof"></div></div>
+  </div>
+</section>
+
+<section class="step" id="s8">
+  <div class="step-head"><span class="step-no">Step 8</span><h2>Is the ring focus the right architecture?</h2>
+  <p>Six dish layouts were run through the same pipeline: same horn family, losses, focus search and 1 m² metric, with the feed taper optimised for each. The ring focus has the highest gain efficiency, but it sends the feed peak to the rim and leaves a central hole, and that edge-heavy aperture ripples in the near field. Layouts with a smooth taper and no hole radiate a near-Gaussian beam that stays even across the square at every range. An offset reflector does this without a subreflector, and with no subreflector there is no diffraction loss.</p></div>
+  <div class="grid2">
+    <div class="card"><h3>Aperture illumination, D = 0.9 m (dB)</h3><div class="sub">Each layout at its best feed taper. Gaps at the centre are holes or blockage. The offset Gregorian and offset single reflector have the same illumination, so their curves overlap.</div><div class="legend" id="l-illum"></div><div class="chart" id="c-illum"></div></div>
+    <div class="card"><h3>Rectenna area in band vs range, D = 0.9 m, 200 W (%)</h3><div class="sub">Focus applied as an ideal aperture phase for every layout</div><div class="legend" id="l-archR"></div><div class="chart" id="c-archR"></div></div>
+    <div class="card"><h3>Average in-band share over 5–25 m vs dish size, 200 W (%)</h3><div class="legend" id="l-archD"></div><div class="chart" id="c-archD"></div></div>
+    <div class="card"><h3>Average in-band share over 5–25 m vs dish size, 100 W (%)</h3><div class="legend" id="l-archD1"></div><div class="chart" id="c-archD1"></div></div>
+  </div>
+  <div class="facts" id="facts-off"></div>
+  <div class="callout"><h3>How to read this comparison</h3>
+  <p>The focus here is an idealised phase adjustment. For the ring focus it reads 6–11 points below the full subreflector-and-horn ray-trace in Step 7, so treat the gaps between layouts as the result, not the absolute numbers. A circularly polarised offset reflector squints its beam by 0.2–0.3° (Milligan Eq. 8-48), about 10 cm at 25 m. You correct this by aiming, and it adds no cross-polarisation for a single-sense feed.</p></div>
+</section>
+
+<section class="step" id="s9o">
+  <div class="step-head"><span class="step-no">Step 9</span><h2>Offset reflector design</h2>
+  <p>This is a full 3-D model of the offset paraboloid: the exact rim, the horn aimed along the rim-cone axis, and a 2-D Fresnel integral over the actual square. The focus control is a slide along the horn's own axis. Sliding along the paraboloid axis would walk the beam sideways. A 200 mm lower-rim clearance leaves 170 mm of travel before the horn enters the beam. With one reflection, the horn must radiate RHCP to deliver LHCP. The offset Gregorian adds a 310 mm ellipsoidal subreflector that meets the Mizugutch condition, so the CP beam does not squint. It is focused by moving the subreflector and covers 5 m much better (69.5% vs 41%), at the cost of a 0.85 m main dish.</p></div>
+  <div class="grid2">
+    <div class="card"><h3>Rectenna area in band, offset vs ring focus (%)</h3><div class="sub">Each design at its own optimised settings, line loss included</div><div class="legend" id="l-off"></div><div class="chart" id="c-off"></div></div>
+    <div class="card"><h3>Horn slide setting (mm)</h3><div class="sub">Along the horn axis, positive towards the dish. Dashed: travel limit for the 0.8 m dish.</div><div class="legend" id="l-slide"></div><div class="chart" id="c-slide"></div></div>
+  </div>
+  <div class="card"><h3>0.8 m offset dish, 200 W: power density around the rectenna</h3><div class="sub">2 m × 2 m view, beam travelling out of the page; the square outline is the 1 m² rectenna</div><div class="legend" id="l-maps"></div><div class="maps" id="m-maps"></div></div>
+  <div class="card"><h3>0.85 m offset Gregorian, 200 W: power density around the rectenna</h3><div class="sub">Same view. Focus by moving the subreflector; the horn and main dish stay fixed.</div><div class="legend" id="l-maps2"></div><div class="maps" id="m-maps2"></div></div>
+  <div class="facts" id="facts-o"></div>
+</section>
+
+<section class="step" id="s9">
+  <div class="step-head"><span class="step-no">Step 10</span><h2>What goes into HFSS</h2>
+  <p>The offset designs are built from <code>hfss/HFSS_BUILD_OFFSET.md</code>, which covers the equation-based dish surface, STL, horn coordinate system, RHCP port and the slide table. The ring-focus baselines below keep their own package in <code>hfss/HFSS_BUILD.md</code>.</p></div>
+  <div class="facts" id="facts"></div>
+  <div class="callout"><h3>Assumptions behind these numbers</h3>
+  <p>Ground reflections are excluded. Subreflector diffraction loss (0.64 dB) is extrapolated from Milligan's Table 8-4 below 6 wavelengths and is the largest single uncertainty, roughly ±0.5 dB. Exposure at 25–35 W/m² is above the 10 W/m² general-public limit, so the test range needs a controlled zone.</p></div>
+</section>
+
+<footer><p>Generated from the design models in the repository (<code>design/</code>, pure Python). Range is measured from the main-reflector rim plane. In-band means 25 ≤ S ≤ 35 W/m², evaluated on a 20 × 20 grid over the 1 m × 1 m square centred on the beam.</p></footer>
+</div>
+
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+(function () {
+  const DATA = JSON.parse(document.getElementById('data').textContent);
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const NS = 'http://www.w3.org/2000/svg';
+  const S = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+  const fmt = (v, d) => (v == null || isNaN(v)) ? '–' : (+v).toFixed(d);
+  const charts = [];
+
+  function legend(id, items) {
+    const el = document.getElementById(id); if (!el) return; el.textContent = '';
+    items.forEach(it => {
+      const s = document.createElement('span'); const i = document.createElement('i');
+      if (it.swatch) { i.className = 'sw'; i.style.background = css(it.c); } else { i.style.borderTopColor = css(it.c); if (it.dash) i.className = 'dash'; }
+      s.appendChild(i); s.appendChild(document.createTextNode(it.name)); el.appendChild(s);
+    });
+  }
+
+  function addTable(host, head, rows) {
+    const d = document.createElement('details'); const sm = document.createElement('summary'); sm.textContent = 'Data table'; d.appendChild(sm);
+    const w = document.createElement('div'); w.className = 'tbl'; const t = document.createElement('table');
+    const tr = document.createElement('tr'); head.forEach(h => { const th = document.createElement('th'); th.textContent = h; tr.appendChild(th); }); t.appendChild(tr);
+    rows.forEach(r => { const tr2 = document.createElement('tr'); r.forEach(c => { const td = document.createElement('td'); td.textContent = c; tr2.appendChild(td); }); t.appendChild(tr2); });
+    w.appendChild(t); d.appendChild(w); host.parentNode.appendChild(d);
+  }
+
+  function niceTicks(min, max, n) {
+    const span = max - min, step0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(step0)));
+    const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(s => s >= step0);
+    const out = []; for (let v = Math.ceil(min / step) * step; v <= max + 1e-9; v += step) out.push(+v.toFixed(10)); return out;
+  }
+
+  // ---------- line chart ----------
+  function lineChart(id, cfg) {
+    const host = document.getElementById(id);
+    const render = () => {
+      host.textContent = '';
+      const W = Math.max(300, host.clientWidth), H = Math.round(Math.min(340, Math.max(230, W * 0.6)));
+      const m = { l: 52, r: cfg.rightPad || 16, t: 10, b: 42 };
+      const svg = S('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': cfg.aria || '' }, host);
+      const pw = W - m.l - m.r, ph = H - m.t - m.b;
+      const X = v => m.l + (v - cfg.x.min) / (cfg.x.max - cfg.x.min) * pw;
+      const ylog = cfg.y.log;
+      const Y = v => { const t = ylog ? (Math.log10(v) - Math.log10(cfg.y.min)) / (Math.log10(cfg.y.max) - Math.log10(cfg.y.min)) : (v - cfg.y.min) / (cfg.y.max - cfg.y.min); return m.t + ph - t * ph; };
+      const yt = cfg.y.ticks || niceTicks(cfg.y.min, cfg.y.max, 5), xt = cfg.x.ticks || niceTicks(cfg.x.min, cfg.x.max, 6);
+      (cfg.bands || []).forEach(b => {
+        S('rect', { x: m.l, width: pw, y: Y(b.y1), height: Y(b.y0) - Y(b.y1), fill: css('--band') }, svg);
+        if (b.label) S('text', { x: m.l + pw - 4, y: Y(b.y1) - 4, 'text-anchor': 'end', 'font-size': 11, fill: css('--ink-2') }, svg).textContent = b.label;
+      });
+      yt.forEach(v => { S('line', { x1: m.l, x2: m.l + pw, y1: Y(v), y2: Y(v), stroke: css('--grid'), 'stroke-width': 1 }, svg);
+        S('text', { x: m.l - 8, y: Y(v) + 4, 'text-anchor': 'end', 'font-size': 11, fill: css('--muted'), 'font-variant-numeric': 'tabular-nums' }, svg).textContent = cfg.y.fmt ? cfg.y.fmt(v) : v; });
+      xt.forEach(v => { S('text', { x: X(v), y: m.t + ph + 18, 'text-anchor': 'middle', 'font-size': 11, fill: css('--muted') }, svg).textContent = cfg.x.fmt ? cfg.x.fmt(v) : v; });
+      S('line', { x1: m.l, x2: m.l + pw, y1: m.t + ph, y2: m.t + ph, stroke: css('--axis'), 'stroke-width': 1 }, svg);
+      S('text', { x: m.l + pw / 2, y: H - 6, 'text-anchor': 'middle', 'font-size': 11.5, fill: css('--ink-2') }, svg).textContent = cfg.x.label;
+      (cfg.vlines || []).forEach(v => { S('line', { x1: X(v.x), x2: X(v.x), y1: m.t, y2: m.t + ph, stroke: css('--muted'), 'stroke-width': 1, 'stroke-dasharray': v.dash ? '4 3' : null }, svg);
+        if (v.label) S('text', { x: X(v.x) + 4, y: m.t + 12, 'font-size': 11, fill: css('--ink-2') }, svg).textContent = v.label; });
+      (cfg.hlines || []).forEach(v => { S('line', { x1: m.l, x2: m.l + pw, y1: Y(v.y), y2: Y(v.y), stroke: css('--muted'), 'stroke-width': 1, 'stroke-dasharray': '4 3' }, svg);
+        if (v.label) S('text', { x: m.l + 4, y: Y(v.y) - 4, 'font-size': 11, fill: css('--ink-2') }, svg).textContent = v.label; });
+      const clipId = id + '-clip'; const cp = S('clipPath', { id: clipId }, S('defs', {}, svg)); S('rect', { x: m.l, y: m.t - 4, width: pw, height: ph + 8 }, cp);
+      const g = S('g', { 'clip-path': `url(#${clipId})` }, svg);
+      cfg.series.forEach(s => {
+        let d = '', pen = false;
+        s.pts.forEach(p => { if (p[1] == null || (ylog && p[1] <= 0)) { pen = false; return; } d += (pen ? 'L' : 'M') + X(p[0]).toFixed(1) + ' ' + Y(Math.max(p[1], ylog ? cfg.y.min * 0.5 : -1e9)).toFixed(1); pen = true; });
+        S('path', { d, fill: 'none', stroke: css(s.c), 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round', 'stroke-dasharray': s.dash ? '6 4' : null }, g);
+        if (s.dots) s.pts.forEach(p => { if (p[1] == null) return; S('circle', { cx: X(p[0]), cy: Y(p[1]), r: 4, fill: css(s.c), stroke: css('--surface'), 'stroke-width': 2 }, g); });
+        if (s.endLabel) { const last = [...s.pts].reverse().find(p => p[1] != null); if (last) S('text', { x: X(last[0]) + 6, y: Y(last[1]) + 4, 'font-size': 11, fill: css('--ink-2') }, svg).textContent = s.endLabel; }
+      });
+      // hover layer
+      const xs = [...new Set(cfg.series.flatMap(s => s.pts.map(p => p[0])))].sort((a, b) => a - b);
+      const cross = S('line', { y1: m.t, y2: m.t + ph, stroke: css('--axis'), 'stroke-width': 1, opacity: 0 }, svg);
+      const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; host.appendChild(tip);
+      const hit = S('rect', { x: m.l, y: m.t, width: pw, height: ph, fill: 'transparent', tabindex: 0 }, svg);
+      let fi = 0;
+      const show = (xv) => {
+        cross.setAttribute('x1', X(xv)); cross.setAttribute('x2', X(xv)); cross.setAttribute('opacity', 1);
+        tip.textContent = ''; const hd = document.createElement('div'); hd.className = 'tx'; hd.textContent = (cfg.x.tipLabel || cfg.x.label) + ': ' + (cfg.x.fmt ? cfg.x.fmt(xv) : xv); tip.appendChild(hd);
+        cfg.series.forEach(s => { const p = s.pts.find(q => Math.abs(q[0] - xv) < 1e-9); const r = document.createElement('div'); r.className = 'row';
+          const k = document.createElement('i'); k.className = 'key'; k.style.borderTopColor = css(s.c); const b = document.createElement('b'); b.textContent = p && p[1] != null ? fmt(p[1], cfg.y.dec ?? 1) + (cfg.y.unit || '') : '–';
+          const n = document.createElement('span'); n.textContent = s.name; r.append(k, b, n); tip.appendChild(r); });
+        tip.hidden = false; const px = X(xv); tip.style.top = (m.t + 6) + 'px'; tip.style.left = (px > W * 0.6 ? px - tip.offsetWidth - 12 : px + 12) + 'px';
+      };
+      const near = ev => { const r = svg.getBoundingClientRect(); const x = (ev.clientX - r.left) * W / r.width; let best = xs[0]; xs.forEach(v => { if (Math.abs(X(v) - x) < Math.abs(X(best) - x)) best = v; }); return best; };
+      hit.addEventListener('pointermove', ev => show(near(ev)));
+      hit.addEventListener('pointerleave', () => { tip.hidden = true; cross.setAttribute('opacity', 0); });
+      hit.addEventListener('focus', () => show(xs[fi]));
+      hit.addEventListener('blur', () => { tip.hidden = true; cross.setAttribute('opacity', 0); });
+      hit.addEventListener('keydown', ev => { if (ev.key === 'ArrowRight') { fi = Math.min(xs.length - 1, fi + 1); show(xs[fi]); ev.preventDefault(); } if (ev.key === 'ArrowLeft') { fi = Math.max(0, fi - 1); show(xs[fi]); ev.preventDefault(); } });
+    };
+    charts.push(render); render();
+    if (cfg.table !== false) {
+      const xs = [...new Set(cfg.series.flatMap(s => s.pts.map(p => p[0])))].sort((a, b) => a - b);
+      const step = Math.max(1, Math.ceil(xs.length / 40));
+      addTable(host, [cfg.x.label].concat(cfg.series.map(s => s.name)), xs.filter((_, i) => i % step === 0).map(x => [cfg.x.fmt ? cfg.x.fmt(x) : x].concat(cfg.series.map(s => { const p = s.pts.find(q => q[0] === x); return p && p[1] != null ? fmt(p[1], cfg.y.dec ?? 1) : '–'; }))));
+    }
+  }
+
+  // ---------- horizontal bar with whiskers ----------
+  function barChart(id, items, max) {
+    const host = document.getElementById(id);
+    const render = () => {
+      host.textContent = '';
+      const W = Math.max(300, host.clientWidth), narrow = W < 560;
+      const lw = narrow ? 0 : 260, rowH = narrow ? 44 : 28, H = items.length * rowH + 30;
+      const svg = S('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Insertion loss by component' }, host);
+      const x0 = lw + 8, pw = W - x0 - 48; const X = v => x0 + v / max * pw;
+      niceTicks(0, max, 6).forEach(v => { S('line', { x1: X(v), x2: X(v), y1: 0, y2: H - 22, stroke: css('--grid') }, svg); S('text', { x: X(v), y: H - 6, 'text-anchor': 'middle', 'font-size': 11, fill: css('--muted') }, svg).textContent = v.toFixed(2); });
+      const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; host.appendChild(tip);
+      items.forEach((it, i) => {
+        const yc = i * rowH + (narrow ? 30 : rowH / 2);
+        S('text', { x: narrow ? x0 : lw, y: narrow ? yc - 13 : yc + 4, 'text-anchor': narrow ? 'start' : 'end', 'font-size': 12, fill: css('--ink-2') }, svg).textContent = it.name;
+        const bh = 12; const r = S('path', { d: `M${X(0)} ${yc - bh / 2}H${X(it.typ) - 4}a4 4 0 0 1 4 4v${bh - 8}a4 4 0 0 1 -4 4H${X(0)}Z`, fill: css(it.c || '--s1'), class: 'hov', tabindex: 0 }, svg);
+        S('line', { x1: X(it.best), x2: X(it.worst), y1: yc, y2: yc, stroke: css('--ink-2'), 'stroke-width': 1 }, svg);
+        [it.best, it.worst].forEach(v => S('line', { x1: X(v), x2: X(v), y1: yc - 5, y2: yc + 5, stroke: css('--ink-2'), 'stroke-width': 1 }, svg));
+        S('text', { x: X(it.worst) + 6, y: yc + 4, 'font-size': 11, fill: css('--ink'), 'font-variant-numeric': 'tabular-nums' }, svg).textContent = it.typ.toFixed(2);
+        const sh = () => { tip.textContent = ''; const a = document.createElement('div'); a.className = 'tx'; a.textContent = it.name; const b = document.createElement('div'); b.textContent = `typical ${it.typ.toFixed(2)} dB · range ${it.best.toFixed(2)}–${it.worst.toFixed(2)} dB`; tip.append(a, b); tip.hidden = false; tip.style.left = Math.min(W - 230, X(it.typ)) + 'px'; tip.style.top = (yc + 10) + 'px'; r.setAttribute('opacity', 0.75); };
+        const hd = () => { tip.hidden = true; r.setAttribute('opacity', 1); };
+        r.addEventListener('pointerenter', sh); r.addEventListener('pointerleave', hd); r.addEventListener('focus', sh); r.addEventListener('blur', hd);
+      });
+    };
+    charts.push(render); render();
+    addTable(host, ['Component', 'Best (dB)', 'Typical (dB)', 'Worst (dB)'], items.map(i => [i.name, i.best.toFixed(2), i.typ.toFixed(2), i.worst.toFixed(2)]));
+  }
+
+  // ---------- heatmap ----------
+  const BINS = [[0, '--q100'], [15, '--q200'], [30, '--q300'], [45, '--q400'], [60, '--q500'], [75, '--q600'], [90, '--q700']];
+  const binOf = v => { let c = BINS[0][1]; BINS.forEach(b => { if (v >= b[0]) c = b[1]; }); return c; };
+  function heatmap(id, P) {
+    const host = document.getElementById(id); const sw = DATA.sweep;
+    const val = (D, R) => { const r = sw.rows.find(x => x.D === D && x.R === R && x.P_source === P); return r ? 100 * r.f_band : 0; };
+    const render = () => {
+      host.textContent = '';
+      const W = Math.max(300, host.clientWidth), m = { l: 46, t: 6, r: 6, b: 40 };
+      const nC = sw.ranges.length, nR = sw.dishes.length, cw = (W - m.l - m.r) / nC, ch = Math.max(16, Math.min(24, cw * 0.55));
+      const H = m.t + nR * ch + m.b; const svg = S('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': `In-band share heatmap, ${P} W` }, host);
+      const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; host.appendChild(tip);
+      const dishes = [...sw.dishes].reverse();
+      sw.ranges.forEach((R, ci) => {
+        let best = null; sw.dishes.forEach(D => { const v = val(D, R); if (!best || v > best.v + 1e-9) best = { D, v }; });
+        dishes.forEach((D, ri) => {
+          const v = val(D, R), x = m.l + ci * cw, y = m.t + ri * ch;
+          const rc = S('rect', { x: x + 1, y: y + 1, width: cw - 2, height: ch - 2, rx: 2, fill: css(binOf(v)), tabindex: 0 }, svg);
+          if (best && best.D === D) {
+            S('rect', { x: x + 1, y: y + 1, width: cw - 2, height: ch - 2, rx: 2, fill: 'none', stroke: css('--ink'), 'stroke-width': 2 }, svg);
+            const light = ['--q100', '--q200', '--q300'].includes(binOf(v));
+            const darkMode = css('--bg').toLowerCase() === '#0e1214';
+            const ink = (light !== darkMode) ? '#0b0b0b' : '#ffffff';
+            if (cw > 30) S('text', { x: x + cw / 2, y: y + ch / 2 + 4, 'text-anchor': 'middle', 'font-size': 10.5, 'font-weight': 600, fill: ink, 'pointer-events': 'none' }, svg).textContent = Math.round(v);
+          }
+          const sh = () => { const r = sw.rows.find(z => z.D === D && z.R === R && z.P_source === P); tip.textContent = '';
+            const a = document.createElement('div'); a.className = 'tx'; a.textContent = `D ${D.toFixed(1)} m · ${R} m · ${P} W`; tip.appendChild(a);
+            [['in band', Math.round(v) + '%'], ['on rectenna', fmt(r.p_rect, 1) + ' W'], ['source set to', fmt(r.p_source_needed, 0) + ' W'], ['min / max', fmt(r.s_min, 0) + ' / ' + fmt(r.s_max, 0) + ' W/m²'], ['sub / horn shift', r.dz_sub_mm + ' / ' + r.dz_feed_mm + ' mm']].forEach(([k, t]) => {
+              const row = document.createElement('div'); row.className = 'row'; const sp = document.createElement('i'); const b = document.createElement('b'); b.textContent = t; const n = document.createElement('span'); n.textContent = k; row.append(sp, b, n); tip.appendChild(row); });
+            tip.hidden = false; tip.style.left = Math.min(W - 200, x + cw) + 'px'; tip.style.top = Math.max(0, y - 20) + 'px'; rc.setAttribute('opacity', 0.8); };
+          const hd = () => { tip.hidden = true; rc.setAttribute('opacity', 1); };
+          rc.addEventListener('pointerenter', sh); rc.addEventListener('pointerleave', hd); rc.addEventListener('focus', sh); rc.addEventListener('blur', hd);
+        });
+        S('text', { x: m.l + ci * cw + cw / 2, y: m.t + nR * ch + 16, 'text-anchor': 'middle', 'font-size': 11, fill: css('--muted') }, svg).textContent = R;
+      });
+      dishes.forEach((D, ri) => S('text', { x: m.l - 6, y: m.t + ri * ch + ch / 2 + 4, 'text-anchor': 'end', 'font-size': 11, fill: css('--muted') }, svg).textContent = D.toFixed(1));
+      S('text', { x: m.l + (W - m.l - m.r) / 2, y: H - 6, 'text-anchor': 'middle', 'font-size': 11.5, fill: css('--ink-2') }, svg).textContent = 'Range (m)  ·  rows: dish diameter D (m)';
+    };
+    charts.push(render); render();
+    addTable(host, ['D (m)'].concat(sw.ranges.map(r => r + ' m')), sw.dishes.map(D => [D.toFixed(1)].concat(sw.ranges.map(R => Math.round(val(D, R)) + '%'))));
+  }
+
+  // ================= build =================
+  const lb = DATA.line_budget;
+  barChart('c-loss', lb.items.map(i => ({ name: i.name.replace(' (1.5 m, aluminium)', ', 1.5 m').replace(' (source protection)', '').replace(' (septum / iris, inline)', ', inline').replace(' (cumulative VSWR ~1.25)', ', VSWR 1.25').replace(' (approx. 8 joints)', ', 8 joints').replace(' (AR 1-3 dB at rectenna)', ', AR 1–3 dB'), best: i.best, typ: i.typ, worst: i.worst })), 0.4);
+
+  const hp = DATA.horn_pattern;
+  const hpS = [['E-plane', '--s1', hp.E], ['H-plane', '--s2', hp.H], ['CP co-polar', '--s3', hp.co], ['CP cross-polar', '--s5', hp.cross]].map(([n, c, v]) => ({ name: n, c, pts: hp.theta.map((t, i) => [t, Math.max(v[i], -45)]) }));
+  legend('l-horn', hpS.map(s => ({ name: s.name, c: s.c })));
+  lineChart('c-horn', { series: hpS, x: { min: 0, max: 90, label: 'Angle from horn axis (°)', ticks: [0, 15, 30, 45, 60, 75, 90] }, y: { min: -45, max: 0, label: 'dB', unit: ' dB', ticks: [-40, -30, -20, -10, 0] }, vlines: [{ x: 32, label: 'sub rim 32°', dash: true }], hlines: [{ y: -18, label: '−18 dB taper' }] });
+
+  const hsz = DATA.horn_size_vs_theta0;
+  const hsS = [['12 dB taper', '--s1', hsz['12']], ['15 dB taper', '--s2', hsz['15']], ['18 dB taper', '--s3', hsz['18']]].map(([n, c, v]) => ({ name: n, c, pts: v, dots: true }));
+  legend('l-hornsize', hsS.map(s => ({ name: s.name, c: s.c })));
+  lineChart('c-hornsize', { series: hsS, x: { min: 20, max: 40, label: 'Feed half-angle to subreflector rim θ0 (°)', tipLabel: 'θ0' }, y: { min: 80, max: 200, label: 'mm', unit: ' mm', dec: 0 }, vlines: [{ x: 32, label: 'chosen', dash: true }] });
+
+  const ev = DATA.eff_vs_D;
+  const evS = [{ name: 'Ring-focus Gregorian', c: '--s1', pts: ev.ringfocus, dots: true }, { name: 'Classical Cassegrain', c: '--s2', pts: ev.classical.map(p => [p[0], p[1]]), dots: true }];
+  legend('l-eff', evS.map(s => ({ name: s.name, c: s.c })));
+  lineChart('c-eff', { series: evS, x: { min: 0.4, max: 1.7, label: 'Main dish diameter D (m)', ticks: [0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6], fmt: v => v.toFixed(1) }, y: { min: -4.5, max: -1, label: 'dB', unit: ' dB', dec: 2 } });
+
+  const tp = DATA.eff_vs_taper_D08;
+  const tpS = [{ name: 'Illumination only', c: '--s3', pts: tp.map(r => [r[0], r[1]]), dots: true }, { name: 'Incl. diffraction', c: '--s1', pts: tp.map(r => [r[0], r[2]]), dots: true }];
+  legend('l-taper', tpS.map(s => ({ name: s.name, c: s.c })));
+  lineChart('c-taper', { series: tpS, x: { min: 10, max: 22, label: 'Feed edge taper at subreflector rim (dB)', tipLabel: 'Taper' }, y: { min: -2.4, max: -0.9, label: 'dB', unit: ' dB', dec: 2 }, vlines: [{ x: 18, label: 'chosen', dash: true }] });
+
+  const sw = DATA.sweep;
+  const PK_D = [[0.6, '--s1'], [0.8, '--s2'], [1.0, '--s3'], [1.2, '--s4'], [1.5, '--s5']];
+  [100, 200].forEach(P => {
+    const ss = PK_D.map(([D, c]) => ({ name: `D ${D.toFixed(1)} m`, c, dots: true, pts: sw.ranges.map(R => [R, sw.rows.find(r => r.D === D && r.R === R && r.P_source === P).peak_full_power]) }));
+    legend('l-peak' + P, ss.map(s => ({ name: s.name, c: s.c })).concat([{ name: '25–35 W/m² target', c: '--band-edge', swatch: true }]));
+    lineChart('c-peak' + P, { series: ss, x: { min: 5, max: 25, label: 'Range (m)', ticks: [5, 10, 15, 20, 25] }, y: { min: 5, max: 3000, log: true, label: 'W/m²', unit: ' W/m²', dec: 0, ticks: [10, 30, 100, 300, 1000, 3000] }, bands: [{ y0: 25, y1: 35 }] });
+  });
+
+  heatmap('h-100', 100); heatmap('h-200', 200);
+  const binLabels = ['0–15%', '15–30%', '30–45%', '45–60%', '60–75%', '75–90%', '≥ 90%'];
+  document.querySelectorAll('.l-heat').forEach((el, k) => { el.id = 'l-heat' + k; legend(el.id, BINS.map((b, i) => ({ name: binLabels[i], c: b[1], swatch: true }))); });
+
+  const md = DATA.min_dish;
+  const mdS = [['200 W, ≥ 75% in band', '--s1', md['200_75']], ['200 W, ≥ 50% in band', '--s3', md['200_50']], ['100 W, ≥ 40% in band', '--s2', md['100_40']]].map(([n, c, v]) => ({ name: n, c, pts: v, dots: true }));
+  legend('l-mind', mdS.map(s => ({ name: s.name, c: s.c })));
+  lineChart('c-mind', { series: mdS, x: { min: 5, max: 25, label: 'Range (m)', ticks: [5, 7.5, 10, 12.5, 15, 17.5, 20, 22.5, 25] }, y: { min: 0.3, max: 1.7, label: 'm', unit: ' m', dec: 1, ticks: [0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6], fmt: v => v.toFixed(1) } });
+
+  const dz = DATA.designs;
+  const opsOf = (n, P) => dz[n].ops.filter(o => o.P_source === P);
+  const cand = [['0.9 m, 200 W', '--s1', opsOf('B2_D900', 200)], ['0.8 m, 200 W', '--s3', opsOf('B_D800', 200)], ['1.2 m, 100 W', '--s2', opsOf('A_D1200', 100)]].map(([n, c, o]) => ({ name: n, c, dots: true, pts: o.map(x => [x.R, x.inband_pct]) }));
+  legend('l-cand', cand.map(s => ({ name: s.name, c: s.c })));
+  lineChart('c-cand', { series: cand, x: { min: 5, max: 25, label: 'Range (m)', ticks: [5, 10, 15, 20, 25] }, y: { min: 0, max: 100, label: '%', unit: '%', dec: 0 } });
+
+  const o9 = opsOf('B2_D900', 200);
+  const opS = [{ name: 'Source power set', c: '--s1', dots: true, pts: o9.map(o => [o.R, o.source_W]) }, { name: 'Power on 1 m² rectenna', c: '--s3', dots: true, pts: o9.map(o => [o.R, o.rectenna_W]) }];
+  legend('l-oppow', opS.map(s => ({ name: s.name, c: s.c })));
+  lineChart('c-oppow', { series: opS, x: { min: 5, max: 25, label: 'Range (m)', ticks: [5, 10, 15, 20, 25] }, y: { min: 0, max: 210, label: 'W', unit: ' W', dec: 0, ticks: [0, 50, 100, 150, 200] } });
+
+  const fcS = [{ name: 'Subreflector shift', c: '--s1', dots: true, pts: o9.map(o => [o.R, o.dz_sub_mm]) }, { name: 'Horn shift', c: '--s2', dots: true, pts: o9.map(o => [o.R, o.dz_feed_mm]) }];
+  legend('l-focus', fcS.map(s => ({ name: s.name, c: s.c })));
+  lineChart('c-focus', { series: fcS, x: { min: 5, max: 25, label: 'Range (m)', ticks: [5, 10, 15, 20, 25] }, y: { min: -80, max: 20, label: 'mm', unit: ' mm', dec: 0, ticks: [-80, -60, -40, -20, 0, 20] } });
+
+  const pr = dz['B2_D900'].profiles;
+  const prS = [['5', '--s1'], ['10', '--s2'], ['15', '--s3'], ['20', '--s4'], ['25', '--s5']].map(([R, c]) => ({ name: R + ' m', c, pts: pr[R] }));
+  legend('l-prof', prS.map(s => ({ name: s.name, c: s.c })).concat([{ name: '25–35 W/m² target', c: '--band-edge', swatch: true }]));
+  lineChart('c-prof', { series: prS, x: { min: 0, max: 1.5, label: 'Distance from beam axis (m)', fmt: v => (+v).toFixed(2), ticks: [0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5] }, y: { min: 0, max: 70, label: 'W/m²', unit: ' W/m²', dec: 1 }, bands: [{ y0: 25, y1: 35 }], vlines: [{ x: 0.5, dash: true }, { x: 0.707, dash: true }] });
+
+  // architecture comparison
+  const AR = DATA.arch; const AC = { ade: '--s1', cass: '--s2', adc: '--s3', offset: '--s4', offset1: '--s5', shaped: '--s6' };
+  const lab = g => AR.label[g];
+  const ilS = AR.order.map(g => ({ name: lab(g) + ' (' + (g === 'shaped' ? AR.illum_D09[g].param + ' dB edge' : AR.illum_D09[g].param + ' dB feed') + ')', c: AC[g], pts: AR.illum_D09[g].pts }));
+  legend('l-illum', ilS.map(s => ({ name: s.name, c: s.c })));
+  lineChart('c-illum', { series: ilS, x: { min: 0, max: 0.45, label: 'Aperture radius r (m)', fmt: v => (+v).toFixed(2), ticks: [0, 0.1, 0.2, 0.3, 0.4] }, y: { min: -25, max: 0, label: 'dB', unit: ' dB', dec: 1, ticks: [-25, -20, -15, -10, -5, 0] } });
+  const arS = AR.order.map(g => ({ name: lab(g), c: AC[g], dots: true, pts: AR.vs_range_D09[g].pts }));
+  legend('l-archR', arS.map(s => ({ name: s.name, c: s.c })));
+  lineChart('c-archR', { series: arS, x: { min: 5, max: 25, label: 'Range (m)', ticks: [5, 10, 15, 20, 25] }, y: { min: 0, max: 100, label: '%', unit: '%', dec: 0 } });
+  [['200', 'c-archD', 'l-archD'], ['100', 'c-archD1', 'l-archD1']].forEach(([P, cid, lid]) => {
+    const ds = AR.order.map(g => ({ name: lab(g), c: AC[g], dots: true, pts: AR.mean_vs_D[P][g] }));
+    legend(lid, ds.map(s => ({ name: s.name, c: s.c })));
+    lineChart(cid, { series: ds, x: { min: 0.55, max: 1.25, label: 'Dish diameter D (m)', ticks: [0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2], fmt: v => (+v).toFixed(1) }, y: { min: 0, max: 100, label: '%', unit: '%', dec: 0 } });
+  });
+  const fo = document.getElementById('facts-off');
+  AR.offset_geometry.filter(o => o.D < 1.0).forEach(o => { const dl = document.createElement('dl'); const h = document.createElement('h3'); h.textContent = 'Offset reflector, D = ' + o.D.toFixed(1) + ' m (preliminary)'; dl.appendChild(h);
+    [['Focal length f', (1000 * o.f).toFixed(0) + ' mm'], ['Centre offset H', (1000 * o.H).toFixed(0) + ' mm'], ['Lower-rim clearance', (1000 * o.clearance).toFixed(0) + ' mm'], ['Rim cone axis ψ0', o.psi0_deg.toFixed(1) + '°'], ['Feed half-angle ψe', o.psi_e_deg.toFixed(0) + '°'], ['Feed tilt ψf', o.feed_tilt_psif_deg.toFixed(1) + '°'], ['CP squint (at 25 m)', o.squint_deg.toFixed(2) + '° (' + o.squint_at_25m_cm.toFixed(0) + ' cm)'], ['Rim ellipse', (1000 * o.rim_major_axis).toFixed(0) + ' × ' + (1000 * o.rim_minor_axis).toFixed(0) + ' mm']].forEach(([k, v]) => { const dt = document.createElement('dt'); dt.textContent = k; const dd = document.createElement('dd'); dd.textContent = v; dl.append(dt, dd); });
+    fo.appendChild(dl); });
+
+  // offset design
+  const OF = DATA.offset, o8 = OF.designs.offset_D800, o12 = OF.designs.offset_D1200;
+  const rfB2 = opsOf('B2_D900', 200), rfA = opsOf('A_D1200', 100);
+  const GR = DATA.greg;
+  const ofS = [{ name: 'Offset 0.8 m, 200 W', c: '--s5', dots: true, pts: o8.ops.map(r => [r.range_m, r.inband_pct]) },
+    { name: 'Offset Gregorian 0.85 m, 200 W', c: '--s6', dots: true, pts: GR.ops.map(r => [r.range_m, r.inband_pct]) },
+    { name: 'Classical Cassegrain 1.0 m, 200 W', c: '--s3', dots: true, pts: DATA.cass.ops.map(r => [r.range_m, r.inband_pct]) },
+    { name: 'Cassegrain, horn at vertex, 1.0 m, 200 W', c: '--s3', dash: true, dots: true, pts: DATA.cassv.ops.map(r => [r.range_m, r.inband_pct]) },
+    { name: 'Offset 1.2 m, 100 W', c: '--s4', dots: true, pts: o12.ops.map(r => [r.range_m, r.inband_pct]) },
+    { name: 'Ring focus 0.9 m, 200 W', c: '--s1', dots: true, pts: rfB2.map(o => [o.R, o.inband_pct]) },
+    { name: 'Ring focus 1.2 m, 100 W', c: '--s2', dots: true, pts: rfA.map(o => [o.R, o.inband_pct]) }];
+  legend('l-off', ofS.map(s => ({ name: s.name, c: s.c, dash: s.dash })));
+  lineChart('c-off', { series: ofS, x: { min: 5, max: 25, label: 'Range (m)', ticks: [5, 10, 15, 20, 25] }, y: { min: 0, max: 100, label: '%', unit: '%', dec: 1 } });
+  const slS = [{ name: 'Offset 0.8 m', c: '--s5', dots: true, pts: o8.ops.map(r => [r.range_m, r.feed_slide_mm]) }, { name: 'Offset 1.2 m', c: '--s4', dots: true, pts: o12.ops.map(r => [r.range_m, r.feed_slide_mm]) }];
+  legend('l-slide', slS.map(s => ({ name: s.name, c: s.c })));
+  lineChart('c-slide', { series: slS, x: { min: 5, max: 25, label: 'Range (m)', ticks: [5, 10, 15, 20, 25] }, y: { min: -60, max: 200, label: 'mm', unit: ' mm', dec: 0, ticks: [-50, 0, 50, 100, 150, 200] }, hlines: [{ y: o8.geometry.max_slide_towards_dish_mm, label: 'travel limit, 0.8 m' }] });
+  // density maps: three states
+  const MS = [['below 25 W/m²', '--q200'], ['25–35 W/m² (in band)', '--s3'], ['above 35 W/m²', '--s2']];
+  legend('l-maps', MS.map(([n, c]) => ({ name: n, c, swatch: true })));
+  const mapSet = (hostId, mp, ops, setting) => { const mh = document.getElementById(hostId);
+  const drawMaps = () => { mh.textContent = '';
+    ['5', '10', '15', '20', '25'].forEach(R => { const m = mp.maps[R]; if (!m) return; const fig = document.createElement('figure');
+      const n = m.length, W = 170, c = W / n; const svg = S('svg', { viewBox: `0 0 ${W} ${W}`, role: 'img', 'aria-label': `Density map at ${R} m` }, fig);
+      for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { const v = m[i][j]; const col = v < 25 ? MS[0][1] : v <= 35 ? MS[1][1] : MS[2][1];
+        S('rect', { x: i * c, y: (n - 1 - j) * c, width: c + 0.3, height: c + 0.3, fill: css(col), opacity: v < 25 ? Math.max(0.15, Math.min(1, v / 25)) : 1 }, svg); }
+      const sq = (0.5 / 2) * W * 2 / 2; S('rect', { x: W / 2 - W / 4, y: W / 2 - W / 4, width: W / 2, height: W / 2, fill: 'none', stroke: css('--ink'), 'stroke-width': 1.5 }, svg);
+      const op = ops.find(r => String(r.range_m) === R); const cap = document.createElement('figcaption');
+      cap.textContent = `${R} m · ${op.inband_pct}% in band · ${op.rectenna_W} W · ${setting(op)}`; fig.appendChild(cap); mh.appendChild(fig); }); };
+  drawMaps(); charts.push(drawMaps); return mh; };
+  const mh1 = mapSet('m-maps', OF.maps.offset_D800, o8.ops, op => `slide ${op.feed_slide_mm > 0 ? '+' : ''}${op.feed_slide_mm} mm`);
+  addTable(mh1, ['Range (m)', 'Slide (mm)', 'Source (W)', 'In band (%)', 'On rectenna (W)', 'Min W/m²', 'Max W/m²'], o8.ops.map(r => [r.range_m, r.feed_slide_mm, r.source_W, r.inband_pct, r.rectenna_W, r.s_min, r.s_max]));
+  legend('l-maps2', MS.map(([n, c]) => ({ name: n, c, swatch: true })));
+  const mh2 = mapSet('m-maps2', GR.maps, GR.ops, op => `sub ${op.sub_dx_mm}/${op.sub_dz_mm} mm`);
+  addTable(mh2, ['Range (m)', 'Sub dx (mm)', 'Sub dz (mm)', 'Source (W)', 'In band (%)', 'On rectenna (W)', 'Min W/m²', 'Max W/m²'], GR.ops.map(r => [r.range_m, r.sub_dx_mm, r.sub_dz_mm, r.source_W, r.inband_pct, r.rectenna_W, r.s_min, r.s_max]));
+  const fo2 = document.getElementById('facts-o');
+  { const gg = GR.geometry; const dl = document.createElement('dl'); const h = document.createElement('h3'); h.textContent = 'Offset Gregorian G85, D = 0.85 m (200 W)'; dl.appendChild(h);
+    [['Main f / H / clearance', gg.main.f_mm.toFixed(1) + ' / ' + gg.main.H_mm.toFixed(0) + ' / ' + gg.main.lower_rim_clearance_mm.toFixed(0) + ' mm'], ['Sub ellipsoid 2a / e', (2 * gg.sub.a_mm).toFixed(1) + ' mm / ' + gg.sub.eccentricity.toFixed(4)], ['Sub axis tilt β / feed tilt α', gg.sub.axis_tilt_beta_deg.toFixed(2) + '° / ' + gg.feed.alpha_mizugutch_deg.toFixed(2) + '°'], ['Sub rim', gg.sub.rim_major_mm.toFixed(0) + ' × ' + gg.sub.rim_minor_mm.toFixed(0) + ' mm (6.0λ)'], ['Feed half-angle θe', gg.feed.theta_e_deg.toFixed(2) + '° (circular)'], ['Mizugutch, Eq. 8-85', gg.checks.eq_8_85_M_tan_beta_2.toFixed(5) + ' = ' + gg.checks.eq_8_85_tan_alpha_2.toFixed(5)], ['Efficiency / gain', gg.performance.aperture_efficiency_pct.toFixed(1) + '% / ' + gg.performance.far_field_gain_dBic.toFixed(1) + ' dBic'], ['Horn output', 'LHCP, no CP squint']].forEach(([k, v]) => { const dt = document.createElement('dt'); dt.textContent = k; const dd = document.createElement('dd'); dd.textContent = v; dl.append(dt, dd); }); fo2.appendChild(dl); }
+  [['Offset dish O8, D = 0.8 m (200 W)', o8.geometry], ['Offset dish O12, D = 1.2 m (100 W)', o12.geometry]].forEach(([t, g]) => { const dl = document.createElement('dl'); const h = document.createElement('h3'); h.textContent = t; dl.appendChild(h);
+    [['Focal length f', g.f_mm.toFixed(1) + ' mm'], ['Aperture offset H / clearance', g.H_mm.toFixed(0) + ' / ' + g.lower_rim_clearance_mm.toFixed(0) + ' mm'], ['Feed axis ψ0', g.psi0_deg.toFixed(2) + '°'], ['Rim ellipse', g.rim_ellipse_mm[0].toFixed(0) + ' × ' + g.rim_ellipse_mm[1].toFixed(0) + ' mm'], ['Rim height low / high', g.rim_z_low_mm.toFixed(1) + ' / ' + g.rim_z_high_mm.toFixed(1) + ' mm'], ['Max horn slide', '+' + g.max_slide_towards_dish_mm.toFixed(0) + ' mm'], ['Efficiency / gain', g.aperture_efficiency_pct.toFixed(1) + '% / ' + g.far_field_gain_dBic.toFixed(1) + ' dBic'], ['CP squint (at 25 m)', g.cp_squint_deg.toFixed(2) + '° (' + g.cp_squint_at_25m_cm.toFixed(0) + ' cm)']].forEach(([k, v]) => { const dt = document.createElement('dt'); dt.textContent = k; const dd = document.createElement('dd'); dd.textContent = v; dl.append(dt, dd); }); fo2.appendChild(dl); });
+
+  // facts
+  const F = DATA.facts; const fh = document.getElementById('facts');
+  F.forEach(card => { const dl = document.createElement('dl'); const h = document.createElement('h3'); h.textContent = card.title; dl.appendChild(h);
+    card.rows.forEach(([k, v]) => { const dt = document.createElement('dt'); dt.textContent = k; const dd = document.createElement('dd'); dd.textContent = v; dl.append(dt, dd); }); fh.appendChild(dl); });
+
+  let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => charts.forEach(f => f()), 120); });
+  const mq = window.matchMedia('(prefers-color-scheme: dark)'); if (mq.addEventListener) mq.addEventListener('change', () => charts.forEach(f => f()));
+  new MutationObserver(() => charts.forEach(f => f())).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+})();
+</script>

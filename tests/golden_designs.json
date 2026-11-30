@@ -1,0 +1,3074 @@
+{
+ "designs/req_oct8/p1_200W_20m": {
+  "required_source_W": 195.7,
+  "eta": 0.605166916709646,
+  "row_keys": [
+   "range_m",
+   "sub_dx_mm",
+   "sub_dz_mm",
+   "clear_of_beams",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max"
+  ],
+  "rows": [
+   {
+    "range_m": 20.0,
+    "sub_dx_mm": 0.0,
+    "sub_dz_mm": 0.0,
+    "clear_of_beams": true,
+    "inband_pct": 97.0,
+    "source_W": 195.7,
+    "rectenna_W": 29.65,
+    "s_min": 23.26,
+    "s_max": 33.84
+   }
+  ]
+ },
+ "designs/compare35_newphysics/offset_cassegrain": {
+  "required_source_W": 73231.6,
+  "eta": 0.7646778497533676,
+  "row_keys": [
+   "range_m",
+   "altitude_m",
+   "ground_offset_m",
+   "height_above_tx_m",
+   "elevation_deg",
+   "incidence_deg",
+   "heading_deg",
+   "surface_factor",
+   "footprint",
+   "panel_footprints",
+   "sub_dx_mm",
+   "sub_dz_mm",
+   "clear_of_beams",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "panels"
+  ],
+  "rows": [
+   {
+    "range_m": 15592.796,
+    "altitude_m": 16764.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 15464.0,
+    "elevation_deg": 82.631,
+    "incidence_deg": 7.369,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99174,
+    "sub_dx_mm": -324.59,
+    "sub_dz_mm": 112.52,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 58359.7,
+    "rectenna_W": 809.21,
+    "s_min": 16.69,
+    "s_max": 39.15
+   },
+   {
+    "range_m": 17105.325,
+    "altitude_m": 18288.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 16988.0,
+    "elevation_deg": 83.285,
+    "incidence_deg": 6.715,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99314,
+    "sub_dx_mm": -162.81,
+    "sub_dz_mm": 60.42,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 55759.5,
+    "rectenna_W": 815.27,
+    "s_min": 14.8,
+    "s_max": 39.73
+   },
+   {
+    "range_m": 18619.725,
+    "altitude_m": 19812.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 18512.0,
+    "elevation_deg": 83.834,
+    "incidence_deg": 6.166,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99421,
+    "sub_dx_mm": -84.01,
+    "sub_dz_mm": 31.77,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 60540.8,
+    "rectenna_W": 790.25,
+    "s_min": 16.13,
+    "s_max": 37.59
+   },
+   {
+    "range_m": 20135.573,
+    "altitude_m": 21336.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 20036.0,
+    "elevation_deg": 84.3,
+    "incidence_deg": 5.7,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99505,
+    "sub_dx_mm": -81.93,
+    "sub_dz_mm": 30.73,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 66473.6,
+    "rectenna_W": 764.09,
+    "s_min": 17.4,
+    "s_max": 35.4
+   },
+   {
+    "range_m": 21652.566,
+    "altitude_m": 22860.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 21560.0,
+    "elevation_deg": 84.7,
+    "incidence_deg": 5.3,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99572,
+    "sub_dx_mm": -81.93,
+    "sub_dz_mm": 30.73,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 73231.6,
+    "rectenna_W": 745.25,
+    "s_min": 18.31,
+    "s_max": 33.8
+   }
+  ]
+ },
+ "designs/compare35_newphysics/cassegrain": {
+  "required_source_W": 78748.8,
+  "eta": 0.6820818171692327,
+  "row_keys": [
+   "range_m",
+   "altitude_m",
+   "ground_offset_m",
+   "height_above_tx_m",
+   "elevation_deg",
+   "incidence_deg",
+   "heading_deg",
+   "surface_factor",
+   "footprint",
+   "panel_footprints",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "dz_sub_mm",
+   "panels"
+  ],
+  "rows": [
+   {
+    "range_m": 15592.796,
+    "altitude_m": 16764.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 15464.0,
+    "elevation_deg": 82.631,
+    "incidence_deg": 7.369,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99174,
+    "inband_pct": 80.0,
+    "source_W": 72791.7,
+    "rectenna_W": 814.09,
+    "s_min": 16.89,
+    "s_max": 39.49,
+    "dz_sub_mm": -10.356
+   },
+   {
+    "range_m": 17105.325,
+    "altitude_m": 18288.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 16988.0,
+    "elevation_deg": 83.285,
+    "incidence_deg": 6.715,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99314,
+    "inband_pct": 80.0,
+    "source_W": 58137.2,
+    "rectenna_W": 805.75,
+    "s_min": 16.62,
+    "s_max": 38.77,
+    "dz_sub_mm": 10.356
+   },
+   {
+    "range_m": 18619.725,
+    "altitude_m": 19812.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 18512.0,
+    "elevation_deg": 83.834,
+    "incidence_deg": 6.166,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99421,
+    "inband_pct": 80.0,
+    "source_W": 64266.9,
+    "rectenna_W": 774.16,
+    "s_min": 17.79,
+    "s_max": 36.15,
+    "dz_sub_mm": 8.284
+   },
+   {
+    "range_m": 20135.573,
+    "altitude_m": 21336.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 20036.0,
+    "elevation_deg": 84.3,
+    "incidence_deg": 5.7,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99505,
+    "inband_pct": 80.0,
+    "source_W": 71139.7,
+    "rectenna_W": 751.33,
+    "s_min": 18.73,
+    "s_max": 34.26,
+    "dz_sub_mm": 8.284
+   },
+   {
+    "range_m": 21652.566,
+    "altitude_m": 22860.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 21560.0,
+    "elevation_deg": 84.7,
+    "incidence_deg": 5.3,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99572,
+    "inband_pct": 80.0,
+    "source_W": 78748.8,
+    "rectenna_W": 734.02,
+    "s_min": 19.5,
+    "s_max": 32.83,
+    "dz_sub_mm": 6.213
+   }
+  ]
+ },
+ "designs/compare35_newphysics/offset_gregorian": {
+  "required_source_W": 80163.2,
+  "eta": 0.6488709737464362,
+  "row_keys": [
+   "range_m",
+   "altitude_m",
+   "ground_offset_m",
+   "height_above_tx_m",
+   "elevation_deg",
+   "incidence_deg",
+   "heading_deg",
+   "surface_factor",
+   "footprint",
+   "panel_footprints",
+   "sub_dx_mm",
+   "sub_dz_mm",
+   "clear_of_beams",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "panels"
+  ],
+  "rows": [
+   {
+    "range_m": 15592.796,
+    "altitude_m": 16764.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 15464.0,
+    "elevation_deg": 82.631,
+    "incidence_deg": 7.369,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99174,
+    "sub_dx_mm": -11.44,
+    "sub_dz_mm": 10.4,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 53398.2,
+    "rectenna_W": 819.89,
+    "s_min": 16.1,
+    "s_max": 39.99
+   },
+   {
+    "range_m": 17105.325,
+    "altitude_m": 18288.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 16988.0,
+    "elevation_deg": 83.285,
+    "incidence_deg": 6.715,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99314,
+    "sub_dx_mm": -18.72,
+    "sub_dz_mm": 16.64,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 58192.6,
+    "rectenna_W": 784.74,
+    "s_min": 16.74,
+    "s_max": 37.08
+   },
+   {
+    "range_m": 18619.725,
+    "altitude_m": 19812.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 18512.0,
+    "elevation_deg": 83.834,
+    "incidence_deg": 6.166,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99421,
+    "sub_dx_mm": -16.64,
+    "sub_dz_mm": 15.6,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 64718.9,
+    "rectenna_W": 757.55,
+    "s_min": 18.02,
+    "s_max": 34.84
+   },
+   {
+    "range_m": 20135.573,
+    "altitude_m": 21336.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 20036.0,
+    "elevation_deg": 84.3,
+    "incidence_deg": 5.7,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99505,
+    "sub_dx_mm": -17.68,
+    "sub_dz_mm": 15.6,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 71982.3,
+    "rectenna_W": 737.67,
+    "s_min": 18.54,
+    "s_max": 33.2
+   },
+   {
+    "range_m": 21652.566,
+    "altitude_m": 22860.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 21560.0,
+    "elevation_deg": 84.7,
+    "incidence_deg": 5.3,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99572,
+    "sub_dx_mm": -15.6,
+    "sub_dz_mm": 14.56,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 80163.2,
+    "rectenna_W": 723.54,
+    "s_min": 19.76,
+    "s_max": 31.98
+   }
+  ]
+ },
+ "designs/phase1_final_1m_5-25m_200W/offset": {
+  "required_source_W": 199.8,
+  "eta": 0.6901854897106592,
+  "row_keys": [
+   "range_m",
+   "horn_slide_mm",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "squint_walk_mm",
+   "inband_if_not_aimed_pct"
+  ],
+  "rows": [
+   {
+    "range_m": 5.0,
+    "horn_slide_mm": 178.878,
+    "inband_pct": 66.0,
+    "source_W": 69.3,
+    "rectenna_W": 27.15,
+    "s_min": 10.28,
+    "s_max": 34.81,
+    "squint_walk_mm": 29.8133,
+    "inband_if_not_aimed_pct": 67.0
+   },
+   {
+    "range_m": 7.5,
+    "horn_slide_mm": 178.878,
+    "inband_pct": 95.5,
+    "source_W": 124.7,
+    "rectenna_W": 30.16,
+    "s_min": 22.3,
+    "s_max": 35.12,
+    "squint_walk_mm": 44.72,
+    "inband_if_not_aimed_pct": 94.8
+   },
+   {
+    "range_m": 10.0,
+    "horn_slide_mm": 178.878,
+    "inband_pct": 100.0,
+    "source_W": 192.3,
+    "rectenna_W": 30.21,
+    "s_min": 25.0,
+    "s_max": 34.75,
+    "squint_walk_mm": 59.6267,
+    "inband_if_not_aimed_pct": 99.5
+   },
+   {
+    "range_m": 12.5,
+    "horn_slide_mm": 152.9892,
+    "inband_pct": 88.0,
+    "source_W": 199.8,
+    "rectenna_W": 29.19,
+    "s_min": 21.77,
+    "s_max": 34.8,
+    "squint_walk_mm": 74.5334,
+    "inband_if_not_aimed_pct": 86.0
+   },
+   {
+    "range_m": 15.0,
+    "horn_slide_mm": 127.1004,
+    "inband_pct": 84.0,
+    "source_W": 193.3,
+    "rectenna_W": 29.24,
+    "s_min": 20.45,
+    "s_max": 35.42,
+    "squint_walk_mm": 89.44,
+    "inband_if_not_aimed_pct": 79.2
+   },
+   {
+    "range_m": 17.5,
+    "horn_slide_mm": 106.3894,
+    "inband_pct": 90.0,
+    "source_W": 195.7,
+    "rectenna_W": 29.4,
+    "s_min": 21.03,
+    "s_max": 34.94,
+    "squint_walk_mm": 104.3467,
+    "inband_if_not_aimed_pct": 84.8
+   },
+   {
+    "range_m": 20.0,
+    "horn_slide_mm": 80.5005,
+    "inband_pct": 95.0,
+    "source_W": 196.7,
+    "rectenna_W": 30.04,
+    "s_min": 22.4,
+    "s_max": 35.01,
+    "squint_walk_mm": 119.2534,
+    "inband_if_not_aimed_pct": 88.5
+   },
+   {
+    "range_m": 22.5,
+    "horn_slide_mm": 44.2562,
+    "inband_pct": 97.5,
+    "source_W": 196.6,
+    "rectenna_W": 30.61,
+    "s_min": 23.89,
+    "s_max": 35.01,
+    "squint_walk_mm": 134.1601,
+    "inband_if_not_aimed_pct": 92.8
+   },
+   {
+    "range_m": 25.0,
+    "horn_slide_mm": -23.0547,
+    "inband_pct": 98.0,
+    "source_W": 199.6,
+    "rectenna_W": 29.66,
+    "s_min": 23.44,
+    "s_max": 33.42,
+    "squint_walk_mm": 149.0667,
+    "inband_if_not_aimed_pct": 90.8
+   }
+  ]
+ },
+ "designs/phase1_final_1m_5-25m_200W/ring_focus": {
+  "required_source_W": 199.7,
+  "eta": 0.5671608313291647,
+  "row_keys": [
+   "range_m",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "dz_sub_mm",
+   "dz_feed_mm"
+  ],
+  "rows": [
+   {
+    "range_m": 5.0,
+    "inband_pct": 80.0,
+    "source_W": 90.7,
+    "rectenna_W": 27.9,
+    "s_min": 5.16,
+    "s_max": 48.95,
+    "dz_sub_mm": 26.9244,
+    "dz_feed_mm": -20.7111
+   },
+   {
+    "range_m": 7.5,
+    "inband_pct": 100.0,
+    "source_W": 155.8,
+    "rectenna_W": 29.91,
+    "s_min": 25.0,
+    "s_max": 33.99,
+    "dz_sub_mm": -6.2133,
+    "dz_feed_mm": 0.0
+   },
+   {
+    "range_m": 10.0,
+    "inband_pct": 87.0,
+    "source_W": 199.2,
+    "rectenna_W": 28.35,
+    "s_min": 6.89,
+    "s_max": 34.21,
+    "dz_sub_mm": -14.4977,
+    "dz_feed_mm": -20.7111
+   },
+   {
+    "range_m": 12.5,
+    "inband_pct": 88.0,
+    "source_W": 153.4,
+    "rectenna_W": 29.34,
+    "s_min": 15.37,
+    "s_max": 34.36,
+    "dz_sub_mm": -6.2133,
+    "dz_feed_mm": -20.7111
+   },
+   {
+    "range_m": 15.0,
+    "inband_pct": 94.0,
+    "source_W": 199.3,
+    "rectenna_W": 26.81,
+    "s_min": 18.93,
+    "s_max": 30.69,
+    "dz_sub_mm": -6.2133,
+    "dz_feed_mm": -62.1332
+   },
+   {
+    "range_m": 17.5,
+    "inband_pct": 72.0,
+    "source_W": 199.7,
+    "rectenna_W": 31.36,
+    "s_min": 22.32,
+    "s_max": 62.11,
+    "dz_sub_mm": -14.4977,
+    "dz_feed_mm": 0.0
+   },
+   {
+    "range_m": 20.0,
+    "inband_pct": 28.0,
+    "source_W": 189.1,
+    "rectenna_W": 28.61,
+    "s_min": 16.5,
+    "s_max": 55.91,
+    "dz_sub_mm": -6.2133,
+    "dz_feed_mm": -41.4221
+   },
+   {
+    "range_m": 22.5,
+    "inband_pct": 27.0,
+    "source_W": 199.7,
+    "rectenna_W": 30.49,
+    "s_min": 14.28,
+    "s_max": 58.28,
+    "dz_sub_mm": -6.2133,
+    "dz_feed_mm": -41.4221
+   },
+   {
+    "range_m": 25.0,
+    "inband_pct": 31.0,
+    "source_W": 198.7,
+    "rectenna_W": 30.52,
+    "s_min": 12.6,
+    "s_max": 55.09,
+    "dz_sub_mm": -6.2133,
+    "dz_feed_mm": -41.4221
+   }
+  ]
+ },
+ "designs/phase1_final_1m_5-25m_200W/cassegrain_vertex": {
+  "required_source_W": 198.6,
+  "eta": 0.5106124691679522,
+  "row_keys": [
+   "range_m",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "dz_sub_mm"
+  ],
+  "rows": [
+   {
+    "range_m": 5.0,
+    "inband_pct": 64.0,
+    "source_W": 99.1,
+    "rectenna_W": 30.14,
+    "s_min": 7.52,
+    "s_max": 87.13,
+    "dz_sub_mm": 14.498
+   },
+   {
+    "range_m": 7.5,
+    "inband_pct": 92.0,
+    "source_W": 162.8,
+    "rectenna_W": 29.96,
+    "s_min": 25.0,
+    "s_max": 66.21,
+    "dz_sub_mm": -6.213
+   },
+   {
+    "range_m": 10.0,
+    "inband_pct": 99.0,
+    "source_W": 195.0,
+    "rectenna_W": 26.86,
+    "s_min": 23.66,
+    "s_max": 29.87,
+    "dz_sub_mm": -14.498
+   },
+   {
+    "range_m": 12.5,
+    "inband_pct": 75.0,
+    "source_W": 137.1,
+    "rectenna_W": 27.44,
+    "s_min": 12.63,
+    "s_max": 34.0,
+    "dz_sub_mm": -6.213
+   },
+   {
+    "range_m": 15.0,
+    "inband_pct": 94.0,
+    "source_W": 184.0,
+    "rectenna_W": 30.47,
+    "s_min": 17.18,
+    "s_max": 33.1,
+    "dz_sub_mm": -10.356
+   },
+   {
+    "range_m": 17.5,
+    "inband_pct": 94.0,
+    "source_W": 195.8,
+    "rectenna_W": 27.61,
+    "s_min": 20.42,
+    "s_max": 34.52,
+    "dz_sub_mm": -12.427
+   },
+   {
+    "range_m": 20.0,
+    "inband_pct": 43.0,
+    "source_W": 198.3,
+    "rectenna_W": 30.19,
+    "s_min": 19.22,
+    "s_max": 50.61,
+    "dz_sub_mm": -10.356
+   },
+   {
+    "range_m": 22.5,
+    "inband_pct": 34.0,
+    "source_W": 198.6,
+    "rectenna_W": 29.92,
+    "s_min": 16.57,
+    "s_max": 51.77,
+    "dz_sub_mm": -10.356
+   },
+   {
+    "range_m": 25.0,
+    "inband_pct": 34.0,
+    "source_W": 195.6,
+    "rectenna_W": 25.63,
+    "s_min": 14.35,
+    "s_max": 41.57,
+    "dz_sub_mm": -12.427
+   }
+  ]
+ },
+ "designs/v4_phase1_1m_5-25m_200W/cassegrain_shaped": {
+  "required_source_W": 199.5,
+  "eta": 0.6300754756820085,
+  "row_keys": [
+   "range_m",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "dz_sub_mm"
+  ],
+  "rows": [
+   {
+    "range_m": 5.0,
+    "inband_pct": 80.0,
+    "source_W": 68.8,
+    "rectenna_W": 28.25,
+    "s_min": 3.51,
+    "s_max": 42.73,
+    "dz_sub_mm": 33.138
+   },
+   {
+    "range_m": 7.5,
+    "inband_pct": 100.0,
+    "source_W": 108.6,
+    "rectenna_W": 29.32,
+    "s_min": 25.0,
+    "s_max": 33.61,
+    "dz_sub_mm": 2.071
+   },
+   {
+    "range_m": 10.0,
+    "inband_pct": 100.0,
+    "source_W": 174.1,
+    "rectenna_W": 28.67,
+    "s_min": 25.0,
+    "s_max": 31.48,
+    "dz_sub_mm": -16.569
+   },
+   {
+    "range_m": 12.5,
+    "inband_pct": 79.0,
+    "source_W": 118.6,
+    "rectenna_W": 28.48,
+    "s_min": 13.39,
+    "s_max": 34.4,
+    "dz_sub_mm": -6.213
+   },
+   {
+    "range_m": 15.0,
+    "inband_pct": 95.0,
+    "source_W": 173.7,
+    "rectenna_W": 30.93,
+    "s_min": 19.39,
+    "s_max": 34.54,
+    "dz_sub_mm": -14.498
+   },
+   {
+    "range_m": 17.5,
+    "inband_pct": 99.0,
+    "source_W": 190.6,
+    "rectenna_W": 29.22,
+    "s_min": 22.96,
+    "s_max": 32.15,
+    "dz_sub_mm": -16.569
+   },
+   {
+    "range_m": 20.0,
+    "inband_pct": 88.0,
+    "source_W": 199.5,
+    "rectenna_W": 26.12,
+    "s_min": 22.67,
+    "s_max": 32.13,
+    "dz_sub_mm": -18.64
+   },
+   {
+    "range_m": 22.5,
+    "inband_pct": 45.0,
+    "source_W": 198.9,
+    "rectenna_W": 31.75,
+    "s_min": 19.79,
+    "s_max": 52.54,
+    "dz_sub_mm": -14.498
+   },
+   {
+    "range_m": 25.0,
+    "inband_pct": 39.0,
+    "source_W": 187.6,
+    "rectenna_W": 26.34,
+    "s_min": 16.22,
+    "s_max": 41.26,
+    "dz_sub_mm": -16.569
+   }
+  ]
+ },
+ "designs/v4_phase2_1x5m_160m_ground/offset_fanbeam": {
+  "required_source_W": 747.0,
+  "eta": 0.7642606354766354,
+  "row_keys": [
+   "range_m",
+   "feed_slide_mm",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "squint_walk_mm",
+   "inband_if_not_aimed_pct"
+  ],
+  "rows": [
+   {
+    "range_m": 160.0,
+    "feed_slide_mm": -193.9503,
+    "inband_pct": 90.1,
+    "source_W": 747.0,
+    "rectenna_W": 143.72,
+    "s_min": 21.1,
+    "s_max": 33.25,
+    "squint_walk_mm": 61.5031,
+    "inband_if_not_aimed_pct": 88.9
+   }
+  ]
+ },
+ "designs/compare35_newphysics/ring_focus": {
+  "required_source_W": 222911.3,
+  "eta": 0.6166966638588377,
+  "row_keys": [
+   "range_m",
+   "altitude_m",
+   "ground_offset_m",
+   "height_above_tx_m",
+   "elevation_deg",
+   "incidence_deg",
+   "heading_deg",
+   "surface_factor",
+   "footprint",
+   "panel_footprints",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "dz_sub_mm",
+   "dz_feed_mm",
+   "panels"
+  ],
+  "rows": [
+   {
+    "range_m": 15592.796,
+    "altitude_m": 16764.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 15464.0,
+    "elevation_deg": 82.631,
+    "incidence_deg": 7.369,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99174,
+    "inband_pct": 80.0,
+    "source_W": 222911.3,
+    "rectenna_W": 808.42,
+    "s_min": 18.97,
+    "s_max": 39.12,
+    "dz_sub_mm": -31.0666,
+    "dz_feed_mm": 0.0
+   },
+   {
+    "range_m": 17105.325,
+    "altitude_m": 18288.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 16988.0,
+    "elevation_deg": 83.285,
+    "incidence_deg": 6.715,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99314,
+    "inband_pct": 80.0,
+    "source_W": 148827.5,
+    "rectenna_W": 816.46,
+    "s_min": 17.08,
+    "s_max": 39.69,
+    "dz_sub_mm": -22.7822,
+    "dz_feed_mm": 0.0
+   },
+   {
+    "range_m": 18619.725,
+    "altitude_m": 19812.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 18512.0,
+    "elevation_deg": 83.834,
+    "incidence_deg": 6.166,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99421,
+    "inband_pct": 80.0,
+    "source_W": 77119.4,
+    "rectenna_W": 811.7,
+    "s_min": 16.25,
+    "s_max": 39.25,
+    "dz_sub_mm": 10.3555,
+    "dz_feed_mm": 0.0
+   },
+   {
+    "range_m": 20135.573,
+    "altitude_m": 21336.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 20036.0,
+    "elevation_deg": 84.3,
+    "incidence_deg": 5.7,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99505,
+    "inband_pct": 80.0,
+    "source_W": 84364.2,
+    "rectenna_W": 781.11,
+    "s_min": 17.4,
+    "s_max": 36.72,
+    "dz_sub_mm": 10.3555,
+    "dz_feed_mm": 0.0
+   },
+   {
+    "range_m": 21652.566,
+    "altitude_m": 22860.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 21560.0,
+    "elevation_deg": 84.7,
+    "incidence_deg": 5.3,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99572,
+    "inband_pct": 80.0,
+    "source_W": 92586.8,
+    "rectenna_W": 758.22,
+    "s_min": 18.34,
+    "s_max": 34.82,
+    "dz_sub_mm": 10.3555,
+    "dz_feed_mm": 0.0
+   }
+  ]
+ },
+ "designs/v4_phase2_1x5m_160m_ground_reflection_3m_mounts/offset_fanbeam": {
+  "required_source_W": 719.7,
+  "eta": 0.6415664399880139,
+  "row_keys": [
+   "range_m",
+   "feed_slide_mm",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "squint_walk_mm",
+   "inband_if_not_aimed_pct"
+  ],
+  "rows": [
+   {
+    "range_m": 160.0,
+    "feed_slide_mm": -129.2615,
+    "inband_pct": 90.1,
+    "source_W": 719.7,
+    "rectenna_W": 148.25,
+    "s_min": 20.57,
+    "s_max": 34.98,
+    "squint_walk_mm": 50.5318,
+    "inband_if_not_aimed_pct": 90.1
+   }
+  ]
+ },
+ "designs/v4_phase2_1x5m_160m_ground_reflection_3m_mounts/cassegrain": {
+  "required_source_W": 2012.1,
+  "eta": 0.5951620766283744,
+  "row_keys": [
+   "range_m",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "dz_sub_mm"
+  ],
+  "rows": [
+   {
+    "range_m": 160.0,
+    "inband_pct": 87.4,
+    "source_W": 2012.1,
+    "rectenna_W": 149.19,
+    "s_min": 19.42,
+    "s_max": 35.07,
+    "dz_sub_mm": -28.995
+   }
+  ]
+ },
+ "designs/req_oct8/p1_200W_20m refine=False": {
+  "required_source_W": 195.7,
+  "eta": 0.605166916709646,
+  "row_keys": [
+   "range_m",
+   "sub_dx_mm",
+   "sub_dz_mm",
+   "clear_of_beams",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max"
+  ],
+  "rows": [
+   {
+    "range_m": 20.0,
+    "sub_dx_mm": 0.0,
+    "sub_dz_mm": 0.0,
+    "clear_of_beams": true,
+    "inband_pct": 97.0,
+    "source_W": 195.7,
+    "rectenna_W": 29.65,
+    "s_min": 23.26,
+    "s_max": 33.84
+   }
+  ]
+ },
+ "designs/compare35_newphysics/offset_cassegrain refine=False": {
+  "required_source_W": 73231.6,
+  "eta": 0.7646778497533676,
+  "row_keys": [
+   "range_m",
+   "altitude_m",
+   "ground_offset_m",
+   "height_above_tx_m",
+   "elevation_deg",
+   "incidence_deg",
+   "heading_deg",
+   "surface_factor",
+   "footprint",
+   "panel_footprints",
+   "sub_dx_mm",
+   "sub_dz_mm",
+   "clear_of_beams",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "panels"
+  ],
+  "rows": [
+   {
+    "range_m": 15592.796,
+    "altitude_m": 16764.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 15464.0,
+    "elevation_deg": 82.631,
+    "incidence_deg": 7.369,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99174,
+    "sub_dx_mm": -327.71,
+    "sub_dz_mm": 122.92,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 61089.8,
+    "rectenna_W": 808.72,
+    "s_min": 12.3,
+    "s_max": 39.67
+   },
+   {
+    "range_m": 17105.325,
+    "altitude_m": 18288.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 16988.0,
+    "elevation_deg": 83.285,
+    "incidence_deg": 6.715,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99314,
+    "sub_dx_mm": -163.85,
+    "sub_dz_mm": 61.46,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 56131.0,
+    "rectenna_W": 819.02,
+    "s_min": 14.43,
+    "s_max": 39.94
+   },
+   {
+    "range_m": 18619.725,
+    "altitude_m": 19812.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 18512.0,
+    "elevation_deg": 83.834,
+    "incidence_deg": 6.166,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99421,
+    "sub_dx_mm": -81.93,
+    "sub_dz_mm": 30.73,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 60682.5,
+    "rectenna_W": 791.99,
+    "s_min": 16.36,
+    "s_max": 37.67
+   },
+   {
+    "range_m": 20135.573,
+    "altitude_m": 21336.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 20036.0,
+    "elevation_deg": 84.3,
+    "incidence_deg": 5.7,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99505,
+    "sub_dx_mm": -81.93,
+    "sub_dz_mm": 30.73,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 66473.6,
+    "rectenna_W": 764.09,
+    "s_min": 17.4,
+    "s_max": 35.4
+   },
+   {
+    "range_m": 21652.566,
+    "altitude_m": 22860.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 21560.0,
+    "elevation_deg": 84.7,
+    "incidence_deg": 5.3,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99572,
+    "sub_dx_mm": -81.93,
+    "sub_dz_mm": 30.73,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 73231.6,
+    "rectenna_W": 745.25,
+    "s_min": 18.31,
+    "s_max": 33.8
+   }
+  ]
+ },
+ "designs/compare35_newphysics/offset_gregorian refine=False": {
+  "required_source_W": 83706.4,
+  "eta": 0.6488709737464362,
+  "row_keys": [
+   "range_m",
+   "altitude_m",
+   "ground_offset_m",
+   "height_above_tx_m",
+   "elevation_deg",
+   "incidence_deg",
+   "heading_deg",
+   "surface_factor",
+   "footprint",
+   "panel_footprints",
+   "sub_dx_mm",
+   "sub_dz_mm",
+   "clear_of_beams",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "panels"
+  ],
+  "rows": [
+   {
+    "range_m": 15592.796,
+    "altitude_m": 16764.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 15464.0,
+    "elevation_deg": 82.631,
+    "incidence_deg": 7.369,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99174,
+    "sub_dx_mm": 0.0,
+    "sub_dz_mm": -0.0,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 56481.1,
+    "rectenna_W": 815.54,
+    "s_min": 16.43,
+    "s_max": 39.59
+   },
+   {
+    "range_m": 17105.325,
+    "altitude_m": 18288.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 16988.0,
+    "elevation_deg": 83.285,
+    "incidence_deg": 6.715,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99314,
+    "sub_dx_mm": 0.0,
+    "sub_dz_mm": -0.0,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 62032.1,
+    "rectenna_W": 781.03,
+    "s_min": 17.62,
+    "s_max": 36.72
+   },
+   {
+    "range_m": 18619.725,
+    "altitude_m": 19812.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 18512.0,
+    "elevation_deg": 83.834,
+    "incidence_deg": 6.166,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99421,
+    "sub_dx_mm": 0.0,
+    "sub_dz_mm": -0.0,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 68471.4,
+    "rectenna_W": 755.85,
+    "s_min": 18.6,
+    "s_max": 34.63
+   },
+   {
+    "range_m": 20135.573,
+    "altitude_m": 21336.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 20036.0,
+    "elevation_deg": 84.3,
+    "incidence_deg": 5.7,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99505,
+    "sub_dx_mm": 0.0,
+    "sub_dz_mm": -0.0,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 75714.2,
+    "rectenna_W": 736.89,
+    "s_min": 19.41,
+    "s_max": 33.06
+   },
+   {
+    "range_m": 21652.566,
+    "altitude_m": 22860.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 21560.0,
+    "elevation_deg": 84.7,
+    "incidence_deg": 5.3,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99572,
+    "sub_dx_mm": 0.0,
+    "sub_dz_mm": -0.0,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 83706.4,
+    "rectenna_W": 722.26,
+    "s_min": 20.08,
+    "s_max": 31.86
+   }
+  ]
+ },
+ "finalise designs/phase1_final_1m_5-25m_200W/offset": {
+  "design_keys": [
+   "back_radiation",
+   "choice",
+   "dish_diameter_m",
+   "frequency_GHz",
+   "geometry",
+   "granet",
+   "hfss",
+   "horn",
+   "horn_fullwave_check",
+   "loss_budget",
+   "near_field_setup",
+   "operating",
+   "performance",
+   "po_check",
+   "profiles",
+   "rectenna",
+   "schematic",
+   "sizing",
+   "spec",
+   "tau_check",
+   "toolkit",
+   "toolkit_checks",
+   "warnings",
+   "wavelength_mm"
+  ],
+  "row_keys": [
+   "range_m",
+   "horn_slide_mm",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "squint_walk_mm",
+   "inband_if_not_aimed_pct",
+   "nf_x_mm",
+   "nf_y_mm",
+   "nf_z_mm",
+   "horn_W",
+   "beam_collection_pct",
+   "end_to_end_pct",
+   "tau",
+   "eta_max_pct",
+   "tau_floor_source_W"
+  ],
+  "required_source_W": 199.8,
+  "rows": [
+   {
+    "range_m": 5.0,
+    "horn_slide_mm": 178.878,
+    "inband_pct": 66.0,
+    "source_W": 69.3,
+    "rectenna_W": 27.15,
+    "s_min": 10.28,
+    "s_max": 34.81,
+    "squint_walk_mm": 29.8133,
+    "inband_if_not_aimed_pct": 67.0,
+    "nf_x_mm": 599.86,
+    "nf_y_mm": 29.81,
+    "nf_z_mm": 5455.11,
+    "horn_W": 55.8,
+    "beam_collection_pct": 48.64,
+    "end_to_end_pct": 39.18,
+    "tau": 2.7386,
+    "eta_max_pct": 99.945,
+    "tau_floor_source_W": 28.0,
+    "beam": {
+     "gain_ff_dBic": 26.19,
+     "gain_at_range_dBic": 22.92,
+     "s_peak_W_m2": 34.81,
+     "cut_span_m": 1.248,
+     "bw3_x_m": 1.1505,
+     "bw3_x_deg": 13.126,
+     "bw3_y_m": 1.1709,
+     "bw3_y_deg": 13.356,
+     "bw10_x_m": 1.9284,
+     "bw10_x_deg": 21.829,
+     "bw10_y_m": 1.8892,
+     "bw10_y_deg": 21.396
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.157,
+      1.157
+     ],
+     "y": [
+      -1.157,
+      1.157
+     ],
+     "sum": 89442.98,
+     "max": 34.8
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -1.9284,
+      1.9284
+     ],
+     "y": [
+      -1.9284,
+      1.9284
+     ],
+     "sum": 47326.18299999999,
+     "max": 34.814
+    }
+   },
+   {
+    "range_m": 7.5,
+    "horn_slide_mm": 178.878,
+    "inband_pct": 95.5,
+    "source_W": 124.7,
+    "rectenna_W": 30.16,
+    "s_min": 22.3,
+    "s_max": 35.12,
+    "squint_walk_mm": 44.72,
+    "inband_if_not_aimed_pct": 94.8,
+    "nf_x_mm": 599.86,
+    "nf_y_mm": 44.72,
+    "nf_z_mm": 7955.11,
+    "horn_W": 100.4,
+    "beam_collection_pct": 30.03,
+    "end_to_end_pct": 24.19,
+    "tau": 1.8257,
+    "eta_max_pct": 96.432,
+    "tau_floor_source_W": 29.0,
+    "beam": {
+     "gain_ff_dBic": 26.19,
+     "gain_at_range_dBic": 23.93,
+     "s_peak_W_m2": 35.14,
+     "cut_span_m": 1.577,
+     "bw3_x_m": 1.5321,
+     "bw3_x_deg": 11.664,
+     "bw3_y_m": 1.5772,
+     "bw3_y_deg": 12.005,
+     "bw10_x_m": 2.5988,
+     "bw10_x_deg": 19.658,
+     "bw10_y_m": 2.6006,
+     "bw10_y_deg": 19.671
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.5604,
+      1.5604
+     ],
+     "y": [
+      -1.5604,
+      1.5604
+     ],
+     "sum": 88117.09700000001,
+     "max": 35.13
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -2.6006,
+      2.6006
+     ],
+     "y": [
+      -2.6006,
+      2.6006
+     ],
+     "sum": 46787.354999999996,
+     "max": 35.128
+    }
+   },
+   {
+    "range_m": 10.0,
+    "horn_slide_mm": 178.878,
+    "inband_pct": 100.0,
+    "source_W": 192.3,
+    "rectenna_W": 30.21,
+    "s_min": 25.0,
+    "s_max": 34.75,
+    "squint_walk_mm": 59.6267,
+    "inband_if_not_aimed_pct": 99.5,
+    "nf_x_mm": 599.86,
+    "nf_y_mm": 59.63,
+    "nf_z_mm": 10455.11,
+    "horn_W": 154.9,
+    "beam_collection_pct": 19.51,
+    "end_to_end_pct": 15.71,
+    "tau": 1.3693,
+    "eta_max_pct": 84.663,
+    "tau_floor_source_W": 33.0,
+    "beam": {
+     "gain_ff_dBic": 26.19,
+     "gain_at_range_dBic": 24.51,
+     "s_peak_W_m2": 34.78,
+     "cut_span_m": 1.906,
+     "bw3_x_m": 1.9164,
+     "bw3_x_deg": 10.947,
+     "bw3_y_m": 1.9781,
+     "bw3_y_deg": 11.297,
+     "bw10_x_m": 3.2932,
+     "bw10_x_deg": 18.701,
+     "bw10_y_m": 3.2788,
+     "bw10_y_deg": 18.621
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.9759,
+      1.9759
+     ],
+     "y": [
+      -1.9759,
+      1.9759
+     ],
+     "sum": 84665.865,
+     "max": 34.775
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -3.2932,
+      3.2932
+     ],
+     "y": [
+      -3.2932,
+      3.2932
+     ],
+     "sum": 44999.71899999999,
+     "max": 34.751
+    }
+   },
+   {
+    "range_m": 12.5,
+    "horn_slide_mm": 152.9892,
+    "inband_pct": 88.0,
+    "source_W": 199.8,
+    "rectenna_W": 29.19,
+    "s_min": 21.77,
+    "s_max": 34.8,
+    "squint_walk_mm": 74.5334,
+    "inband_if_not_aimed_pct": 86.0,
+    "nf_x_mm": 599.86,
+    "nf_y_mm": 74.53,
+    "nf_z_mm": 12955.11,
+    "horn_W": 160.9,
+    "beam_collection_pct": 18.14,
+    "end_to_end_pct": 14.61,
+    "tau": 1.0954,
+    "eta_max_pct": 69.879,
+    "tau_floor_source_W": 40.0,
+    "beam": {
+     "gain_ff_dBic": 27.83,
+     "gain_at_range_dBic": 26.29,
+     "s_peak_W_m2": 34.84,
+     "cut_span_m": 2.234,
+     "bw3_x_m": 1.8389,
+     "bw3_x_deg": 8.414,
+     "bw3_y_m": 1.8907,
+     "bw3_y_deg": 8.65,
+     "bw10_x_m": 3.4623,
+     "bw10_x_deg": 15.77,
+     "bw10_y_m": 3.3862,
+     "bw10_y_deg": 15.427
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -2.0774,
+      2.0774
+     ],
+     "y": [
+      -2.0774,
+      2.0774
+     ],
+     "sum": 78376.314,
+     "max": 34.824
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -3.4623,
+      3.4623
+     ],
+     "y": [
+      -3.4623,
+      3.4623
+     ],
+     "sum": 42006.076,
+     "max": 34.809
+    }
+   },
+   {
+    "range_m": 15.0,
+    "horn_slide_mm": 127.1004,
+    "inband_pct": 84.0,
+    "source_W": 193.3,
+    "rectenna_W": 29.24,
+    "s_min": 20.45,
+    "s_max": 35.42,
+    "squint_walk_mm": 89.44,
+    "inband_if_not_aimed_pct": 79.2,
+    "nf_x_mm": 599.86,
+    "nf_y_mm": 89.44,
+    "nf_z_mm": 15455.11,
+    "horn_W": 155.7,
+    "beam_collection_pct": 18.78,
+    "end_to_end_pct": 15.13,
+    "tau": 0.9129,
+    "eta_max_pct": 56.539,
+    "tau_floor_source_W": 49.4,
+    "beam": {
+     "gain_ff_dBic": 29.23,
+     "gain_at_range_dBic": 28.09,
+     "s_peak_W_m2": 35.44,
+     "cut_span_m": 2.563,
+     "bw3_x_m": 1.602,
+     "bw3_x_deg": 6.114,
+     "bw3_y_m": 1.6293,
+     "bw3_y_deg": 6.217,
+     "bw10_x_m": 3.4661,
+     "bw10_x_deg": 13.181,
+     "bw10_y_m": 3.4865,
+     "bw10_y_deg": 13.258
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -2.0919,
+      2.0919
+     ],
+     "y": [
+      -2.0919,
+      2.0919
+     ],
+     "sum": 73543.753,
+     "max": 35.448
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -3.4865,
+      3.4865
+     ],
+     "y": [
+      -3.4865,
+      3.4865
+     ],
+     "sum": 39747.058,
+     "max": 35.433
+    }
+   },
+   {
+    "range_m": 17.5,
+    "horn_slide_mm": 106.3894,
+    "inband_pct": 90.0,
+    "source_W": 195.7,
+    "rectenna_W": 29.4,
+    "s_min": 21.03,
+    "s_max": 34.94,
+    "squint_walk_mm": 104.3467,
+    "inband_if_not_aimed_pct": 84.8,
+    "nf_x_mm": 599.86,
+    "nf_y_mm": 104.35,
+    "nf_z_mm": 17955.11,
+    "horn_W": 157.6,
+    "beam_collection_pct": 18.65,
+    "end_to_end_pct": 15.02,
+    "tau": 0.7824,
+    "eta_max_pct": 45.786,
+    "tau_floor_source_W": 61.0,
+    "beam": {
+     "gain_ff_dBic": 30.12,
+     "gain_at_range_dBic": 29.31,
+     "s_peak_W_m2": 34.98,
+     "cut_span_m": 2.892,
+     "bw3_x_m": 1.6343,
+     "bw3_x_deg": 5.347,
+     "bw3_y_m": 1.6471,
+     "bw3_y_deg": 5.389,
+     "bw10_x_m": 3.534,
+     "bw10_x_deg": 11.531,
+     "bw10_y_m": 3.5382,
+     "bw10_y_deg": 11.545
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -2.1229,
+      2.1229
+     ],
+     "y": [
+      -2.1229,
+      2.1229
+     ],
+     "sum": 71412.583,
+     "max": 34.983
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -3.5382,
+      3.5382
+     ],
+     "y": [
+      -3.5382,
+      3.5382
+     ],
+     "sum": 38791.98,
+     "max": 34.985
+    }
+   },
+   {
+    "range_m": 20.0,
+    "horn_slide_mm": 80.5005,
+    "inband_pct": 95.0,
+    "source_W": 196.7,
+    "rectenna_W": 30.04,
+    "s_min": 22.4,
+    "s_max": 35.01,
+    "squint_walk_mm": 119.2534,
+    "inband_if_not_aimed_pct": 88.5,
+    "nf_x_mm": 599.86,
+    "nf_y_mm": 119.25,
+    "nf_z_mm": 20455.11,
+    "horn_W": 158.4,
+    "beam_collection_pct": 18.96,
+    "end_to_end_pct": 15.27,
+    "tau": 0.6846,
+    "eta_max_pct": 37.421,
+    "tau_floor_source_W": 74.7,
+    "beam": {
+     "gain_ff_dBic": 30.97,
+     "gain_at_range_dBic": 30.46,
+     "s_peak_W_m2": 35.02,
+     "cut_span_m": 3.221,
+     "bw3_x_m": 1.7077,
+     "bw3_x_deg": 4.889,
+     "bw3_y_m": 1.7151,
+     "bw3_y_deg": 4.91,
+     "bw10_x_m": 3.4228,
+     "bw10_x_deg": 9.782,
+     "bw10_y_m": 3.3361,
+     "bw10_y_deg": 9.535
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -2.0537,
+      2.0537
+     ],
+     "y": [
+      -2.0537,
+      2.0537
+     ],
+     "sum": 75157.477,
+     "max": 35.024
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -3.4228,
+      3.4228
+     ],
+     "y": [
+      -3.4228,
+      3.4228
+     ],
+     "sum": 41193.935,
+     "max": 35.005
+    }
+   },
+   {
+    "range_m": 22.5,
+    "horn_slide_mm": 44.2562,
+    "inband_pct": 97.5,
+    "source_W": 196.6,
+    "rectenna_W": 30.61,
+    "s_min": 23.89,
+    "s_max": 35.01,
+    "squint_walk_mm": 134.1601,
+    "inband_if_not_aimed_pct": 92.8,
+    "nf_x_mm": 599.86,
+    "nf_y_mm": 134.16,
+    "nf_z_mm": 22955.11,
+    "horn_W": 158.3,
+    "beam_collection_pct": 19.33,
+    "end_to_end_pct": 15.57,
+    "tau": 0.6086,
+    "eta_max_pct": 30.951,
+    "tau_floor_source_W": 90.3,
+    "beam": {
+     "gain_ff_dBic": 31.72,
+     "gain_at_range_dBic": 31.48,
+     "s_peak_W_m2": 35.03,
+     "cut_span_m": 3.549,
+     "bw3_x_m": 1.8006,
+     "bw3_x_deg": 4.583,
+     "bw3_y_m": 1.8062,
+     "bw3_y_deg": 4.597,
+     "bw10_x_m": 3.2646,
+     "bw10_x_deg": 8.299,
+     "bw10_y_m": 3.2338,
+     "bw10_y_deg": 8.221
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.9588,
+      1.9588
+     ],
+     "y": [
+      -1.9588,
+      1.9588
+     ],
+     "sum": 81962.966,
+     "max": 35.03
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -3.2646,
+      3.2646
+     ],
+     "y": [
+      -3.2646,
+      3.2646
+     ],
+     "sum": 44535.86,
+     "max": 35.03
+    }
+   },
+   {
+    "range_m": 25.0,
+    "horn_slide_mm": -23.0547,
+    "inband_pct": 98.0,
+    "source_W": 199.6,
+    "rectenna_W": 29.66,
+    "s_min": 23.44,
+    "s_max": 33.42,
+    "squint_walk_mm": 149.0667,
+    "inband_if_not_aimed_pct": 90.8,
+    "nf_x_mm": 599.86,
+    "nf_y_mm": 149.07,
+    "nf_z_mm": 25455.11,
+    "horn_W": 160.8,
+    "beam_collection_pct": 18.45,
+    "end_to_end_pct": 14.86,
+    "tau": 0.5477,
+    "eta_max_pct": 25.917,
+    "tau_floor_source_W": 107.8,
+    "beam": {
+     "gain_ff_dBic": 32.01,
+     "gain_at_range_dBic": 32.13,
+     "s_peak_W_m2": 33.43,
+     "cut_span_m": 3.878,
+     "bw3_x_m": 1.9042,
+     "bw3_x_deg": 4.362,
+     "bw3_y_m": 1.9089,
+     "bw3_y_deg": 4.373,
+     "bw10_x_m": 3.3096,
+     "bw10_x_deg": 7.574,
+     "bw10_y_m": 3.3002,
+     "bw10_y_deg": 7.553
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.9858,
+      1.9858
+     ],
+     "y": [
+      -1.9858,
+      1.9858
+     ],
+     "sum": 80336.01999999999,
+     "max": 33.434
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -3.3096,
+      3.3096
+     ],
+     "y": [
+      -3.3096,
+      3.3096
+     ],
+     "sum": 42403.116,
+     "max": 33.424
+    }
+   }
+  ],
+  "hfss_variables": [
+   [
+    "D",
+    "800.0000mm",
+    "projected aperture diameter"
+   ],
+   [
+    "f",
+    "549.1615mm",
+    "parent focal length"
+   ],
+   [
+    "H",
+    "599.8616mm",
+    "aperture-centre offset"
+   ],
+   [
+    "psi0",
+    "0.918506",
+    "feed axis angle from -Z towards +X (rad)"
+   ],
+   [
+    "zap",
+    "455.1135mm",
+    "aperture plane (highest rim point); ranges are measured from here"
+   ],
+   [
+    "slide",
+    "0mm",
+    "horn slide along its axis (+ towards dish; operating table)"
+   ],
+   [
+    "ah",
+    "51.0281mm",
+    "horn aperture radius"
+   ],
+   [
+    "aw",
+    "17.7519mm",
+    "waveguide radius"
+   ],
+   [
+    "Lh",
+    "132.5301mm",
+    "flare length"
+   ],
+   [
+    "Lw",
+    "24.9352mm",
+    "waveguide length"
+   ],
+   [
+    "pc",
+    "15.4427mm",
+    "phase centre behind the horn mouth"
+   ],
+   [
+    "tw",
+    "3mm",
+    "wall thickness"
+   ]
+  ]
+ },
+ "finalise designs/phase1_final_1m_5-25m_200W/cassegrain_vertex": {
+  "design_keys": [
+   "back_radiation",
+   "choice",
+   "dish_diameter_m",
+   "frequency_GHz",
+   "geometry",
+   "granet",
+   "hfss",
+   "horn",
+   "horn_fullwave_check",
+   "loss_budget",
+   "near_field_setup",
+   "operating",
+   "performance",
+   "po_check",
+   "profiles",
+   "rectenna",
+   "schematic",
+   "sizing",
+   "spec",
+   "tau_check",
+   "toolkit",
+   "toolkit_checks",
+   "warnings",
+   "wavelength_mm"
+  ],
+  "row_keys": [
+   "range_m",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "dz_sub_mm",
+   "nf_x_mm",
+   "nf_y_mm",
+   "nf_z_mm",
+   "horn_W",
+   "beam_collection_pct",
+   "end_to_end_pct",
+   "tau",
+   "eta_max_pct",
+   "tau_floor_source_W"
+  ],
+  "required_source_W": 198.6,
+  "rows": [
+   {
+    "range_m": 5.0,
+    "inband_pct": 64.0,
+    "source_W": 99.1,
+    "rectenna_W": 30.14,
+    "s_min": 7.52,
+    "s_max": 87.13,
+    "dz_sub_mm": 14.498,
+    "nf_x_mm": 0.0,
+    "nf_y_mm": 0.0,
+    "nf_z_mm": 5500.0,
+    "horn_W": 79.8,
+    "beam_collection_pct": 37.76,
+    "end_to_end_pct": 30.41,
+    "tau": 6.8464,
+    "eta_max_pct": 100.0,
+    "tau_floor_source_W": 27.9,
+    "beam": {
+     "gain_ff_dBic": 37.68,
+     "gain_at_range_dBic": 25.73,
+     "s_peak_W_m2": 95.12,
+     "cut_span_m": 1.754,
+     "bw3_x_m": 0.2322,
+     "bw3_x_deg": 2.66,
+     "bw3_y_m": 0.2322,
+     "bw3_y_deg": 2.66,
+     "bw10_x_m": 1.3061,
+     "bw10_x_deg": 14.882,
+     "bw10_y_m": 1.3061,
+     "bw10_y_deg": 14.882
+    },
+    "map": {
+     "shape": [
+      41,
+      41
+     ],
+     "x": [
+      -0.8,
+      0.8
+     ],
+     "y": [
+      -0.8,
+      0.8
+     ],
+     "sum": 26807.657000000003,
+     "max": 95.121
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -1.3061,
+      1.3061
+     ],
+     "y": [
+      -1.3061,
+      1.3061
+     ],
+     "sum": 95093.36499999999,
+     "max": 95.121
+    },
+    "profile": {
+     "n": 76,
+     "rho_max": 0.75,
+     "sum": 2479.697,
+     "max": 95.121
+    }
+   },
+   {
+    "range_m": 7.5,
+    "inband_pct": 92.0,
+    "source_W": 162.8,
+    "rectenna_W": 29.96,
+    "s_min": 25.0,
+    "s_max": 66.21,
+    "dz_sub_mm": -6.213,
+    "nf_x_mm": 0.0,
+    "nf_y_mm": 0.0,
+    "nf_z_mm": 8000.0,
+    "horn_W": 131.1,
+    "beam_collection_pct": 22.85,
+    "end_to_end_pct": 18.4,
+    "tau": 4.5643,
+    "eta_max_pct": 100.0,
+    "tau_floor_source_W": 27.9,
+    "beam": {
+     "gain_ff_dBic": 38.52,
+     "gain_at_range_dBic": 25.69,
+     "s_peak_W_m2": 68.81,
+     "cut_span_m": 1.881,
+     "bw3_x_m": 1.3222,
+     "bw3_x_deg": 10.075,
+     "bw3_y_m": 1.3222,
+     "bw3_y_deg": 10.075,
+     "bw10_x_m": 1.8608,
+     "bw10_x_deg": 14.143,
+     "bw10_y_m": 1.8608,
+     "bw10_y_deg": 14.143
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.1165,
+      1.1165
+     ],
+     "y": [
+      -1.1165,
+      1.1165
+     ],
+     "sum": 147198.11699999997,
+     "max": 68.805
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -1.8608,
+      1.8608
+     ],
+     "y": [
+      -1.8608,
+      1.8608
+     ],
+     "sum": 78447.689,
+     "max": 68.805
+    },
+    "profile": {
+     "n": 76,
+     "rho_max": 0.75,
+     "sum": 2661.8320000000003,
+     "max": 68.805
+    }
+   },
+   {
+    "range_m": 10.0,
+    "inband_pct": 99.0,
+    "source_W": 195.0,
+    "rectenna_W": 26.86,
+    "s_min": 23.66,
+    "s_max": 29.87,
+    "dz_sub_mm": -14.498,
+    "nf_x_mm": 0.0,
+    "nf_y_mm": 0.0,
+    "nf_z_mm": 10500.0,
+    "horn_W": 157.0,
+    "beam_collection_pct": 17.1,
+    "end_to_end_pct": 13.77,
+    "tau": 3.4232,
+    "eta_max_pct": 99.999,
+    "tau_floor_source_W": 27.9,
+    "beam": {
+     "gain_ff_dBic": 37.59,
+     "gain_at_range_dBic": 23.78,
+     "s_peak_W_m2": 29.86,
+     "cut_span_m": 2.007,
+     "bw3_x_m": 2.0172,
+     "bw3_x_deg": 11.519,
+     "bw3_y_m": 2.0172,
+     "bw3_y_deg": 11.519,
+     "bw10_x_m": 2.4307,
+     "bw10_x_deg": 13.859,
+     "bw10_y_m": 2.4307,
+     "bw10_y_deg": 13.859
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.4584,
+      1.4584
+     ],
+     "y": [
+      -1.4584,
+      1.4584
+     ],
+     "sum": 104897.25,
+     "max": 29.843
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -2.4307,
+      2.4307
+     ],
+     "y": [
+      -2.4307,
+      2.4307
+     ],
+     "sum": 55351.369999999995,
+     "max": 29.853
+    },
+    "profile": {
+     "n": 76,
+     "rho_max": 0.75,
+     "sum": 2010.1149999999996,
+     "max": 29.86
+    }
+   },
+   {
+    "range_m": 12.5,
+    "inband_pct": 75.0,
+    "source_W": 137.1,
+    "rectenna_W": 27.44,
+    "s_min": 12.63,
+    "s_max": 34.0,
+    "dz_sub_mm": -6.213,
+    "nf_x_mm": 0.0,
+    "nf_y_mm": 0.0,
+    "nf_z_mm": 13000.0,
+    "horn_W": 110.4,
+    "beam_collection_pct": 24.85,
+    "end_to_end_pct": 20.01,
+    "tau": 2.7386,
+    "eta_max_pct": 99.945,
+    "tau_floor_source_W": 28.0,
+    "beam": {
+     "gain_ff_dBic": 38.52,
+     "gain_at_range_dBic": 27.82,
+     "s_peak_W_m2": 34.0,
+     "cut_span_m": 2.141,
+     "bw3_x_m": 1.133,
+     "bw3_x_deg": 5.19,
+     "bw3_y_m": 1.133,
+     "bw3_y_deg": 5.19,
+     "bw10_x_m": 2.3921,
+     "bw10_x_deg": 10.931,
+     "bw10_y_m": 2.3921,
+     "bw10_y_deg": 10.931
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.4353,
+      1.4353
+     ],
+     "y": [
+      -1.4353,
+      1.4353
+     ],
+     "sum": 75240.985,
+     "max": 33.981
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -2.3921,
+      2.3921
+     ],
+     "y": [
+      -2.3921,
+      2.3921
+     ],
+     "sum": 39774.277,
+     "max": 33.989
+    },
+    "profile": {
+     "n": 76,
+     "rho_max": 0.75,
+     "sum": 1850.7990000000004,
+     "max": 33.989
+    }
+   },
+   {
+    "range_m": 15.0,
+    "inband_pct": 94.0,
+    "source_W": 184.0,
+    "rectenna_W": 30.47,
+    "s_min": 17.18,
+    "s_max": 33.1,
+    "dz_sub_mm": -10.356,
+    "nf_x_mm": 0.0,
+    "nf_y_mm": 0.0,
+    "nf_z_mm": 15500.0,
+    "horn_W": 148.2,
+    "beam_collection_pct": 20.56,
+    "end_to_end_pct": 16.56,
+    "tau": 2.2821,
+    "eta_max_pct": 99.453,
+    "tau_floor_source_W": 28.1,
+    "beam": {
+     "gain_ff_dBic": 38.14,
+     "gain_at_range_dBic": 28.0,
+     "s_peak_W_m2": 33.1,
+     "cut_span_m": 2.27,
+     "bw3_x_m": 1.3605,
+     "bw3_x_deg": 5.193,
+     "bw3_y_m": 1.3605,
+     "bw3_y_deg": 5.193,
+     "bw10_x_m": 2.7734,
+     "bw10_x_deg": 10.564,
+     "bw10_y_m": 2.7734,
+     "bw10_y_deg": 10.564
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.664,
+      1.664
+     ],
+     "y": [
+      -1.664,
+      1.664
+     ],
+     "sum": 75418.136,
+     "max": 33.085
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -2.7734,
+      2.7734
+     ],
+     "y": [
+      -2.7734,
+      2.7734
+     ],
+     "sum": 39782.272,
+     "max": 33.093
+    },
+    "profile": {
+     "n": 76,
+     "rho_max": 0.75,
+     "sum": 2118.5779999999995,
+     "max": 33.106
+    }
+   },
+   {
+    "range_m": 17.5,
+    "inband_pct": 94.0,
+    "source_W": 195.8,
+    "rectenna_W": 27.61,
+    "s_min": 20.42,
+    "s_max": 34.52,
+    "dz_sub_mm": -12.427,
+    "nf_x_mm": 0.0,
+    "nf_y_mm": 0.0,
+    "nf_z_mm": 18000.0,
+    "horn_W": 157.7,
+    "beam_collection_pct": 17.51,
+    "end_to_end_pct": 14.1,
+    "tau": 1.9561,
+    "eta_max_pct": 97.821,
+    "tau_floor_source_W": 28.6,
+    "beam": {
+     "gain_ff_dBic": 37.88,
+     "gain_at_range_dBic": 29.28,
+     "s_peak_W_m2": 34.73,
+     "cut_span_m": 2.4,
+     "bw3_x_m": 1.4451,
+     "bw3_x_deg": 4.729,
+     "bw3_y_m": 1.4451,
+     "bw3_y_deg": 4.729,
+     "bw10_x_m": 2.932,
+     "bw10_x_deg": 9.577,
+     "bw10_y_m": 2.932,
+     "bw10_y_deg": 9.577
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.7592,
+      1.7592
+     ],
+     "y": [
+      -1.7592,
+      1.7592
+     ],
+     "sum": 71657.68900000001,
+     "max": 34.729
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -2.932,
+      2.932
+     ],
+     "y": [
+      -2.932,
+      2.932
+     ],
+     "sum": 37878.817,
+     "max": 34.729
+    },
+    "profile": {
+     "n": 76,
+     "rho_max": 0.75,
+     "sum": 2074.2490000000003,
+     "max": 34.729
+    }
+   },
+   {
+    "range_m": 20.0,
+    "inband_pct": 43.0,
+    "source_W": 198.3,
+    "rectenna_W": 30.19,
+    "s_min": 19.22,
+    "s_max": 50.61,
+    "dz_sub_mm": -10.356,
+    "nf_x_mm": 0.0,
+    "nf_y_mm": 0.0,
+    "nf_z_mm": 20500.0,
+    "horn_W": 159.7,
+    "beam_collection_pct": 18.9,
+    "end_to_end_pct": 15.22,
+    "tau": 1.7116,
+    "eta_max_pct": 94.658,
+    "tau_floor_source_W": 29.5,
+    "beam": {
+     "gain_ff_dBic": 38.14,
+     "gain_at_range_dBic": 32.05,
+     "s_peak_W_m2": 50.96,
+     "cut_span_m": 2.531,
+     "bw3_x_m": 0.89,
+     "bw3_x_deg": 2.549,
+     "bw3_y_m": 0.89,
+     "bw3_y_deg": 2.549,
+     "bw10_x_m": 2.7365,
+     "bw10_x_deg": 7.827,
+     "bw10_y_m": 2.7365,
+     "bw10_y_deg": 7.827
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.6419,
+      1.6419
+     ],
+     "y": [
+      -1.6419,
+      1.6419
+     ],
+     "sum": 81375.611,
+     "max": 50.959
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -2.7365,
+      2.7365
+     ],
+     "y": [
+      -2.7365,
+      2.7365
+     ],
+     "sum": 43850.659,
+     "max": 50.959
+    },
+    "profile": {
+     "n": 76,
+     "rho_max": 0.75,
+     "sum": 2427.8650000000002,
+     "max": 50.959
+    }
+   },
+   {
+    "range_m": 22.5,
+    "inband_pct": 34.0,
+    "source_W": 198.6,
+    "rectenna_W": 29.92,
+    "s_min": 16.57,
+    "s_max": 51.77,
+    "dz_sub_mm": -10.356,
+    "nf_x_mm": 0.0,
+    "nf_y_mm": 0.0,
+    "nf_z_mm": 23000.0,
+    "horn_W": 159.9,
+    "beam_collection_pct": 18.71,
+    "end_to_end_pct": 15.07,
+    "tau": 1.5214,
+    "eta_max_pct": 90.121,
+    "tau_floor_source_W": 31.0,
+    "beam": {
+     "gain_ff_dBic": 38.14,
+     "gain_at_range_dBic": 33.16,
+     "s_peak_W_m2": 52.08,
+     "cut_span_m": 2.662,
+     "bw3_x_m": 0.8386,
+     "bw3_x_deg": 2.135,
+     "bw3_y_m": 0.8386,
+     "bw3_y_deg": 2.135,
+     "bw10_x_m": 2.2653,
+     "bw10_x_deg": 5.764,
+     "bw10_y_m": 2.2653,
+     "bw10_y_deg": 5.764
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.3592,
+      1.3592
+     ],
+     "y": [
+      -1.3592,
+      1.3592
+     ],
+     "sum": 105454.72399999999,
+     "max": 52.084
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -2.2653,
+      2.2653
+     ],
+     "y": [
+      -2.2653,
+      2.2653
+     ],
+     "sum": 63107.687999999995,
+     "max": 52.084
+    },
+    "profile": {
+     "n": 76,
+     "rho_max": 0.75,
+     "sum": 2405.1740000000004,
+     "max": 52.084
+    }
+   },
+   {
+    "range_m": 25.0,
+    "inband_pct": 34.0,
+    "source_W": 195.6,
+    "rectenna_W": 25.63,
+    "s_min": 14.35,
+    "s_max": 41.57,
+    "dz_sub_mm": -12.427,
+    "nf_x_mm": 0.0,
+    "nf_y_mm": 0.0,
+    "nf_z_mm": 25500.0,
+    "horn_W": 157.5,
+    "beam_collection_pct": 16.27,
+    "end_to_end_pct": 13.1,
+    "tau": 1.3693,
+    "eta_max_pct": 84.663,
+    "tau_floor_source_W": 33.0,
+    "beam": {
+     "gain_ff_dBic": 37.88,
+     "gain_at_range_dBic": 33.19,
+     "s_peak_W_m2": 41.77,
+     "cut_span_m": 2.792,
+     "bw3_x_m": 0.9211,
+     "bw3_x_deg": 2.111,
+     "bw3_y_m": 0.9211,
+     "bw3_y_deg": 2.111,
+     "bw10_x_m": 2.5266,
+     "bw10_x_deg": 5.786,
+     "bw10_y_m": 2.5266,
+     "bw10_y_deg": 5.786
+    },
+    "map": {
+     "shape": [
+      101,
+      101
+     ],
+     "x": [
+      -1.516,
+      1.516
+     ],
+     "y": [
+      -1.516,
+      1.516
+     ],
+     "sum": 83792.31599999999,
+     "max": 41.772
+    },
+    "map_wide": {
+     "shape": [
+      121,
+      121
+     ],
+     "x": [
+      -2.5266,
+      2.5266
+     ],
+     "y": [
+      -2.5266,
+      2.5266
+     ],
+     "sum": 50059.652,
+     "max": 41.772
+    },
+    "profile": {
+     "n": 76,
+     "rho_max": 0.75,
+     "sum": 2024.4389999999999,
+     "max": 41.772
+    }
+   }
+  ],
+  "hfss_variables": [
+   [
+    "Fm",
+    "500.0000mm",
+    "primary focal length"
+   ],
+   [
+    "ecc",
+    "1.376382",
+    "subreflector eccentricity"
+   ],
+   [
+    "Lf",
+    "525.1587mm",
+    "interfocal distance 2c"
+   ],
+   [
+    "dz_sub",
+    "0mm",
+    "subreflector axial focus shift (operating table)"
+   ],
+   [
+    "cc",
+    "Lf/2",
+    "half focal distance"
+   ],
+   [
+    "aa",
+    "cc/ecc",
+    "hyperbola semi-axis a"
+   ],
+   [
+    "bb",
+    "sqrt(cc^2 - aa^2)",
+    "hyperbola semi-axis b"
+   ],
+   [
+    "zv",
+    "Fm - cc + aa + dz_sub",
+    "subreflector vertex height"
+   ],
+   [
+    "zm",
+    "0.0000mm",
+    "horn mouth height"
+   ],
+   [
+    "ah",
+    "81.7337mm",
+    "horn aperture radius"
+   ],
+   [
+    "aw",
+    "17.7519mm",
+    "circular waveguide radius"
+   ],
+   [
+    "Lh",
+    "627.9900mm",
+    "horn flare length"
+   ],
+   [
+    "Lw",
+    "24.9352mm",
+    "waveguide length"
+   ],
+   [
+    "tw",
+    "3.0mm",
+    "wall thickness"
+   ]
+  ]
+ },
+ "wc175 designs/compare35_newphysics/offset_cassegrain": {
+  "required_source_W": 73231.6,
+  "eta": 0.7646778497533676,
+  "row_keys": [
+   "range_m",
+   "altitude_m",
+   "ground_offset_m",
+   "height_above_tx_m",
+   "elevation_deg",
+   "incidence_deg",
+   "heading_deg",
+   "surface_factor",
+   "footprint",
+   "panel_footprints",
+   "sub_dx_mm",
+   "sub_dz_mm",
+   "clear_of_beams",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "panels"
+  ],
+  "rows": [
+   {
+    "range_m": 15592.796,
+    "altitude_m": 16764.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 15464.0,
+    "elevation_deg": 82.631,
+    "incidence_deg": 7.369,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99174,
+    "sub_dx_mm": -327.71,
+    "sub_dz_mm": 122.92,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 61089.8,
+    "rectenna_W": 808.72,
+    "s_min": 12.3,
+    "s_max": 39.67
+   },
+   {
+    "range_m": 17105.325,
+    "altitude_m": 18288.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 16988.0,
+    "elevation_deg": 83.285,
+    "incidence_deg": 6.715,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99314,
+    "sub_dx_mm": -163.85,
+    "sub_dz_mm": 61.46,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 56131.0,
+    "rectenna_W": 819.02,
+    "s_min": 14.43,
+    "s_max": 39.94
+   },
+   {
+    "range_m": 18619.725,
+    "altitude_m": 19812.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 18512.0,
+    "elevation_deg": 83.834,
+    "incidence_deg": 6.166,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99421,
+    "sub_dx_mm": -81.93,
+    "sub_dz_mm": 30.73,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 60682.5,
+    "rectenna_W": 791.99,
+    "s_min": 16.36,
+    "s_max": 37.67
+   },
+   {
+    "range_m": 20135.573,
+    "altitude_m": 21336.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 20036.0,
+    "elevation_deg": 84.3,
+    "incidence_deg": 5.7,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99505,
+    "sub_dx_mm": -81.93,
+    "sub_dz_mm": 30.73,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 66473.6,
+    "rectenna_W": 764.09,
+    "s_min": 17.4,
+    "s_max": 35.4
+   },
+   {
+    "range_m": 21652.566,
+    "altitude_m": 22860.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 21560.0,
+    "elevation_deg": 84.7,
+    "incidence_deg": 5.3,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99572,
+    "sub_dx_mm": -81.93,
+    "sub_dz_mm": 30.73,
+    "clear_of_beams": true,
+    "inband_pct": 80.0,
+    "source_W": 73231.6,
+    "rectenna_W": 745.25,
+    "s_min": 18.31,
+    "s_max": 33.8
+   }
+  ],
+  "horn": {
+   "waveguide_radius": 0.022209,
+   "waveguide_length": 0.017725823734166268,
+   "flare_length": 1.0412720895967889,
+   "aperture_radius": 0.13144968016019015
+  },
+  "sub_diameter": null
+ },
+ "shaped35 sub3.5 designs/compare35_newphysics/cassegrain": {
+  "required_source_W": 388943.2,
+  "eta": 0.8449486364808624,
+  "row_keys": [
+   "range_m",
+   "altitude_m",
+   "ground_offset_m",
+   "height_above_tx_m",
+   "elevation_deg",
+   "incidence_deg",
+   "heading_deg",
+   "surface_factor",
+   "footprint",
+   "panel_footprints",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "dz_sub_mm",
+   "panels"
+  ],
+  "rows": [
+   {
+    "range_m": 15592.796,
+    "altitude_m": 16764.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 15464.0,
+    "elevation_deg": 82.631,
+    "incidence_deg": 7.369,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99174,
+    "inband_pct": 80.0,
+    "source_W": 388943.2,
+    "rectenna_W": 806.41,
+    "s_min": 23.59,
+    "s_max": 39.27,
+    "dz_sub_mm": -35.209
+   },
+   {
+    "range_m": 17105.325,
+    "altitude_m": 18288.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 16988.0,
+    "elevation_deg": 83.285,
+    "incidence_deg": 6.715,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99314,
+    "inband_pct": 80.0,
+    "source_W": 326595.3,
+    "rectenna_W": 816.73,
+    "s_min": 20.28,
+    "s_max": 39.86,
+    "dz_sub_mm": -33.138
+   },
+   {
+    "range_m": 18619.725,
+    "altitude_m": 19812.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 18512.0,
+    "elevation_deg": 83.834,
+    "incidence_deg": 6.166,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99421,
+    "inband_pct": 80.0,
+    "source_W": 199445.1,
+    "rectenna_W": 815.99,
+    "s_min": 17.74,
+    "s_max": 39.66,
+    "dz_sub_mm": -26.924
+   },
+   {
+    "range_m": 20135.573,
+    "altitude_m": 21336.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 20036.0,
+    "elevation_deg": 84.3,
+    "incidence_deg": 5.7,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99505,
+    "inband_pct": 80.0,
+    "source_W": 65287.9,
+    "rectenna_W": 808.93,
+    "s_min": 16.33,
+    "s_max": 39.02,
+    "dz_sub_mm": 8.284
+   },
+   {
+    "range_m": 21652.566,
+    "altitude_m": 22860.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 21560.0,
+    "elevation_deg": 84.7,
+    "incidence_deg": 5.3,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99572,
+    "inband_pct": 80.0,
+    "source_W": 70896.0,
+    "rectenna_W": 780.78,
+    "s_min": 17.39,
+    "s_max": 36.69,
+    "dz_sub_mm": 8.284
+   }
+  ],
+  "horn": {
+   "waveguide_radius": 0.01775191759113248,
+   "waveguide_length": 0.02493524742817604,
+   "flare_length": 0.1892743874912297,
+   "aperture_radius": 0.05703692107660253
+  },
+  "sub_diameter": 3.877119154581087
+ },
+ "gregorian designs/compare35_newphysics/cassegrain": {
+  "required_source_W": 80530.5,
+  "eta": 0.6569105556652766,
+  "row_keys": [
+   "range_m",
+   "altitude_m",
+   "ground_offset_m",
+   "height_above_tx_m",
+   "elevation_deg",
+   "incidence_deg",
+   "heading_deg",
+   "surface_factor",
+   "footprint",
+   "panel_footprints",
+   "inband_pct",
+   "source_W",
+   "rectenna_W",
+   "s_min",
+   "s_max",
+   "dz_sub_mm",
+   "panels"
+  ],
+  "rows": [
+   {
+    "range_m": 15592.796,
+    "altitude_m": 16764.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 15464.0,
+    "elevation_deg": 82.631,
+    "incidence_deg": 7.369,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99174,
+    "inband_pct": 80.0,
+    "source_W": 64857.4,
+    "rectenna_W": 818.08,
+    "s_min": 16.51,
+    "s_max": 39.81,
+    "dz_sub_mm": -6.213
+   },
+   {
+    "range_m": 17105.325,
+    "altitude_m": 18288.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 16988.0,
+    "elevation_deg": 83.285,
+    "incidence_deg": 6.715,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99314,
+    "inband_pct": 80.0,
+    "source_W": 59050.9,
+    "rectenna_W": 800.24,
+    "s_min": 16.83,
+    "s_max": 38.31,
+    "dz_sub_mm": 10.356
+   },
+   {
+    "range_m": 18619.725,
+    "altitude_m": 19812.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 18512.0,
+    "elevation_deg": 83.834,
+    "incidence_deg": 6.166,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99421,
+    "inband_pct": 80.0,
+    "source_W": 65390.9,
+    "rectenna_W": 770.28,
+    "s_min": 17.95,
+    "s_max": 35.83,
+    "dz_sub_mm": 10.356
+   },
+   {
+    "range_m": 20135.573,
+    "altitude_m": 21336.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 20036.0,
+    "elevation_deg": 84.3,
+    "incidence_deg": 5.7,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99505,
+    "inband_pct": 80.0,
+    "source_W": 72585.1,
+    "rectenna_W": 748.15,
+    "s_min": 18.87,
+    "s_max": 34.0,
+    "dz_sub_mm": 10.356
+   },
+   {
+    "range_m": 21652.566,
+    "altitude_m": 22860.0,
+    "ground_offset_m": 2000.0,
+    "height_above_tx_m": 21560.0,
+    "elevation_deg": 84.7,
+    "incidence_deg": 5.3,
+    "heading_deg": 0.0,
+    "surface_factor": 0.99572,
+    "inband_pct": 80.0,
+    "source_W": 80530.5,
+    "rectenna_W": 730.87,
+    "s_min": 19.65,
+    "s_max": 32.57,
+    "dz_sub_mm": 8.284
+   }
+  ],
+  "horn": {
+   "waveguide_radius": 0.01775191759113248,
+   "waveguide_length": 0.02493524742817604,
+   "flare_length": 0.2465809504873162,
+   "aperture_radius": 0.07034015320317835
+  },
+  "sub_diameter": 1.708661677720205
+ },
+ "export": {
+  "phase3_powerdensity_55kft_2000m.csv": {
+   "rows": 77,
+   "peak_W_m2": 39.0,
+   "radius_mean_m": 15.12,
+   "grid_power_W": 44610.28
+  },
+  "phase3_powerdensity_60kft_2000m.csv": {
+   "rows": 77,
+   "peak_W_m2": 39.155,
+   "radius_mean_m": 15.5,
+   "grid_power_W": 39475.37
+  },
+  "phase3_powerdensity_65kft_2000m.csv": {
+   "rows": 77,
+   "peak_W_m2": 37.123,
+   "radius_mean_m": 16.71,
+   "grid_power_W": 43325.34
+  },
+  "phase3_powerdensity_70kft_2000m.csv": {
+   "rows": 77,
+   "peak_W_m2": 35.028,
+   "radius_mean_m": 18.05,
+   "grid_power_W": 47487.59
+  },
+  "phase3_powerdensity_75kft_2000m.csv": {
+   "rows": 77,
+   "peak_W_m2": 33.438,
+   "radius_mean_m": 19.4,
+   "grid_power_W": 51993.9
+  }
+ }
+}

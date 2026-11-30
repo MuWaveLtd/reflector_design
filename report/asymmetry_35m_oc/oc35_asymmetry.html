@@ -1,0 +1,220 @@
+<title>35 m Offset Cassegrain Spot Asymmetry</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~68ch), answer box first, then evidence, physics, heading link, sources. */
+:root{
+  --bg:#f6f7f8; --surface:#ffffff; --fg:#1b2329; --muted:#5b6770; --rule:#d9dee2;
+  --accent:#1f6f8b; --accent-soft:#e3f0f5; --warn:#a4540f;
+  --raw:#a4540f; --clean:#1f6f8b;
+  --display:"IBM Plex Serif",Georgia,"Times New Roman",serif;
+  --body:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12171b; --surface:#1a2127; --fg:#e4e9ec; --muted:#9aa7b0; --rule:#2c363e;
+  --accent:#6cb6d1; --accent-soft:#1d313b; --warn:#e3a066; --raw:#e3a066; --clean:#6cb6d1; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12171b; --surface:#1a2127; --fg:#e4e9ec; --muted:#9aa7b0; --rule:#2c363e;
+  --accent:#6cb6d1; --accent-soft:#1d313b; --warn:#e3a066; --raw:#e3a066; --clean:#6cb6d1; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6}
+main{max-width:46rem;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:28px}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.25}
+h1{font-size:1.9rem;font-weight:600}
+h2{font-size:1.3rem;font-weight:600;padding-top:8px;border-top:1px solid var(--rule)}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:14px;min-width:0}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.meta{color:var(--muted);font-size:.9rem}
+.answer{background:var(--accent-soft);border:1px solid var(--rule);border-radius:6px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.answer ol{margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:8px}
+code,.num{font-family:var(--mono);font-size:.88em}
+.num{font-variant-numeric:tabular-nums}
+.tbl{overflow-x:auto;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{padding:7px 10px;text-align:right;border-bottom:1px solid var(--rule);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--muted);font-size:.8rem}
+tr:last-child td{border-bottom:none}
+tr.hl td{background:var(--accent-soft)}
+figure{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+figcaption{color:var(--muted);font-size:.85rem}
+.chart{overflow-x:auto;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:8px}
+.chart svg{display:block;width:100%;min-width:520px;height:auto}
+.chart text{fill:var(--muted);font-family:var(--mono);font-size:11px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:50%;display:inline-block}
+.eq{font-family:var(--mono);font-size:.9rem;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:10px 14px;overflow-x:auto;white-space:pre}
+ul{margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:6px}
+a{color:var(--accent)}
+.src li{font-size:.9rem}
+</style>
+
+<main>
+<header style="display:flex;flex-direction:column;gap:8px">
+  <div class="eyebrow">Phase 3 · 35 m offset Cassegrain · 5.79 GHz LHCP</div>
+  <h1>Your three questions on the 35 m offset Cassegrain dataset</h1>
+  <p class="meta">Datasets: <code>report/figures/phase3/35m_offset_cassegrain_15-30km</code> and <code>…_refocused_25-40Wm2</code> (branch <code>claude/horn-mm-handoff-2026-10-14</code>). Written 23 Oct 2026.</p>
+</header>
+
+<div class="answer">
+  <strong>Short answer</strong>
+  <ol>
+    <li><strong>20 km was not the nominal focus.</strong> With the subreflector at zero move the antenna is the textbook Granet/Mizuguchi geometry, which is focused at infinity. Every file, 20 km included, has the sub moved by at least 80 mm.</li>
+    <li><strong>Yes, the subreflector move is what makes the spot lopsided</strong>, but only in x (the antenna's offset plane). The y direction stays an exact mirror image in every file, because the antenna has a plane of symmetry.</li>
+    <li><strong>At 18 to 24 km the "asymmetry" is almost all a small sideways offset.</strong> The spot shape is symmetric to 0.2 to 0.3 %, and its centre sits 0.25 to 0.75 m off the aim point along x. 20 km happens to have the smallest offset (0.25 m), tied with 24 km. That is an optimiser outcome, not a property of 20 km.</li>
+    <li><strong>The spot shape itself becomes lopsided only at short range</strong> (15 to 17 km, and 55 to 60 kft), where the sub moves 250 to 450 mm. That is coma from a large move in an offset system.</li>
+    <li><strong>The wing-heading result from the trade study has the same cause.</strong> A sub move stretches the spot along x and hardly at all along y, so it helps when the wing lies along x (heading 0) and can't help when it lies along y (heading 90).</li>
+  </ol>
+  <strong>Questions 2 and 3</strong>
+  <ol start="6">
+    <li><strong>Q2, circling aircraft:</strong> the grid axes are fixed to the antenna. On an az-el mount the dish does turn about the vertical axis, once per orbit, and that turn keeps the wing span on x the whole way round. On the X-Y mount that <code>TRACKING.md</code> prefers, the dish does not turn in azimuth, so the wing rotates relative to x once per orbit and spends half its time near the bad heading 90.</li>
+    <li><strong>Q3, slant angle:</strong> slant does not change the beam itself, only how it lands on the level wing (density × cos ψ, footprint stretched by 1/cos ψ along the slant direction) and the longer range. The effect is under 1.5 % below 10° slant (3.5 km offset at 20 km), marginal at 10–15°, and needs a re-optimised sub setting and more power above 15°. The dataset's 2 km offset is 5–7°, so 0.4–0.8 %.</li>
+  </ol>
+</div>
+
+<section>
+  <h2>What the files show</h2>
+  <p>I measured each grid two ways. "Raw" is the largest difference between a point and its mirror image across the aim point, as a percentage of the peak, which is what the existing <code>x_asymmetry.png</code> plots. "Shape" mirrors about the best-fit centre instead, which removes any sideways offset of the spot and leaves only the lopsidedness of the shape.</p>
+  <figure>
+    <div class="chart" role="img" aria-label="Raw asymmetry and shape asymmetry against propagation distance, 15 to 24 km">
+      <svg viewBox="0 0 640 262" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="var(--rule)" stroke-width="1">
+          <line x1="44" y1="224" x2="624" y2="224"/><line x1="44" y1="172" x2="624" y2="172"/>
+          <line x1="44" y1="120" x2="624" y2="120"/><line x1="44" y1="68" x2="624" y2="68"/><line x1="44" y1="16" x2="624" y2="16"/>
+        </g>
+        <g text-anchor="end"><text x="38" y="228">0 %</text><text x="38" y="176">4 %</text><text x="38" y="124">8 %</text><text x="38" y="72">12 %</text><text x="38" y="20">16 %</text></g>
+        <g text-anchor="middle">
+          <text x="44" y="244">15</text><text x="108.4" y="244">16</text><text x="172.9" y="244">17</text><text x="237.3" y="244">18</text><text x="301.8" y="244">19</text>
+          <text x="366.2" y="244">20</text><text x="430.7" y="244">21</text><text x="495.1" y="244">22</text><text x="559.6" y="244">23</text><text x="624" y="244">24</text>
+          <text x="334" y="260">propagation distance (km)</text>
+        </g>
+        <rect x="350" y="10" width="32" height="222" fill="var(--accent-soft)" opacity="0.7"/>
+        <polyline fill="none" stroke="var(--raw)" stroke-width="1.5" points="44,24.8 108.4,156.4 172.9,152.5 237.3,149.9 301.8,164.2 366.2,198 430.7,149.9 495.1,164.2 559.6,182.4 624,201.9"/>
+        <polyline fill="none" stroke="var(--clean)" stroke-width="1.5" points="44,152.5 108.4,172 172.9,191.5 237.3,220.1 301.8,220.1 366.2,221.4 430.7,220.1 495.1,220.1 559.6,220.1 624,220.1"/>
+        <g fill="var(--surface)" stroke="var(--raw)" stroke-width="2">
+          <circle cx="44" cy="24.8" r="4"/><circle cx="108.4" cy="156.4" r="4"/><circle cx="172.9" cy="152.5" r="4"/><circle cx="237.3" cy="149.9" r="4"/><circle cx="301.8" cy="164.2" r="4"/>
+          <circle cx="366.2" cy="198" r="4"/><circle cx="430.7" cy="149.9" r="4"/><circle cx="495.1" cy="164.2" r="4"/><circle cx="559.6" cy="182.4" r="4"/><circle cx="624" cy="201.9" r="4"/>
+        </g>
+        <g fill="var(--clean)">
+          <circle cx="44" cy="152.5" r="4"/><circle cx="108.4" cy="172" r="4"/><circle cx="172.9" cy="191.5" r="4"/><circle cx="237.3" cy="220.1" r="4"/><circle cx="301.8" cy="220.1" r="4"/>
+          <circle cx="366.2" cy="221.4" r="4"/><circle cx="430.7" cy="220.1" r="4"/><circle cx="495.1" cy="220.1" r="4"/><circle cx="559.6" cy="220.1" r="4"/><circle cx="624" cy="220.1" r="4"/>
+        </g>
+        <text x="56" y="28" text-anchor="start">15.4 %</text>
+      </svg>
+    </div>
+    <div class="legend"><span><i class="sw" style="border:2px solid var(--raw);background:var(--surface)"></i>Raw, mirrored about the aim point</span><span><i class="sw" style="background:var(--clean)"></i>Shape, mirrored about the spot's own centre</span></div>
+    <figcaption>Max |S(x,y) − S(mirror)| as % of peak, from the 901 × 901 grids of the 15–30 km set. The band marks 20 km.</figcaption>
+  </figure>
+
+  <div class="tbl"><table>
+    <thead><tr><th>File</th><th>Sub move dx, dz (mm)</th><th>Raw</th><th>Shape</th><th>Spot centre offset (m)</th></tr></thead>
+    <tbody>
+      <tr><td>15 km</td><td>−427.1, +140.7</td><td>15.4 %</td><td>5.5 %</td><td>+1.45</td></tr>
+      <tr><td>16 km</td><td>−326.8, +113.2</td><td>5.2 %</td><td>4.0 %</td><td>+0.15</td></tr>
+      <tr><td>17 km</td><td>−244.9, +85.7</td><td>5.5 %</td><td>2.5 %</td><td>+0.35</td></tr>
+      <tr><td>18 km</td><td>−83.0, +31.7</td><td>5.7 %</td><td>0.3 %</td><td>−0.60</td></tr>
+      <tr><td>19 km</td><td>−80.9, +30.6</td><td>4.6 %</td><td>0.3 %</td><td>−0.50</td></tr>
+      <tr class="hl"><td>20 km</td><td>−79.9, +29.6</td><td>2.0 %</td><td>0.2 %</td><td>−0.25</td></tr>
+      <tr><td>21 km</td><td>−83.0, +31.7</td><td>5.7 %</td><td>0.3 %</td><td>−0.75</td></tr>
+      <tr><td>22 km</td><td>−80.9, +30.6</td><td>4.6 %</td><td>0.3 %</td><td>−0.60</td></tr>
+      <tr><td>23 km</td><td>−82.0, +30.6</td><td>3.2 %</td><td>0.3 %</td><td>−0.45</td></tr>
+      <tr><td>24 km</td><td>−83.0, +30.6</td><td>1.7 %</td><td>0.3 %</td><td>−0.25</td></tr>
+    </tbody>
+  </table></div>
+  <p>The 55–75 kft set (2 km ground offset, the one in <code>…_refocused_25-40Wm2</code>) behaves the same way: raw 5.3 / 3.0 / 3.7 / 2.0 / 1.7 %, shape 2.5 / 1.2 / 0.4 / 0.4 / 0.4 %. Its most symmetric files are 70 kft (R 20.1 km) and 75 kft (R 21.7 km).</p>
+  <p>Two checks confirm the move, not the range, sets the lopsidedness. Rebuilding the antenna with the design code and evaluating every file's sub setting at a single range of 20 km gives the same raw numbers as the files (5.7 % for the 21 km setting, 2.0 % for the 20 km one). And files 18 and 21 km have identical moves and identical asymmetry. With the sub at zero move the model's x cut is symmetric to 0.0 %.</p>
+  <p>The spot offsets are tiny in pointing terms: 0.25 to 0.75 m at 20 km is 0.0007° to 0.002°. The README's pointing allowance is 0.01° (about 3.5 m). They come from sub-millimetre differences in the across-axis part of the chosen move. The optimiser searches in 1 mm steps and scores in-band coverage, which is indifferent to a 0.5 m shift of a 35 m spot, so it has no reason to centre the spot exactly.</p>
+</section>
+
+<section>
+  <h2>Why 20 km is not the focus</h2>
+  <p>The zero-move geometry is built from Granet (2002): the hyperboloid's foci sit on the main focus and on the feed phase centre. That makes the main dish see a point source at its focus, so it is focused at infinity. It is also the condition Mizuguchi's feed tilt is derived for, which gives zero beam squint and cross-polarisation (Milligan §8-17, p. 425). Any move away from zero gives up a little of that.</p>
+  <p>The moves are not range tracking either. A geometric refocus needs a main-focus shift of about F²/R (F = 35.5 m), which halves between 15 and 30 km. The chosen move is about −85 mm along the move axis at every range from 18 to 30 km. Running the design model along that axis, the setting that maximises the peak on axis is −60 to −100 mm at all ranges from 15 to 30 km, and the peak changes by only a few percent across that band. At these ranges the dish is in its radiating near field (2D²/λ = 47 km) with a Fresnel number D²/(4λR) of 0.2 to 0.4. Focusing exactly at the range buys little, so the optimiser sits near one compromise setting.</p>
+  <p>At 15 to 17 km the target band (25 to 40 W/m² over 80 % of the wing) needs a larger spot than that setting gives. The optimiser then defocuses on purpose, moving the sub 250 to 450 mm, and that is where the shape distortion appears.</p>
+</section>
+
+<section>
+  <h2>Why a sub move in an offset antenna distorts the spot</h2>
+  <p>Moving the feed, or the subreflector, along the focal axis of a paraboloid changes the path length to each aperture point by about</p>
+  <div class="eq">Δ(ψ) ≈ z (1 − cos ψ)      Milligan Eq. 8-14, §8-4 p. 387</div>
+  <p>where ψ is the angle from the paraboloid axis to that point on the dish. In a centre-fed dish ψ runs symmetrically from the axis, so Δ is purely quadratic across the aperture: a clean defocus that widens the spot equally in all directions. In this offset dish the aperture covers ψ from 14° to 64° on one side of the axis. Expanded about the aperture centre (ψ ≈ 41°), the same Δ has four parts in the offset plane:</p>
+  <ul>
+    <li><strong>Linear:</strong> a beam tilt that walks the spot. The design code picks the move direction (−20.5° in the x–z plane) that cancels this at one calibration range, and the per-range search trims the remainder. What is left is the 0.25–0.75 m offset above.</li>
+    <li><strong>Quadratic:</strong> the wanted defocus, but with different curvature in the offset plane and across it. That is astigmatism (Milligan §8-5, p. 389).</li>
+    <li><strong>Cubic:</strong> coma, which pushes power to one side of the spot (Milligan §8-6, p. 390, for the lateral feed move that is the same effect seen from the other direction). No choice of move direction removes it, and it grows with the move.</li>
+    <li>Across the offset plane (y) the aperture is symmetric, so only even terms appear. That is why every y cut is an exact mirror image.</li>
+  </ul>
+  <p>A translated hyperboloid behaves almost like a moved virtual feed (Milligan §8-13.3, p. 414–415), so the same picture applies to this Cassegrain. Balanis (3rd ed., §15.4, p. 894–895) flags the general point: offset systems trade blockage for asymmetry, and feed defocusing is the first listed source of aperture phase error (§15.4.1 G, p. 922). The build sheet's own note says the same thing for this design: the moved sub is astigmatic, and at large moves its ray map folds.</p>
+</section>
+
+<section>
+  <h2>Link to the wing-heading finding</h2>
+  <p>The trade study (TS1, <code>report/TRADE_STATUS.md</code> on <code>trade/integration</code>) found that at 15–17 km the offset Cassegrain needs about 56 kW with the wing span along the slant direction (heading 0) but 125–157 kW with it across (heading 90), and that the best sub setting sits on opposite sides of focus for the two headings.</p>
+  <p>The astigmatism explains this. Moving the sub along its move axis widens the spot almost only in x:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Move along axis (mm)</th><th>−450</th><th>−250</th><th>−85</th><th>0</th><th>+200</th><th>+300</th></tr></thead>
+    <tbody>
+      <tr><td>−3 dB width in x, 15 km (m)</td><td>35.0</td><td>27.0</td><td>25.5</td><td>26.0</td><td>31.5</td><td>43.5</td></tr>
+      <tr><td>−3 dB width in y, 15 km (m)</td><td>25.0</td><td>25.0</td><td>26.0</td><td>26.0</td><td>27.0</td><td>29.0</td></tr>
+    </tbody>
+  </table></div>
+  <p>With the wing along x, the optimiser stretches the spot along the 35 m span and keeps it narrow across the 1 m chord, which is close to ideal. With the wing along y, no move stretches the spot along the span. The positive (under-focus) side widens y a little but widens x much more, so most of the extra power lands beside the wing. That matches both the power gap and the flip of the optimum to the other side of focus. An axisymmetric Cassegrain has no offset plane, so an axial move widens both directions equally. In the same trade table its worst 15–17 km case is 88 kW, against 157 kW for the offset Cassegrain.</p>
+  <p>One practical consequence, if the heading result drives the selection: because the beam is circularly polarised, rolling the whole antenna about its boresight to keep the offset plane along the wing span costs nothing in polarisation match. A boresight roll axis would let the offset Cassegrain use its heading-0 numbers at every heading. I haven't checked the structural or cost side of that.</p>
+</section>
+
+<section>
+  <h2>Q2: does the dish rotate about the vertical axis while tracking?</h2>
+  <p>The grid's x and y are fixed to the antenna: x lies in the antenna's plane of symmetry (the offset plane), y across it (15–30 km README). The 55–75 kft files add that x is the horizontal offset direction and that the wing span lies along it. Which way the wing points relative to x then depends on the mount.</p>
+  <p>An aircraft circling the site flies tangent to the circle, so its wing span points radially, towards and away from the transmitter. That is heading 0 in the design tool ("heading 0 deg to the transmitter direction" in the build sheet).</p>
+  <ul>
+    <li><strong>Az-el mount.</strong> Yes, the whole antenna (main dish, sub and feed) turns about the vertical axis, once per orbit. With the offset plane vertical, that plane always contains the radial direction, so the wing stays along x all the way round. This is the case the datasets describe. The cost is in <code>TRACKING.md</code> §1: near the zenith the azimuth rate is v/r (0.43–1.72°/s), 8–11× the line-of-sight rate, and azimuth winds continuously, which needs an RF rotary joint or a cable wrap.</li>
+    <li><strong>X-Y mount</strong> (preferred in <code>TRACKING.md</code> because it avoids the zenith keyhole and the wind-up). Its two axes are horizontal and only tilt the dish by up to the slant angle, so the offset plane stays nearly fixed relative to north. The radial wing direction turns once per orbit, so relative to x the wing goes heading 0, 90, 180, 270 in turn. The heading-90 points are where the trade study's offset Cassegrain needs 125–157 kW at 15–17 km.</li>
+  </ul>
+  <p>So the mount choice and the heading result are linked. Three ways out: accept az-el with a rotary joint; add a roll axis about boresight to an X-Y mount, which is free in polarisation because the beam is circularly polarised; or size the offset Cassegrain for heading 90, or choose a dish type that is insensitive to heading. The aircraft's bank angle on the orbit (0.7–10.4°, <code>TRACKING.md</code> §1) also tilts the wing slightly away from level, which the datasets don't include.</p>
+</section>
+
+<section>
+  <h2>Q3: does the slant angle change the beam shape?</h2>
+  <p>The beam itself, in the plane at right angles to it, does not change with slant. The transmitter tracks the aircraft, so the antenna sees the same problem at the slant range R = h / cos ψ. Slant changes three other things:</p>
+  <ul>
+    <li><strong>Projection onto the level wing.</strong> The density on the panels is the beam density × cos ψ, and the footprint is stretched by 1/cos ψ along the slant direction (horizontal, towards the transmitter). Across it nothing changes. These are the README's "applying the slant" steps.</li>
+    <li><strong>Longer range.</strong> At the same altitude the range grows by 1/cos ψ, so the spot is bigger and dimmer, and more power is needed. In the far field the power for the same density on the wing grows as (R/h)³ (<code>SLANT_GEOMETRY_PLAN.md</code>).</li>
+    <li><strong>Range spread across the wing.</strong> Points on the wing sit up to ±(span/2)·sin ψ nearer or further along the beam: ±8.8 m at 30°. Against a 20 km path that changes 1/R² by 0.09 % and the Fresnel phase by about 4 × 10⁻⁴ rad, so it is negligible.</li>
+  </ul>
+  <p>The two projection effects work against each other. Stretch widens the area above 25 W/m²; the cos ψ drop narrows it, and the drop wins. At 20 km (from the dataset's <code>slant_effect.png</code> and <code>slant_stretch.png</code>):</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Slant ψ</th><th>0°</th><th>10°</th><th>15°</th><th>20°</th><th>30°</th></tr></thead>
+    <tbody>
+      <tr><td>Horizontal offset at 20 km</td><td>0 km</td><td>3.5 km</td><td>5.2 km</td><td>6.8 km</td><td>10 km</td></tr>
+      <tr><td>Density drop, 1 − cos ψ</td><td>0 %</td><td>1.5 %</td><td>3.4 %</td><td>6.0 %</td><td>13.4 %</td></tr>
+      <tr><td>Footprint stretch, 1/cos ψ − 1</td><td>0 %</td><td>1.5 %</td><td>3.5 %</td><td>6.4 %</td><td>15.5 %</td></tr>
+      <tr><td>Peak on the wing (W/m²)</td><td>35.7</td><td>35.1</td><td>34.5</td><td>33.5</td><td>30.9</td></tr>
+      <tr><td>Width ≥ 25 W/m² along the slant (m)</td><td>25.3</td><td>25.2</td><td>25.0</td><td>24.6</td><td>22.6</td></tr>
+    </tbody>
+  </table></div>
+  <p>So you're right that it only matters after a significant offset. Below about 10° (3.5 km offset at 20 km) it is under 1.5 % and can be ignored. From 10 to 15° it is marginal. Above 15° the sub setting and power should be re-optimised for the case, which the slant-geometry mode already does. The 55–75 kft dataset (2 km offset, ψ 5.3–7.4°) sits at 0.4–0.8 %.</p>
+  <p>Slant also interacts with heading. With the span along the slant direction (heading 0) the beam sees the 35 m span foreshortened to 35 cos ψ (30.4 m at 30°), which helps a little. With the span across (heading 90) only the 1 m chord shrinks. That is part of why the trade study's worst case is 15 km, 30°, heading 90.</p>
+</section>
+
+<section>
+  <h2>Method and limits</h2>
+  <ul>
+    <li>Grid metrics come straight from the delivered CSVs. Widths, best-focus moves and the single-range check come from rebuilding <code>designs/range15_30/offset_cassegrain</code> with <code>beamdesign</code> (same GO trace + Fresnel model that made the files) and taking 1-D cuts through the aim point.</li>
+    <li>Everything here is the design tool's GO + Fresnel model. The build sheet already asks for the short-range rows to be checked in HFSS first; this note adds no full-wave check.</li>
+    <li>Scripts: <code>report/asymmetry_35m_oc/</code> on branch <code>claude/project-thread-6vz0av</code>.</li>
+  </ul>
+</section>
+
+<section class="src">
+  <h2>Sources</h2>
+  <ul>
+    <li>T. Milligan, <em>Modern Antenna Design</em>, 2nd ed. (in <code>literature/</code>): §8-4 axial defocusing, Eq. 8-14 (p. 387); §8-5 astigmatism (p. 389); §8-6 feed scanning, coma and beam deviation factor (p. 390–391); §8-13.3 Cassegrain tolerances (p. 414–415); §8-17 offset-fed dual reflector and the Mizuguchi tilt (p. 424–426).</li>
+    <li>C. Balanis, <em>Antenna Theory</em>, 3rd ed. (in <code>literature/</code>): §15.4 offset-reflector asymmetry (p. 894–895); §15.4.1 G phase errors from feed defocusing, Eqs. 15-64 to 15-66 (p. 922–923).</li>
+    <li>C. Granet, "Designing classical offset Cassegrain or Gregorian dual-reflector antennas from combinations of prescribed geometric parameters", IEEE AP Magazine 44(3), 2002 (in <code>literature/granet2002.pdf</code>).</li>
+    <li>A. W. Rudge and N. A. Adatia, "Offset-parabolic-reflector antennas: a review", Proc. IEEE 66(12), 1978: the standard reference on defocus, coma and astigmatism in offset reflectors (not in the repo).</li>
+  </ul>
+</section>
+</main>

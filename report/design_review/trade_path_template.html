@@ -1,0 +1,138 @@
+<title>35 m Offset Cassegrain Trade Path</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column of engineering notes; figures run full column width; tables scroll on phones. */
+:root {
+  --bg: #f6f7f8; --surface: #ffffff; --fg: #1b2228; --muted: #5a6670; --rule: #d5dbe0;
+  --accent: #1f5f8b; --warn: #a3471c; --ok: #2f6b2f; --capline: #b3203a;
+  --f-display: "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
+  --f-mono: "IBM Plex Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12171b; --surface: #1a2127; --fg: #e3e8ec; --muted: #9aa6b0; --rule: #2e3942;
+  --accent: #6fb0dd; --warn: #e08a5c; --ok: #7cc07c; --capline: #f07a8c; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12171b; --surface: #1a2127; --fg: #e3e8ec; --muted: #9aa6b0; --rule: #2e3942;
+  --accent: #6fb0dd; --warn: #e08a5c; --ok: #7cc07c; --capline: #f07a8c; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 15px; line-height: 1.55; }
+main { max-width: 980px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 600; text-wrap: balance; margin: 0; line-height: 1.2; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.35rem; padding-top: 6px; border-top: 2px solid var(--fg); }
+h3 { font-size: 1.05rem; }
+p, li { max-width: 72ch; margin: 0; }
+section { display: grid; gap: 12px; min-width: 0; }
+ul, ol { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
+.eyebrow { font-family: var(--f-mono); font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 1.08rem; }
+.verdict { background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--accent); padding: 16px 18px; display: grid; gap: 10px; }
+.figs { display: grid; gap: 6px; }
+.figs img { width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); }
+.cap { font-size: 0.86rem; color: var(--muted); max-width: 90ch; }
+.tbl { overflow-x: auto; }
+table { border-collapse: collapse; font-size: 0.88rem; font-variant-numeric: tabular-nums; min-width: 560px; width: 100%; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-family: var(--f-display); font-weight: 600; color: var(--muted); }
+td.n { text-align: right; font-family: var(--f-mono); }
+.over { color: var(--warn); font-weight: 600; }
+.under { color: var(--ok); font-weight: 600; }
+.steps { display: grid; gap: 10px; counter-reset: s; padding: 0; list-style: none; }
+.steps li { display: grid; grid-template-columns: 7.5em 1fr; gap: 12px; padding-bottom: 10px; border-bottom: 1px dashed var(--rule); max-width: none; }
+.steps .when { font-family: var(--f-mono); font-size: 0.82rem; color: var(--muted); padding-top: 2px; }
+@media (max-width: 560px) { .steps li { grid-template-columns: 1fr; gap: 2px; } h1 { font-size: 1.6rem; } }
+code { font-family: var(--f-mono); font-size: 0.85em; }
+.note { font-size: 0.88rem; color: var(--muted); }
+</style>
+
+<main>
+<header style="display:grid;gap:8px">
+  <div class="eyebrow">Phase 3 ground transmitter · system design review · 10 Nov 2026</div>
+  <h1>How the 35 m offset Cassegrain and 85 kW source were reached</h1>
+  <p class="lede">Trade path, new parameter sweeps on the current code, and what the numbers do and do not support.</p>
+</header>
+
+<section class="verdict">
+  <h3>Bottom line</h3>
+  <ul>
+    {{VERDICT}}
+  </ul>
+</section>
+
+<section>
+  <h2>1. What was fixed before any trade</h2>
+  <div class="tbl"><table>
+    <tr><th>Item</th><th>Value</th><th>Why / source</th></tr>
+    <tr><td>Frequency, polarisation</td><td>5.8 GHz, LHCP</td><td>Project decision</td></tr>
+    <tr><td>Rectenna</td><td>12-panel wing, 35 m span, ~1 m chord, flat and level</td><td>Aircraft; panels never tilted</td></tr>
+    <tr><td>Coverage target</td><td>≥ 80 % of wing cells at 25–40 W/m² incident</td><td>25–35 W/m² shown infeasible (55 kft needs 93 kW, zero margin elsewhere; report/TOLERANCES.md §10)</td></tr>
+    <tr><td>Source power</td><td>85 kW cap at the container flange</td><td>Source hardware limit, an input to the trade, not an output of it</td></tr>
+    <tr><td>Feed line</td><td>0.75 dB</td><td>Oversized round guide up the tower (report/FEED_LINE.md); was 0.94 dB, which cost 3.2 kW</td></tr>
+    <tr><td>Mechanics</td><td>No moving feed or waveguide; only the sub moves</td><td>Project decision</td></tr>
+    <tr><td>Review envelope</td><td>55–75 kft, slant 0–20°, site 1300 m, wing along or across the slant</td><td>Range 15.5–22.9 km. Narrowed from the earlier 15–24 km × 0–30° study on 5 Nov.</td></tr>
+  </table></div>
+  <p class="note">Because 85 kW is a fixed cap, "optimal" in this review means: the cheapest antenna that meets the coverage target everywhere in the envelope under the cap, with the most margin.</p>
+</section>
+
+<section>
+  <h2>2. Decision path</h2>
+  <ol class="steps">
+    <li><span class="when">Early Oct</span><span><b>Round beam on a thin strip.</b> First Phase 3 sizing (1 × 29 m strip, 25–35 W/m², 90 %) needed 116 kW at 30 m. Diffraction sets the spot (≥ λR/D ≈ 23–34 m), and only about 1 % of the beam lands on the wing. That set the requirement change to 25–40 W/m² and 80 % coverage.</span></li>
+    <li><span class="when">Oct</span><span><b>Dish size, first pass.</b> 48 designs, 25–45 m × three dual-reflector types × fixed or refocused sub. Power fell steeply to about 35 m, then flattened: 133 kW at 25 m, 99 kW at 30 m, 88 kW at 35 m, 73–88 kW at 40 m. Refocusing the sub kept the curve falling. 35 m was picked as the knee.</span></li>
+    <li><span class="when">Oct</span><span><b>Feed line.</b> The oversized round-guide feed line (0.75 dB instead of 0.94 dB) took 4.3 % off every design.</span></li>
+    <li><span class="when">22–24 Oct</span><span><b>Architecture trade at 35 m</b> over 15–24 km × 0–30° (140 cases): 22 design points (offset Cassegrain, offset Gregorian, axisymmetric and dual-shaped Cassegrain × conical and dual-mode horns × focusing method). Dual-mode beat conical on every dish. Dual shaping and a fixed sub lost. The offset Gregorian led (132/140 cases under 85 kW, worst 93.2 kW). The offset Cassegrain had the lowest powers with the wing along the slant but needed 101–157 kW at 15–17 km with the wing across.</span></li>
+    <li><span class="when">5 Nov</span><span><b>Envelope narrowed to 55–75 kft and 20° slant.</b> The 24 km × 30° corner that drove the 140-case worst case is gone. The largest slant that keeps every altitude under 85 kW is about 22° (19° with a ±0.25 dB margin).</span></li>
+    <li><span class="when">7 Nov</span><span><b>Low-altitude wing-across fix.</b> The offset Cassegrain's 250–450 mm sub moves at short range add coma and one-plane defocus. Re-pointing the mount by 0.2–0.35° (or an adjustable across-plane focus) brings the wing-across cases from 130–197 kW to 70–74 kW robust (design model).</span></li>
+    <li><span class="when">9 Nov</span><span><b>Geometry and validation.</b> The OC geometry (F/D 1.01, flat sub, horn 25.9 m up) is Granet 2002 Example 1 scaled. Geometry trials span about 1 % in power. PyPO and our PO agree to 0.06 %, and the GO design model is within ±0.8 % of PO on power (1.1 % at the far corner).</span></li>
+    <li><span class="when">10 Nov</span><span><b>This review.</b> New sweeps of antenna type, horn, dish diameter and envelope on the review envelope with the current code (below).</span></li>
+  </ol>
+</section>
+
+<section>
+  <h2>3. Antenna type at 35 m</h2>
+  <div class="figs"><img src="{{IMG:1_antenna_type.png}}" alt="Worst-case source power by antenna type and wing heading, least and robust"><div class="cap">Free sub move per case (F2). 15 cases per heading: 55/60/65/70/75 kft × 0/10/20°. Robust = least power that keeps 80 % coverage for any common level error within ±0.25 dB.</div></div>
+  {{TYPE_TABLE}}
+  {{TYPE_TEXT}}
+</section>
+
+<section>
+  <h2>4. Dish diameter</h2>
+  <div class="figs"><img src="{{IMG:2_dish_diameter.png}}" alt="Worst-case power against dish diameter for the offset Cassegrain and Gregorian with two horn tapers"><div class="cap">Corner cases only (55 kft 0°, 55 kft 20°, 75 kft 20°, both headings): in the full 30-case runs these three cases set every design's worst case. Horn feed angle fixed (OC 14°, OG 20°); edge taper 12/14 dB and 22 dB.</div></div>
+  {{DIAM_TEXT}}
+</section>
+
+<section>
+  <h2>5. Horn: feed angle and edge taper</h2>
+  <div class="figs"><img src="{{IMG:3_horn_taper.png}}" alt="Heat maps of worst-case power against feed half-angle and edge taper"><div class="cap">35 m offset Cassegrain, dual-mode horn, flare S 0.12, geometry trial 18; corner cases. A 22° feed cone has no Mizuguchi (cross-pol-free) solution with this geometry, so the grid stops at 18°.</div></div>
+  {{HORN_TEXT}}
+</section>
+
+<section>
+  <h2>6. Power over the envelope, and is 85 kW the right source?</h2>
+  <div class="figs"><img src="{{IMG:4_power_vs_envelope.png}}" alt="Least source power over altitude and slant for both wing headings"><div class="cap">35 m offset Cassegrain, chosen horn (14°, 12 dB), least power, no re-pointing. Extended to 30° slant to show where the cap is crossed.</div></div>
+  <div class="figs"><img src="{{IMG:5_coverage_vs_power.png}}" alt="Coverage against source power at four cases"><div class="cap">Coverage at a fixed sub setting (each case's least-power setting) as the source power is raised. The curve peaks and then falls once the beam centre goes above 40 W/m², so a sub re-tune is needed to use extra power.</div></div>
+  {{POWER_TEXT}}
+</section>
+
+<section>
+  <h2>7. Physics checks</h2>
+  <ul>
+    {{PHYS}}
+  </ul>
+</section>
+
+<section>
+  <h2>8. Caveats for the review</h2>
+  <ul>
+    {{CAVEATS}}
+  </ul>
+</section>
+
+<section>
+  <h2>Method and build</h2>
+  <p class="note">{{METHOD}}</p>
+</section>
+</main>

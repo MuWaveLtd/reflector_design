@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+design/trade_best.json
+design/trade_rf_best.json
+*.egg-info/
+build/
+literature/
+.claude/
+*.csv
+# generated results: not kept in the repository
+results/
+designs/
+examples/
+hfss/
+validation/*.json
+validation/*.png
+/reflector_design/
+# presentation results (validation/presentation_results.py): local only, like every other result
+report/figures/*
+.ruff_cache/
+.pytest_cache/
+*.log

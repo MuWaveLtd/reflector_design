@@ -7,9 +7,9 @@ import threading
 import urllib.error
 import urllib.request
 
-from reflector_design.beamdesign import horn
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign import designer, em
+from beamdesign import horn
+from beamdesign.spec import Spec
+from beamdesign import designer, em
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -56,7 +56,7 @@ def load_design(folder, **override):
 
 @functools.lru_cache(maxsize=None)
 def _designed(items):
-    from reflector_design.beamdesign import design
+    from beamdesign import design
     thaw = lambda v: list(v) if isinstance(v, tuple) else v
     return design(Spec(**{k: thaw(v) for k, v in items}), verbose=False)
 
@@ -71,7 +71,7 @@ def designed(**spec):
 def api_server(root):
     """GUI server on a free local port serving the library under ``root``; yields ``call(path, body=None)`` that
     returns (status, parsed JSON) for GET (no body) or POST (JSON body), HTTP errors included."""
-    from reflector_design.beamdesign.gui.server import Library, Jobs, make_handler, _Server
+    from beamdesign.gui.server import Library, Jobs, make_handler, _Server
     lib = Library(root)
     httpd = _Server(("127.0.0.1", 0), make_handler(lib, Jobs(lib)))
     threading.Thread(target=httpd.serve_forever, daemon=True).start()

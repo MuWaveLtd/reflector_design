@@ -33,11 +33,11 @@ out to the -3 dB contour still has the whole wing inside the data.
 """
 import json, math, os, subprocess, sys
 import numpy as np
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.horn import use
-from reflector_design.beamdesign.nearfield import fresnel_map
-from reflector_design.beamdesign import designer
+from beamdesign import em
+from beamdesign.spec import Spec
+from beamdesign.horn import use
+from beamdesign.nearfield import fresnel_map
+from beamdesign import designer
 
 DISH_NAMES = {"offset_gregorian": "Offset Gregorian", "offset_cassegrain": "Offset Cassegrain", "cassegrain": "Cassegrain",
               "offset": "Offset paraboloid"}

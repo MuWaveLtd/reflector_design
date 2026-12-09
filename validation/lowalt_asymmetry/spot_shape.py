@@ -2,11 +2,11 @@
 today's, re-pointed and y-focus settings of the 35 m offset Cassegrain. Run from the repo root."""
 import json, math, os, sys
 
-from reflector_design.beamdesign import em
+from beamdesign import em
 sys.path.insert(0, os.getcwd())
 import numpy as np
-from reflector_design.beamdesign import trade
-from reflector_design.beamdesign.nearfield import fresnel_map
+from beamdesign import trade
+from beamdesign.nearfield import fresnel_map
 d = json.load(open(trade.DESIGNS["offset_cassegrain"]+"/design.json"))
 R = (55*304.8-1300)/math.cos(math.radians(20))
 spec = trade.envelope_spec(d["spec"], d["dish_diameter_m"], ranges=[R], angles=[20.0], headings=[0.0])

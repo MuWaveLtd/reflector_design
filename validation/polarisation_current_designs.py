@@ -13,11 +13,11 @@ Q is traced through each row's moved sub (pol.trace with T).
 """
 import json, math, os, sys
 import numpy as np
-from reflector_design.beamdesign import polarisation as pol
-from reflector_design.beamdesign.nearfield import Rectenna
-from reflector_design.beamdesign.geometries.common import case_values
-from reflector_design.beamdesign import design, designer
-from reflector_design.validation.dualmode_designs import CASES, VARIANTS, variant_spec
+from beamdesign import polarisation as pol
+from beamdesign.nearfield import Rectenna
+from beamdesign.geometries.common import case_values
+from beamdesign import design, designer
+from validation.dualmode_designs import CASES, VARIANTS, variant_spec
 
 
 def stats(ar):

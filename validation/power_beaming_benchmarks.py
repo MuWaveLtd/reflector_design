@@ -16,10 +16,10 @@ giving the published taper), the defocus direction (+-40 mm), the ground bounce 
 """
 import json, math, os
 import numpy as np
-from reflector_design.beamdesign import horn
-from reflector_design.beamdesign.nearfield import fresnel_map
-from reflector_design.beamdesign.geometries.offset import OffsetReflector
-from reflector_design.beamdesign import em
+from beamdesign import horn
+from beamdesign.nearfield import fresnel_map
+from beamdesign.geometries.offset import OffsetReflector
+from beamdesign import em
 
 F, D, FOC, R, P_TX = 9.73e9, 5.4, 2.0, 1046.0, 91.2e3
 RX_W, RX_H = 2.04, 2.18

@@ -7,11 +7,11 @@ its worst review-envelope cases, at each case's least-power (F2) sub setting fro
 import json, os, sys, warnings
 import numpy as np
 
-from reflector_design.validation import design_review_sweeps as drs
+from validation import design_review_sweeps as drs
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import trade                                                   # noqa: E402
-from reflector_design.validation import trade_study as ts          # noqa: E402
+from beamdesign import trade                                                   # noqa: E402
+from validation import trade_study as ts          # noqa: E402
 
 CASES = [(75, 20.0), (75, 0.0), (65, 10.0), (55, 0.0)]
 

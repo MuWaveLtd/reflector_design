@@ -1,9 +1,0 @@
-horn search D = 35 m: 4 evaluations, best 19.46 deg / 18.00 dB / S 0.062: 92.4 kW
-horn search D = 35 m: 8 evaluations, best 18.62 deg / 17.99 dB / S 0.060: 92.1 kW
-horn search D = 35 m: 13 evaluations, best 18.62 deg / 17.99 dB / S 0.060: 92.1 kW
-horn search D = 35 m: 18 evaluations, best 17.02 deg / 17.99 dB / S 0.072: 92.0 kW
-horn search D = 35 m: 21 evaluations, best 17.02 deg / 17.99 dB / S 0.072: 92.0 kW
-horn search D = 35 m: 25 evaluations, best 17.02 deg / 17.99 dB / S 0.072: 92.0 kW
-taper 14.0 dB: horn [18.482, 14.006, 0.05]  88.5 kW  spill 0.56 dB  meets=True
-taper 16.0 dB: horn [19.283, 16.004, 0.052]  90.7 kW  spill 0.51 dB  meets=True
-taper 18.0 dB: horn [17.018, 17.994, 0.072]  92.0 kW  spill 0.53 dB  meets=True

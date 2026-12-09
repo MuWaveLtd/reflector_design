@@ -9,8 +9,8 @@ import os
 import numpy as np
 import pytest
 
-from reflector_design.beamdesign import view3d
-from reflector_design.tests.helpers import api_server
+from beamdesign import view3d
+from helpers import api_server
 
 NAMES = ("offset", "offset_cassegrain", "cassegrain")
 

@@ -1,1 +1,0 @@
-cassegrain_fd0.40_sub2.0m_H2 same-settings: {'repro_max_abs_pct': 0.0, 'repro_inf_mismatch': 0, 'mode_matching': {'mean_pct': 2.62, 'min_pct': -0.22, 'max_pct': 3.641, 'inf_mismatch': 0, 'over_1pct': 129, 'n_cases': 140}, 'wc175': {'mean_pct': 0.026, 'min_pct': -0.258, 'max_pct': 0.125, 'inf_mismatch': 0, 'over_1pct': 0, 'n_cases': 140}}

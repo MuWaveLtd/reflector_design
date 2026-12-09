@@ -12,11 +12,11 @@ refl : SR40-A offset paraboloid (HFSS FE-BI and 3 other codes vs measurement) an
 import json, math, pathlib, sys
 import numpy as np
 
-from reflector_design.beamdesign import em, horn
+from beamdesign import em, horn
 REPO = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO))
-from reflector_design.beamdesign import polarisation as pol
-from reflector_design.beamdesign.nearfield import fresnel_map
+from beamdesign import polarisation as pol
+from beamdesign.nearfield import fresnel_map
 from scipy.special import i0
 
 OUT = REPO / "validation" / "literature_benchmarks.json"
@@ -229,7 +229,7 @@ class CosQ:
 
 
 def offset_directivity(D, clearance, f, q, point_deg=None, n=256):
-    from reflector_design.beamdesign.geometries.offset import OffsetReflector
+    from beamdesign.geometries.offset import OffsetReflector
     lo, hi = 5.0, 89.0
     for _ in range(60):                               # psi_e that gives focal length f
         mid = 0.5 * (lo + hi)
@@ -308,7 +308,7 @@ def bench_extra():
         th = np.array(fp.th); co = np.abs(np.array(fp.co)) ** 2
         lvl = 10 * np.log10(co / co[0])
         t12 = float(th[np.argmax(lvl < -12)])
-        from reflector_design.beamdesign.geometries.offset import OffsetReflector
+        from beamdesign.geometries.offset import OffsetReflector
         lo, hi = 5.0, 89.0
         for _ in range(60):
             mid = 0.5 * (lo + hi)
@@ -332,7 +332,7 @@ def bench_extra():
     S = a * a / (2 * lam * Rh)
     fp = horn.FeedPattern(a, S, dth=0.1)
     D, f, din = 1.059, 0.72675, 0.87270
-    from reflector_design.beamdesign.geometries.offset import OffsetReflector
+    from beamdesign.geometries.offset import OffsetReflector
     lo, hi = 5.0, 89.0
     for _ in range(60):
         mid = 0.5 * (lo + hi)
@@ -364,7 +364,7 @@ def bench_extra():
 
 
 def fresnel_points_c_grid(xs, ys, A, h, R, xm):
-    from reflector_design.beamdesign.nearfield import fresnel_points_c
+    from beamdesign.nearfield import fresnel_points_c
     X, Y = np.meshgrid(xm, xm, indexing="ij")
     return np.asarray(fresnel_points_c(xs, ys, A, h, R, X.ravel(), Y.ravel())).reshape(X.shape)
 

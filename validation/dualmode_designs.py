@@ -9,8 +9,8 @@ The design tool's own clearance check runs on the larger dual-mode horn (a block
     python -m validation.dualmode_designs [p1|p2|p3 ...]     -> validation/dualmode_designs_<case>.json
 """
 import json, os, sys
-from reflector_design.beamdesign import horn
-from reflector_design.beamdesign import Spec, design, em
+from beamdesign import horn
+from beamdesign import Spec, design, em
 
 CASES = {
     "p1": ("Phase 1: 0.7 m offset Gregorian, 200 W, 20 m", "designs/req_oct8/p1_200W_20m", 0.12),

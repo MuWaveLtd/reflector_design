@@ -5,7 +5,7 @@ import unittest
 from types import SimpleNamespace
 from unittest import mock
 
-from reflector_design.beamdesign import horn_opt
+from beamdesign import horn_opt
 
 try:
     import cma  # noqa: F401

@@ -11,15 +11,15 @@
 import json, math, os, unittest
 
 import numpy as np
-from reflector_design.beamdesign import em
-from reflector_design.tests.helpers import ROOT
-from reflector_design.beamdesign import horn
+from beamdesign import em
+from helpers import ROOT
+from beamdesign import horn
 
 
 class PereiraLink(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        from reflector_design.validation import pereira_link as p
+        from validation import pereira_link as p
         cls.p = p
         cls.ref = json.load(open(os.path.join(ROOT, "validation", "pereira", "pereira_link.json")))
 
@@ -64,7 +64,7 @@ class FeedModel(unittest.TestCase):
 
 class SubDiffractionPO(unittest.TestCase):
     def test_p1(self):
-        from reflector_design.validation.sub_diffraction_po import one
+        from validation.sub_diffraction_po import one
         folder = os.path.join(ROOT, "designs", "req_oct8", "p1_200W_20m")
         if not os.path.isdir(folder):                 # saved designs are local results, not in git
             self.skipTest("saved design req_oct8/p1_200W_20m not present")
@@ -76,7 +76,7 @@ class SubDiffractionPO(unittest.TestCase):
 
 class AlmaHolography(unittest.TestCase):
     def test_refocus_geometry(self):
-        from reflector_design.validation.alma_holography import geometry
+        from validation.alma_holography import geometry
         g = geometry(315.0)
         self.assertTrue(96.0 <= g["delta_f_mm"] <= 98.0, g)            # published delta_f ~ 96-98 mm (Fig. 3)
         self.assertAlmostEqual(g["residual_pp_mm"], 6.0, delta=0.5)      # published residual about +-3 mm
@@ -86,7 +86,7 @@ class AlmaHolography(unittest.TestCase):
 
 class SmaHolography(unittest.TestCase):
     def test_subreflector_refocus(self):
-        from reflector_design.validation import sma_holography as s
+        from validation import sma_holography as s
         geo = s.build()
         self.assertAlmostEqual(geo.Ds, 0.35, delta=0.002)                 # published sub diameter from the published a, c, M
         dzs = np.arange(0.030, 0.0451, 0.0005)

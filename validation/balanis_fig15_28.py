@@ -23,10 +23,10 @@ C3  The Phase 1 horns (32 deg half-angle, f/d_eq = 0.872): 22 dB / S 0.08 / 127.
 import math, pathlib, sys
 import numpy as np
 
-from reflector_design.beamdesign import em
+from beamdesign import em
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from reflector_design.beamdesign import horn
-from reflector_design.beamdesign.geometries.common import axisym_rays, aperture_efficiency
+from beamdesign import horn
+from beamdesign.geometries.common import axisym_rays, aperture_efficiency
 
 # ------------------------------------------------------------------ digitized chart
 # Read from the embedded figure image (PDF page index 883, 1096 x 1143 px) by pixel centre-line extraction, calibrated

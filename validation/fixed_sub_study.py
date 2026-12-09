@@ -9,7 +9,7 @@ beamdesign.tolerance.Design (the setting s = (dx, dz) is the offset Cassegrain a
 """
 import math
 import numpy as np
-from reflector_design.beamdesign.tolerance import Design
+from beamdesign.tolerance import Design
 
 FOLDER = "designs/range15_30/offset_cassegrain"
 CAP_KW = 85.0

@@ -1,6 +1,6 @@
-# Current development status (11 November 2026)
+# Historical development status snapshot (11 November 2026)
 
-Modelling is stopped. This file records where the work stands for hand-over. Figures come from the coordinator/optimiser
+This file is a historical handover snapshot, not the current source of truth. Figures come from the coordinator/optimiser
 notes; they were not re-run when this file was written, so check the named result folders before quoting them.
 
 ## Phase 3 (high-altitude aircraft, 5.8 GHz LHCP, 15-24 km, 0-30 deg slant)

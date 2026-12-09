@@ -4,11 +4,11 @@ import json, math, os
 import numpy as np
 import matplotlib
 
-from reflector_design.beamdesign import em, horn
+from beamdesign import em, horn
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from reflector_design.beamdesign import horn_mm
-from reflector_design.validation.pereira_link import OUT, A_H, RH_H, R_WG, F, L, feed
+from beamdesign import horn_mm
+from validation.pereira_link import OUT, A_H, RH_H, R_WG, F, L, feed
 
 PAPER = dict(marker="o", ms=3.5, ls="none", color="0.25", label="Pereira 2022 (measured, digitised)")
 

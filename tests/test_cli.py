@@ -1,7 +1,7 @@
 """The command line maps its flags to Spec fields (no design is run)."""
 import pytest
 
-from reflector_design.beamdesign.__main__ import build_parser, parse_freq, parse_power, spec_from_args
+from beamdesign.__main__ import build_parser, parse_freq, parse_power, spec_from_args
 
 
 def spec_for(*argv):

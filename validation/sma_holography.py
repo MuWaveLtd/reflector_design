@@ -21,7 +21,7 @@ and the paraxial estimate (f^2 / (R - f)) / (1 + 1 / M^2) for comparison.
 """
 import json, math, os
 import numpy as np
-from reflector_design.beamdesign.geometries.cassegrain import CassGeom
+from beamdesign.geometries.cassegrain import CassGeom
 
 D, FD, M = 6.0, 0.42, 33.33
 A_PLUS_C, C_MINUS_A = 4.847, 0.1454

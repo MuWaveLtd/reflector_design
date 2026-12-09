@@ -15,10 +15,10 @@ import time
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from reflector_design.beamdesign import core, po_dual, search
-import reflector_design.validation.trade_study as ts                                                      # noqa: E402
-from reflector_design.beamdesign import trade                          # noqa: E402
-from reflector_design.validation._common import DESIGNS                                       # noqa: E402
+from beamdesign import core, po_dual, search
+import validation.trade_study as ts                                                      # noqa: E402
+from beamdesign import trade                          # noqa: E402
+from validation._common import DESIGNS                                       # noqa: E402
 
 DEFAULT = str(DESIGNS / "trade" / "offset_gregorian_H2")
 # worst short-range cases first, then the OG's matrix worst case

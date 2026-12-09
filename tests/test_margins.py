@@ -13,8 +13,8 @@ import math
 import numpy as np
 import pytest
 
-from reflector_design.beamdesign import tolerance
-from reflector_design.beamdesign import margins, robust, search
+from beamdesign import tolerance
+from beamdesign import margins, robust, search
 
 LO, HI, FRAC, W, N = 25.0, 40.0, 0.8, 1.2, 2000
 DB = lambda x: 10 * math.log10(x)

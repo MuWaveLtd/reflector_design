@@ -30,13 +30,13 @@ from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
 
-from reflector_design.beamdesign import search
+from beamdesign import search
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import trade                                        # noqa: E402
-from reflector_design.validation.trade_study import make_spec                                 # noqa: E402
-from reflector_design.validation._common import DESIGNS, env_dir                              # noqa: E402
+from beamdesign import trade                                        # noqa: E402
+from validation.trade_study import make_spec                                 # noqa: E402
+from validation._common import DESIGNS, env_dir                              # noqa: E402
 
 TS4 = str(env_dir("TS4_TRADE", DESIGNS / "trade"))
 TSP5 = str(env_dir("TSP5_ROBUST", DESIGNS / "trade_robust"))
@@ -154,7 +154,7 @@ def run_one(key, workers, coarse):
 def spread(coarse):
     """Mechanism: robust.score spread_db (narrowest window holding 80 % of the cells; robust power is finite only if
     it is <= the band narrowed by 2 x 0.25 dB = 1.54 dB) at TS4's least-power setting and at the scan's robust best."""
-    from reflector_design.beamdesign import robust
+    from beamdesign import robust
     for key in KEYS:
         r = json.load(open(os.path.join(OUT, "%s_%gmm.json" % (key, 1e3 * coarse))))
         d = _load(TS4, key, "design.json")

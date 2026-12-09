@@ -3,11 +3,11 @@
 validation/og_astig.py). Least and robust power per case."""
 import json, math, os, sys, time
 
-from reflector_design.beamdesign import core, em, robust
+from beamdesign import core, em, robust
 sys.path.insert(0, os.getcwd())  # run from the repo root: python validation/lowalt_asymmetry/<script>.py
 import numpy as np
 from concurrent.futures import ProcessPoolExecutor
-from reflector_design.beamdesign import trade
+from beamdesign import trade
 ALTS = [55, 58, 61, 64, 67, 70, 75]; PSI = 20.0
 DS = [round(x, 7) for x in np.arange(-6e-4, 6.01e-4, 2e-5)]
 G = None

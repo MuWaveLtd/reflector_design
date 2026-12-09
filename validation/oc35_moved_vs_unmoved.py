@@ -7,13 +7,13 @@ peak, plus the absolute peak densities. Same model as validation/oc35_beam_radiu
 import json, math, os, sys, warnings
 import numpy as np
 
-from reflector_design.beamdesign import designer
+from beamdesign import designer
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import em                                                # noqa: E402
-from reflector_design.beamdesign.horn import use as horn_use                                        # noqa: E402
-from reflector_design.validation import design_review_optimised as dro                              # noqa: E402
-from reflector_design.validation.oc35_density_profile import cuts                                   # noqa: E402
+from beamdesign import em                                                # noqa: E402
+from beamdesign.horn import use as horn_use                                        # noqa: E402
+from validation import design_review_optimised as dro                              # noqa: E402
+from validation.oc35_density_profile import cuts                                   # noqa: E402
 
 ALT_KFT, ANG = float(os.environ.get("MV_ALT", "55")), 20.0
 

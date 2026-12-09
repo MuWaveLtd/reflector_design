@@ -43,22 +43,22 @@ names a study, to <root>/designs/<study>/<antenna>[_eval][_n]/ (the study name i
 name: letters, digits, '.', '_' and '-'), with the same files the command-line tool writes. Designs made in the
 GUI carry a gui_meta.json; only those can be renamed or deleted. The server binds to 127.0.0.1.
 """
-import fnmatch, gzip, json, math, os, re, sys, tempfile, time, signal, threading, uuid, shutil, mimetypes, traceback, webbrowser, zipfile
+import fnmatch, gzip, json, math, os, re, tempfile, time, signal, threading, uuid, shutil, mimetypes, webbrowser, zipfile
 import multiprocessing as mp
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse, parse_qs, quote
 
-from reflector_design.beamdesign import cad, granet, margins, nearfield, plot_export, pypo_link, sankey
+from beamdesign import cad, granet, margins, nearfield, plot_export, pypo_link, sankey
+from .job_worker import AUTO_PYPO_S, IN_PLACE, run_job
+from .storage import write_json_atomic
 
 PKG_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # folder holding the beamdesign package
-if PKG_DIR not in sys.path:                  # appended, not prepended: a stray file next to the package must not shadow the stdlib
-    sys.path.append(PKG_DIR)
 
-import reflector_design.beamdesign as beamdesign
-from reflector_design.beamdesign import view3d
-from reflector_design.beamdesign import rectenna_panels as rp
-from reflector_design.beamdesign import spec as spec_mod
-from reflector_design.beamdesign.spec import Spec, ANTENNAS
+import beamdesign
+from beamdesign import view3d
+from beamdesign import rectenna_panels as rp
+from beamdesign import spec as spec_mod
+from beamdesign.spec import Spec, ANTENNAS
 
 STATIC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
 SKIP_DIRS = {".git", "__pycache__", "node_modules", ".venv", "venv"}
@@ -167,14 +167,6 @@ def _glob_hit(rel, patterns):
         if fnmatch.fnmatchcase(rel, pat) or any(fnmatch.fnmatchcase("/".join(rel.split("/")[:i]), pat) for i in range(1, rel.count("/") + 1)):
             return True
     return False
-
-
-def write_json_atomic(path, obj):
-    """Write JSON through <path>.tmp and rename, so a crash or a concurrent reader never sees a truncated file."""
-    tmp = path + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as fh:
-        json.dump(obj, fh, indent=1)
-    os.replace(tmp, path)
 
 
 # ----------------------------------------------------------------------------- library
@@ -569,62 +561,6 @@ def _rect_label(s):
 
 
 # ----------------------------------------------------------------------------- jobs
-def _cancel_watch(ev):
-    """Child-side cancel (Windows has no process groups): stop the worker pool, then exit."""
-    ev.wait()
-    for c in mp.active_children():
-        try:
-            c.terminate()
-        except Exception:
-            pass
-    os._exit(3)
-
-
-IN_PLACE = dict(pypo="PyPO check", margins="margins analysis")   # job kinds that write into an existing design folder
-AUTO_PYPO_S = 600          # a finished design is checked through PyPO automatically when the estimate is below this
-
-
-def _job_main(kind, payload, out_dir, label, q, cancel_ev=None):
-    """Runs in a child process (its own process group, so Cancel also stops the worker pool).
-    Results are written to <out_dir>.tmp and renamed only when complete."""
-    if hasattr(os, "setsid"):
-        try:
-            os.setsid()
-        except OSError:
-            pass
-    if cancel_ev is not None:
-        threading.Thread(target=_cancel_watch, args=(cancel_ev,), daemon=True).start()
-    tmp = out_dir + ".tmp"
-    try:
-        log = lambda m: q.put(("log", m))
-        if kind == "pypo":                                     # out_dir is the design folder; results go to <design>/pypo/
-            pypo_link.run(out_dir, log=log)
-            q.put(("done", out_dir))
-            return
-        if kind == "margins":                                  # out_dir is the design folder; writes <design>/margins.json
-            a = payload["args"]
-            res = margins.analyse(out_dir, a["delta_db"], a["mdeg"], a["sub_mm"], a["n_dir"], a["settings"], log=log)
-            margins.write(res, out_dir)
-            log("margins written (%.0f s)" % res["elapsed_s"])
-            q.put(("done", out_dir))
-            return
-        from reflector_design.beamdesign import Spec, design, evaluate_existing, write
-        if kind == "run":
-            spec = Spec(**payload["spec"])
-            d = design(spec, verbose=False, log=log)
-        else:
-            d = evaluate_existing(payload["design"], payload.get("overrides"), log=log)
-        write(d, tmp)
-        write_json_atomic(os.path.join(tmp, "gui_meta.json"), dict(label=label, created=time.time(), kind=kind,
-                                                                    source=payload.get("source_id"), note=payload.get("note", "")))
-        os.replace(tmp, out_dir)
-        q.put(("done", out_dir))
-    except Exception as exc:                                  # report everything to the GUI
-        shutil.rmtree(tmp, ignore_errors=True)
-        q.put(("log", traceback.format_exc(limit=3)))
-        q.put(("error", "%s: %s" % (type(exc).__name__, exc)))
-
-
 class Jobs:
     """Background design jobs: queued, at most MAX_RUNNING at a time, each in its own process."""
     MAX_RUNNING = 2
@@ -721,7 +657,7 @@ class Jobs:
                 if job["status"] == "cancelled":
                     return
                 q, ev = self.ctx.Queue(), self.ctx.Event()
-                p = self.ctx.Process(target=_job_main, args=(kind, payload, out_dir, label, q, ev), daemon=False)
+                p = self.ctx.Process(target=run_job, args=(kind, payload, out_dir, label, q, ev), daemon=False)
                 job["_proc"], job["_ev"] = p, ev
                 job["status"], job["started"] = "running", time.time()
             p.start()

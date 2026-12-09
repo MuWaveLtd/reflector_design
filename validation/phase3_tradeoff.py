@@ -31,7 +31,7 @@ def tag(ant, fixed, D):
 
 def one(args):
     root, ant, fixed, D = args
-    from reflector_design.beamdesign import Spec, design, write
+    from beamdesign import Spec, design, write
     out = os.path.join(root, tag(ant, fixed, D))
     if os.path.exists(os.path.join(out, "design.json")):
         return out, "done before"
@@ -79,8 +79,8 @@ def collect(root):
 
 
 def report(root, out):
-    from reflector_design.validation.presentation_results import _fig, _save
-    from reflector_design.beamdesign.plot_export import PALETTE
+    from validation.presentation_results import _fig, _save
+    from beamdesign.plot_export import PALETTE
     rows = collect(root)
     ok = [r for r in rows if r["meets"]]
     # Pareto front over (D, P): no other meeting design is both smaller-or-equal and lower-or-equal power

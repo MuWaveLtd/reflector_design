@@ -19,9 +19,9 @@ P8  Phase 1 offset Gregorian: GO polarisation tracing + Fresnel vs full vector P
 import json, math, pathlib, sys, time
 import numpy as np
 
-from reflector_design.beamdesign import em, horn
+from beamdesign import em, horn
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from reflector_design.beamdesign import polarisation as pol
+from beamdesign import polarisation as pol
 from scipy.special import j1, jvp
 
 
@@ -36,14 +36,14 @@ class _G:
     pass
 
 # P6 offset paraboloid squint
-from reflector_design.beamdesign.geometries import offset as offmod
+from beamdesign.geometries import offset as offmod
 
 # P7 Mizugutch offset Gregorian (Phase 1 design)
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from reflector_design.validation.phase1_dual_po import _setup
+from validation.phase1_dual_po import _setup
 
 # P8 GO polarisation + Fresnel vs vector PO at the Phase 1 rectenna (20 m), sub at the design position
-from reflector_design.beamdesign.geometries.common import case_values
+from beamdesign.geometries.common import case_values
 
 
 def main():
@@ -100,7 +100,7 @@ def main():
             g = _G(); g.f = 1.0
             fpr = fp_real
         else:
-            from reflector_design.beamdesign.geometries.cassegrain import CassGeom
+            from beamdesign.geometries.cassegrain import CassGeom
             g = CassGeom(10.0, 0.35, 22.0, 0.6)
             fpr = horn.feed(22.0, 14.0, 0.12)
         rb = pol.trace(kind, g, pol.balanced_feed(fpr), thmax)

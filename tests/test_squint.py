@@ -2,8 +2,8 @@
 LHCP out from the RHCP horn) must be where the vector PO puts the spot (report/SQUINT_FIX.md)."""
 import json, math, os, unittest
 import numpy as np
-from reflector_design.tests.helpers import ROOT, load_design, requires_design
-from reflector_design.beamdesign import po_dual
+from helpers import ROOT, load_design, requires_design
+from beamdesign import po_dual
 
 FOLDER = os.path.join(ROOT, "designs", "v4_phase1_1m_5-25m_200W", "offset")
 

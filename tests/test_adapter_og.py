@@ -2,8 +2,8 @@
 evaluate() is the golden file's job (tests/test_golden_designs.py); this checks the adapter's own contract."""
 import unittest
 
-from reflector_design.beamdesign.geometries import offset_gregorian as og
-from reflector_design.tests.helpers import load_design as load, requires_design
+from beamdesign.geometries import offset_gregorian as og
+from helpers import load_design as load, requires_design
 
 
 @requires_design("designs/req_oct8/p1_200W_20m")

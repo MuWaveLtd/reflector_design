@@ -16,8 +16,8 @@ import unittest
 
 import pytest
 
-from reflector_design.tests.helpers import ROOT, requires_design
-from reflector_design.beamdesign import designer
+from helpers import ROOT, requires_design
+from beamdesign import designer
 
 pytestmark = pytest.mark.slow
 

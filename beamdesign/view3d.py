@@ -58,7 +58,7 @@ MAX_CACHED_DESIGNS = 6    # re-built designs (with their scene, beams and densit
 OFFSET_TYPES = ("offset_gregorian", "offset_cassegrain", "offset")
 
 _lock = threading.Lock()
-_compute = threading.RLock()   # em.cfg and the horn model are module-global: one design is computed at a time
+_compute = threading.RLock()   # guards compound scene/beam cache updates
 _cache = OrderedDict()   # (folder, mtime) -> {"design": tolerance.Design or exception, "json": design.json dict,
 #                          "scene": dict, "beam": {i: dict}, "dens": {i: (S array, lo, hi) or None}}
 
@@ -514,7 +514,7 @@ def _setting(des, row):
 def _case_state(folder, i):
     """(entry, design, operating row, case, field of the saved setting) of operating case i of the folder's design. Raises
     RuntimeError if the design cannot be re-built or its saved setting is infeasible, ValueError for a bad case index.
-    The caller holds _compute (em.cfg and the horn model are module-global)."""
+    The caller holds _compute while reading or updating the scene/beam caches."""
     ent = _entry(folder)
     des = _design(folder, ent)
     if isinstance(des, Exception):
@@ -523,7 +523,7 @@ def _case_state(folder, i):
         raise ValueError("no operating case %d" % i)
     row, case = des.rows[i], des.cases[i]
     from . import horn
-    em.set_frequency(des.spec.freq_hz)                           # another design may have changed the globals since
+    em.set_frequency(des.spec.freq_hz)
     horn.use(des.spec.horn_type, des.spec.feed_model, des.spec.horn_input_radius_m)
     fld = des.field(_setting(des, row), case)
     if fld is None:

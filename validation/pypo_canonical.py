@@ -30,10 +30,10 @@ shared between the two codes except the problem statement.
 import json, math, os, sys, time
 import numpy as np
 
-from reflector_design.beamdesign import po_dual
-from reflector_design.beamdesign.geometries import common
-from reflector_design.beamdesign.pypo_link import pypo, System, MM
-from reflector_design.beamdesign import em
+from beamdesign import po_dual
+from beamdesign.geometries import common
+from beamdesign.pypo_link import pypo, System, MM
+from beamdesign import em
 
 FREQ = 5.8e9
 THREADS = os.cpu_count() or 4

@@ -10,12 +10,12 @@ import unittest
 
 import numpy as np
 
-from reflector_design.beamdesign import nearfield
-from reflector_design.beamdesign.geometries import _og_kernels as K
-from reflector_design.beamdesign.geometries import offset_cassegrain as oc
-from reflector_design.beamdesign.geometries import offset_gregorian as og
-from reflector_design.beamdesign.surface_map import SurfaceMap
-from reflector_design.beamdesign import Spec, em
+from beamdesign import nearfield
+from beamdesign.geometries import _og_kernels as K
+from beamdesign.geometries import offset_cassegrain as oc
+from beamdesign.geometries import offset_gregorian as og
+from beamdesign.surface_map import SurfaceMap
+from beamdesign import Spec, em
 
 
 def _geometries():

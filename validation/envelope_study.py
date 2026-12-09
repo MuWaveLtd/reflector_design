@@ -26,11 +26,11 @@ import os
 import sys
 import time
 
-from reflector_design.beamdesign import horn
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign import designer, em
-from reflector_design.validation._common import load_json, pmap, save_json
-from reflector_design.validation._specs import PHASE3_ANGLES_DEG, PHASE3_FIXED, PHASE3_RANGES_M, SOURCE_CAP_W
+from beamdesign import horn
+from beamdesign.spec import Spec
+from beamdesign import designer, em
+from validation._common import load_json, pmap, save_json
+from validation._specs import PHASE3_ANGLES_DEG, PHASE3_FIXED, PHASE3_RANGES_M, SOURCE_CAP_W
 
 DESIGNS = dict(offset_cassegrain="designs/compare35_newphysics/offset_cassegrain",
                cassegrain="designs/compare35_newphysics/cassegrain")

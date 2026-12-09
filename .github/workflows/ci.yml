@@ -2,32 +2,35 @@ name: ci
 
 on:
   push:
-    branches-ignore: [main]
   pull_request:
   workflow_dispatch:
-    inputs:
-      goldens:
-        description: "Run the golden-design gate (slow, ~1 min serial) instead of the fast suite"
-        type: boolean
-        default: false
 
 jobs:
   fast:
-    if: ${{ !inputs.goldens }}
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            python: "3.10"
+          - os: ubuntu-latest
+            python: "3.12"
+          - os: ubuntu-latest
+            python: "3.14"
+          - os: windows-latest
+            python: "3.12"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python }}
           cache: pip
       - run: pip install -e .[dev]
       - run: ruff check .
       - run: pytest -m "not slow and not gui and not pypo" -n auto
 
-  goldens:
-    # Manual only: pins every reflector type to REL 1e-5 (tests/golden_designs.json); needs the tracked designs/ files.
-    if: ${{ github.event_name == 'workflow_dispatch' && inputs.goldens }}
+  golden-designs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -37,3 +40,16 @@ jobs:
           cache: pip
       - run: pip install -e .[dev]
       - run: pytest -q tests/test_golden_designs.py -n auto
+
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e .[dev]
+      - run: python -m build
+      - run: python -m pip install --no-deps --target "$RUNNER_TEMP/beamdesign-wheel" dist/*.whl
+      - run: PYTHONPATH="$RUNNER_TEMP/beamdesign-wheel" python -c "from importlib.resources import files; gui = files('beamdesign.gui'); assert gui.joinpath('library_groups.json').is_file(); assert gui.joinpath('static', 'index.html').is_file()"

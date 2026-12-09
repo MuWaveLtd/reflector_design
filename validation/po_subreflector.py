@@ -36,9 +36,9 @@ import argparse, math, pathlib, sys, time
 import numpy as np
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from reflector_design.beamdesign import em                                           # noqa: E402
-from reflector_design.beamdesign.horn import feed, X11                               # noqa: E402
-from reflector_design.beamdesign.losses import diffraction_loss                      # noqa: E402
+from beamdesign import em                                           # noqa: E402
+from beamdesign.horn import feed, X11                               # noqa: E402
+from beamdesign.losses import diffraction_loss                      # noqa: E402
 
 ETA = 4e-7 * math.pi * em.C0                                        # free-space impedance (ohm)
 FREQ = 5.79e9
@@ -367,13 +367,13 @@ def db(x):
 
 # ============================================================== design cases
 def spec_():
-    from reflector_design.beamdesign.spec import Spec
+    from beamdesign.spec import Spec
     return Spec(power_w=200, freq_hz=FREQ, distances_m=[10.0], antenna="offset_gregorian").validate()
 
 
 def og_case(choice, D=0.9, h_sub=None, h_main=None, models=("ff0", "ff", "mouth", "nf"), senses=(1, -1), geo_fp=None,
             cone=True):
-    from reflector_design.beamdesign.geometries import offset_gregorian as og
+    from beamdesign.geometries import offset_gregorian as og
     lam = em.cfg.lam
     geo, fp, info = geo_fp or og.make(spec_(), D, choice)
     t = time.time()
@@ -397,8 +397,8 @@ def og_case(choice, D=0.9, h_sub=None, h_main=None, models=("ff0", "ff", "mouth"
 
 def cass_case(D, args=("equal_blockage", 0.0, 38.0, 10.0, 0.08, 0.35), h_sub=None, h_main=None,
               models=("ff0", "ff", "mouth", "nf"), senses=(1,), geo=None):
-    from reflector_design.beamdesign.geometries import cassegrain as cg
-    from reflector_design.beamdesign.geometries.common import axisym_rays, aperture_efficiency
+    from beamdesign.geometries import cassegrain as cg
+    from beamdesign.geometries.common import axisym_rays, aperture_efficiency
     lam = em.cfg.lam
     if geo is None:
         geo, fp, info = cg.make_raised(spec_(), D, *args)
@@ -584,7 +584,7 @@ def check_prime_focus(D=2.0, f_over_D=0.35, horn=(60.0, 12.0, 0.08), h_main=None
 def check_table84(quick=False):
     """V7: reproduce Table 8-4's own parameters: on-axis Cassegrain, f_eff/D = 1.0 (theta0 = 28.07 deg), 10 lambda
     sub, CP feed with 10 dB and 15 dB taper at theta0 (book: 0.58 and 0.45 dB)."""
-    from reflector_design.beamdesign.geometries import cassegrain as cg
+    from beamdesign.geometries import cassegrain as cg
     lam = em.cfg.lam
     th0 = math.degrees(2 * math.atan(0.25))
     rows = []
@@ -605,7 +605,7 @@ def aperture_profile(scales=(1, 2, 3)):
     aperture (ff0 feed) for the frequency-scaled geometry of V4. GO is the equivalent paraboloid (Mizugutch
     geometry: feed angle theta maps to r = 2 f_eq tan(theta/2)), amplitude sqrt(U_co(theta)) cos^2(theta/2).
     Shows where the PO-GO gain difference sits (the sub-edge Fresnel ripple) and how it narrows with size."""
-    from reflector_design.beamdesign.geometries import offset_gregorian as og
+    from beamdesign.geometries import offset_gregorian as og
     em.set_frequency(FREQ)
     geo, _, _ = og.make(spec_(), 0.9, (32.0, 22.0, 0.08))
     print("V4b PO/GO aperture-field magnitude, azimuthal mean in bins of 0.05 r/R (normalised to r < 0.3):")
@@ -640,7 +640,7 @@ def run_checks(quick=False):
         check_plate(fp, 6.0, 9.6, models=("ff0",), near=False)
         check_plate(fp, 12.0, 19.2, models=("ff0",), h=lam / 8, near=False)
     # V3 mesh convergence and V4 GO limit, on the Phase 1 offset Gregorian
-    from reflector_design.beamdesign.geometries import offset_gregorian as og
+    from beamdesign.geometries import offset_gregorian as og
     built = og.make(spec_(), 0.9, (32.0, 22.0, 0.08))
     print("V3 mesh convergence (Phase 1 offset Gregorian, ff0, LHCP+RHCP):")
     for hs, hm in ((8, 2.0), (12, 2.5), (16, 2.5), (12, 4.0)):

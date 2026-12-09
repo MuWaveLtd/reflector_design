@@ -59,8 +59,8 @@ def pypo():
     """PyPO modules, imported once; {'error': ...} when it cannot be imported."""
     global _mods
     if _mods is None:
-        src = os.environ.get("PYPO_SRC", r"D:\PyPO-src\src")
-        if os.path.isdir(src) and src not in sys.path:
+        src = os.environ.get("PYPO_SRC")
+        if src and os.path.isdir(src) and src not in sys.path:
             sys.path.insert(0, src)
         try:
             import PyPO

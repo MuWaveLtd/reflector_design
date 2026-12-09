@@ -10,9 +10,9 @@ import math
 import os
 import unittest
 
-from reflector_design.beamdesign import designer
-from reflector_design.tests.helpers import ROOT
-from reflector_design.validation import trade_study as TS
+from beamdesign import designer
+from helpers import ROOT
+from validation import trade_study as TS
 
 BASE_OK = os.path.isdir(os.path.join(ROOT, "designs/compare35_newphysics/cassegrain"))
 
@@ -60,8 +60,8 @@ class Ranking(unittest.TestCase):
 @unittest.skipUnless(BASE_OK, "compare35 base designs not present")
 class Freeze(unittest.TestCase):
     def test_kildal_freeze(self):
-        from reflector_design.beamdesign import em
-        from reflector_design.beamdesign.losses import kildal_optimum
+        from beamdesign import em
+        from beamdesign.losses import kildal_optimum
         p = dict(antenna="cassegrain", horn="H2", fd=0.35, sub="kildal")
         sd = TS.spec_dict(p, [20e3], [0.0], [0.0])
         choice = ["kildal", 0.0, 38.0, 16.0, 0.12]

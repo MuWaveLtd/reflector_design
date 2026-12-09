@@ -1,6 +1,0 @@
-  variant (64, 3, 0) 109.2 kW
-  variant (256, 6, 1) 109.2 kW
-  variant (128, 4, 2) 109.3 kW
-offset_cassegrain  30.0 m -> D:\reflector_design\designs\phase3_scoping\offset_cassegrain_30m  109.2 kW  (512 s)
-  variant (64, 3, 0) 96.4 kW
-  variant (256, 6, 1) 96.4 kW

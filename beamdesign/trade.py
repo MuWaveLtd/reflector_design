@@ -62,9 +62,10 @@ from . import em
 from . import horn
 from . import robust
 from .spec import Spec
+from .presets import PHASE3_FREQ_HZ, PHASE3_LINE_LOSS_DB
 
 # Phase 3 envelope and fixed inputs (CLAUDE.md fixed decisions; set explicitly, the Spec defaults differ)
-PHASE3 = dict(freq_hz=5.8e9, line_loss_db=0.75)
+PHASE3 = dict(freq_hz=PHASE3_FREQ_HZ, line_loss_db=PHASE3_LINE_LOSS_DB)
 RANGES_M = [1e3 * k for k in range(15, 25)]          # 15-24 km propagation distance
 ANGLES_DEG = [0.0, 5.0, 10.0, 15.0, 20.0, 25.0, 30.0]  # slant from vertical
 HEADINGS_DEG = [0.0, 90.0]                           # wing span along / across the slant direction

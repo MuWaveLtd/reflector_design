@@ -13,9 +13,9 @@ import math
 import unittest
 from unittest import mock
 
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign import designer
+from beamdesign import em
+from beamdesign.spec import Spec
+from beamdesign import designer
 
 
 def _spec(antenna, **kw):

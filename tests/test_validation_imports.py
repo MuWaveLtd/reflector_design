@@ -16,7 +16,7 @@ import types
 
 import pytest
 
-from reflector_design.tests.helpers import ROOT
+from helpers import ROOT
 
 sys.path.insert(0, os.path.join(ROOT, "validation"))   # run_gregorian_validation etc. import siblings by bare name
 
@@ -39,7 +39,7 @@ TESTS = sorted(os.path.basename(f)[:-3] for f in glob.glob(os.path.join(ROOT, "t
 def _bd_modules():
     """name -> module for every beamdesign module (imported, so aliases bound by the scripts resolve)."""
     import pkgutil
-    import reflector_design.beamdesign as beamdesign
+    import beamdesign
     out = {}
     for m in pkgutil.walk_packages(beamdesign.__path__, "beamdesign."):
         if ".gui" in m.name:

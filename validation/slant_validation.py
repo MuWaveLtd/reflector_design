@@ -8,11 +8,11 @@ Rayleigh-Sommerfeld kernel (1/r, obliquity, no Fresnel expansion).
 import math, pathlib, sys
 import numpy as np
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.nearfield import Rectenna
-from reflector_design.beamdesign.geometries import offset as off
-from reflector_design.beamdesign.geometries.common import case_values
+from beamdesign import em
+from beamdesign.spec import Spec
+from beamdesign.nearfield import Rectenna
+from beamdesign.geometries import offset as off
+from beamdesign.geometries.common import case_values
 
 
 def main():

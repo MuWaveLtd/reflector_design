@@ -6,11 +6,11 @@ import numpy as np
 import pytest
 from scipy import special
 
-from reflector_design.beamdesign import struts
-from reflector_design.beamdesign.geometries import offset as of
-from reflector_design.beamdesign import em, schematic
-from reflector_design.beamdesign.geometries import cassegrain as cg
-from reflector_design.tests.helpers import phase1_spec
+from beamdesign import struts
+from beamdesign.geometries import offset as of
+from beamdesign import em, schematic
+from beamdesign.geometries import cassegrain as cg
+from helpers import phase1_spec
 
 
 @pytest.mark.parametrize("x", [0.05, 1.0, 3.8317, 7.5, 12.0])

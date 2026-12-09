@@ -20,6 +20,9 @@ against Table 7-4 (10 dB k-space values to 4 decimals) and Table 7-5.
 import cmath
 import functools
 import math
+from contextlib import contextmanager
+from contextvars import ContextVar
+from dataclasses import dataclass, replace
 from . import em
 from .em import j0, j1
 
@@ -28,9 +31,21 @@ X01_TM = 2.404825558
 X11_TM = 3.831705970
 HORN_KINDS = ("conical", "dual_mode")
 FEED_MODELS = ("analytic", "mode_matching")
-_KIND = ["conical"]          # current horn kind (set once per design from the spec, see use())
-_MODEL = ["analytic"]        # current feed-pattern model (Spec.feed_model)
-_GUIDE = [None]              # current horn input guide radius (m; Spec.horn_input_radius_m), None = 1.17 f_c sizing
+
+
+@dataclass(frozen=True)
+class _Configuration:
+    kind: str = "conical"
+    model: str = "analytic"
+    guide_radius: float | None = None
+    physics: str = "full"
+
+
+_CONFIGURATION = ContextVar("beamdesign_horn_configuration", default=_Configuration())
+
+
+def _configuration():
+    return _CONFIGURATION.get()
 
 
 def use(kind, model="analytic", guide_radius=None):
@@ -49,11 +64,10 @@ def use(kind, model="analytic", guide_radius=None):
         raise ValueError("feed model must be one of %s" % (FEED_MODELS,))
     if guide_radius is not None and not guide_radius > 0:
         raise ValueError("guide radius must be > 0 m")
-    _KIND[0], _MODEL[0], _GUIDE[0] = kind, model, guide_radius
+    _CONFIGURATION.set(replace(_configuration(), kind=kind, model=model, guide_radius=guide_radius))
 
 
 PHYSICS = ("full", "legacy")
-_PHYS = ["full"]
 
 
 def use_physics(mode):
@@ -63,11 +77,37 @@ def use_physics(mode):
     obliquity, phase-centre search capped at 3 lambda, first-order step), so old results reproduce exactly."""
     if mode not in PHYSICS:
         raise ValueError("horn physics must be one of %s" % (PHYSICS,))
-    _PHYS[0] = mode
+    _CONFIGURATION.set(replace(_configuration(), physics=mode))
 
 
 def legacy():
-    return _PHYS[0] == "legacy"
+    return _configuration().physics == "legacy"
+
+
+@contextmanager
+def configuration_context(kind="conical", model="analytic", guide_radius=None, physics="full"):
+    """Temporarily configure horn calculations in this thread or async context."""
+    if kind not in HORN_KINDS:
+        raise ValueError("horn kind must be one of %s" % (HORN_KINDS,))
+    if model not in FEED_MODELS:
+        raise ValueError("feed model must be one of %s" % (FEED_MODELS,))
+    if guide_radius is not None and not guide_radius > 0:
+        raise ValueError("guide radius must be > 0 m")
+    if physics not in PHYSICS:
+        raise ValueError("horn physics must be one of %s" % (PHYSICS,))
+    token = _CONFIGURATION.set(_Configuration(kind, model, guide_radius, physics))
+    try:
+        yield
+    finally:
+        _CONFIGURATION.reset(token)
+
+
+def _snapshot_context():
+    return _configuration()
+
+
+def _restore_context(configuration):
+    _CONFIGURATION.set(configuration)
 
 
 def _y(chi, a, te):
@@ -402,8 +442,9 @@ def dual_mode_alpha(theta0_deg, taper_db, S):
 def feed(theta0_deg, taper_db, S, kind=None, model=None):
     """Cached FeedPattern for a horn giving taper_db at theta0 (current frequency; kind, model and input guide radius:
     current use()). The guide radius is part of the key and is stored on the pattern (fp.guide_radius)."""
-    kind, model = kind or _KIND[0], model or _MODEL[0]
-    key = (round(em.cfg.freq), theta0_deg, taper_db, S, kind, _PHYS[0], model, _GUIDE[0])
+    config = _configuration()
+    kind, model = kind or config.kind, model or config.model
+    key = (round(em.cfg.freq), theta0_deg, taper_db, S, kind, config.physics, model, config.guide_radius)
     if key not in _CACHE:
         if model == "mode_matching":
             from . import horn_mm
@@ -419,8 +460,8 @@ def feed(theta0_deg, taper_db, S, kind=None, model=None):
             _CACHE[key] = FeedPattern(a, S, theta0_deg=theta0_deg, kind=kind, alpha=al)
         else:
             _CACHE[key] = FeedPattern(horn_for_taper(theta0_deg, -abs(taper_db), S), S, theta0_deg=theta0_deg)
-        if _GUIDE[0] is not None:
-            _CACHE[key].guide_radius = _GUIDE[0]
+        if config.guide_radius is not None:
+            _CACHE[key].guide_radius = config.guide_radius
     return _CACHE[key]
 
 

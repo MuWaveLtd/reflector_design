@@ -12,9 +12,9 @@ the table value is P x 10^((L_PO - L_table) / 10) (first order: PO also reshapes
     python -m validation.sub_diffraction_po [design folder ...]     -> validation/sub_diffraction_po.json
 """
 import json, os, sys
-from reflector_design.beamdesign import po_dual
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign import designer, em, horn
+from beamdesign import po_dual
+from beamdesign.spec import Spec
+from beamdesign import designer, em, horn
 
 DEFAULT = ["designs/req_oct8/p1_200W_20m", "designs/presentation_oct/phase2_offset_gregorian_5m_160m",
            "designs/compare35_newphysics/offset_cassegrain", "designs/compare35_newphysics/offset_gregorian"]

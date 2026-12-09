@@ -5,9 +5,9 @@ import os
 import tempfile
 import unittest
 
-from reflector_design.beamdesign import tolerance
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign import designer
+from beamdesign import tolerance
+from beamdesign.spec import Spec
+from beamdesign import designer
 
 
 class NullChoice(unittest.TestCase):

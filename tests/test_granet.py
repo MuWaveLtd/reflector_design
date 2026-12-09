@@ -2,10 +2,10 @@
 import unittest
 
 
-from reflector_design.beamdesign import Spec
-from reflector_design.tests.helpers import phase1_spec
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.geometries import offset_gregorian as og
+from beamdesign import Spec
+from helpers import phase1_spec
+from beamdesign import em
+from beamdesign.geometries import offset_gregorian as og
 
 
 class GranetOffsetDual(unittest.TestCase):
@@ -21,8 +21,8 @@ class GranetOffsetDual(unittest.TestCase):
         return full
 
     def test_all_twelve_options_reproduce_table_5(self):
-        from reflector_design.beamdesign import granet as gr
-        from reflector_design.validation.granet_benchmark import TABLE5
+        from beamdesign import granet as gr
+        from validation.granet_benchmark import TABLE5
         for ex, p in TABLE5.items():
             full = self._full(p)
             for opt, need in gr.OPTIONS.items():
@@ -31,12 +31,12 @@ class GranetOffsetDual(unittest.TestCase):
                     self.assertLess(abs(g[k] - v) / max(abs(v), 1.0), 5e-4, (ex, opt, k))
 
     def test_non_physical_design_is_rejected(self):
-        from reflector_design.beamdesign import granet as gr
+        from beamdesign import granet as gr
         with self.assertRaises(ValueError):
             gr.design(gr.GREGORIAN, 1, Dm=100.0, F=82.8, h=58.7, beta=5.4, Dsx=-15.0)
 
     def test_traced_geometry_matches_granet_examples(self):
-        from reflector_design.validation.granet_benchmark import compare_geometry
+        from validation.granet_benchmark import compare_geometry
         saved = og.PSIE_MAIN
         try:
             for ex in (1, 2, 3, 4):                                   # Cassegrain 1, 3; Gregorian 2, 4
@@ -54,7 +54,7 @@ class GranetOffsetDual(unittest.TestCase):
             og.PSIE_MAIN = saved
 
     def test_closed_form_solve_matches_numerical_search(self):
-        from reflector_design.validation.granet_benchmark import TABLE5, solve_like_make
+        from validation.granet_benchmark import TABLE5, solve_like_make
         saved = og.PSIE_MAIN
         try:
             for ex in (1, 2):
@@ -67,7 +67,7 @@ class GranetOffsetDual(unittest.TestCase):
             og.PSIE_MAIN = saved
 
     def test_offset_cassegrain_design(self):
-        from reflector_design.beamdesign.geometries import offset_cassegrain as oc
+        from beamdesign.geometries import offset_cassegrain as oc
         spec = Spec(power_w=1e9, freq_hz=5.79e9, distances_m=[160], antenna="offset_cassegrain").validate()
         self.assertEqual(spec.horn_theta0_deg, [14.0, 18.0, 22.0])        # antenna-specific feed-cone default
         geo, fp, info = oc.make(spec, 5.0, (18.0, 18.0, 0.12))
@@ -87,8 +87,8 @@ class GranetOffsetDual(unittest.TestCase):
         self.assertIn("hyperboloid", d["curves"][1]["structure"])
 
     def test_table_2_points_match_the_trace(self):
-        from reflector_design.beamdesign import granet as gr
-        from reflector_design.validation.granet_benchmark import compare_geometry
+        from beamdesign import granet as gr
+        from validation.granet_benchmark import compare_geometry
         saved = og.PSIE_MAIN
         try:
             for ex in (1, 2):
@@ -118,8 +118,8 @@ class GranetOffsetDual(unittest.TestCase):
             phase1_spec(distances_m=[10], antenna="offset_gregorian", max_length_m=-1.0).validate()
 
     def test_physical_optics_matches_granet_example_4(self):
-        from reflector_design.beamdesign import po_dual
-        from reflector_design.validation.granet_benchmark import TABLE5, granet_option1, build_ours
+        from beamdesign import po_dual
+        from validation.granet_benchmark import TABLE5, granet_option1, build_ours
         saved = og.PSIE_MAIN
         try:
             p = TABLE5[4]
@@ -133,7 +133,7 @@ class GranetOffsetDual(unittest.TestCase):
             og.PSIE_MAIN = saved
 
     def test_offset_cassegrain_too_small_dish_is_infeasible(self):
-        from reflector_design.beamdesign.geometries import offset_cassegrain as oc
+        from beamdesign.geometries import offset_cassegrain as oc
         spec = phase1_spec(distances_m=[10], antenna="offset_cassegrain").validate()
         with self.assertRaises(RuntimeError):                               # 17 lambda: the horn blocks the sub's rays
             oc.make(spec, 0.9, (18.0, 18.0, 0.12))

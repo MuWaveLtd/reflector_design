@@ -2,10 +2,10 @@
 import math, unittest
 
 
-from reflector_design.beamdesign import em, losses
-from reflector_design.beamdesign.geometries.ring_focus import RingFocus
-from reflector_design.beamdesign.geometries.common import axisym_rays
-from reflector_design.beamdesign import struts
+from beamdesign import em, losses
+from beamdesign.geometries.ring_focus import RingFocus
+from beamdesign.geometries.common import axisym_rays
+from beamdesign import struts
 
 
 class TextbookLosses(unittest.TestCase):
@@ -79,7 +79,7 @@ class RingFocusTable810(unittest.TestCase):
 class FrontToBack(unittest.TestCase):
     def test_milligan_example(self):
         # Milligan Sec. 8-10 example: f/D 0.34, 40 dB gain, 10 dB edge taper feed of 8.1 dB gain -> F/B = 43.8 dB
-        from reflector_design.beamdesign.designer import front_to_back
+        from beamdesign.designer import front_to_back
         theta0 = math.degrees(2 * math.atan(1 / (4 * 0.34)))
         r = front_to_back(40.0, 10.0, theta0, 8.1, 100.0, D=2.0)
         self.assertAlmostEqual(r["front_to_back_dB"], 43.8, delta=0.05)

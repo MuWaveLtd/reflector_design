@@ -28,14 +28,14 @@ Output: designs/pypo_fullscale/<case>/ (gitignored).
 import json, math, os, sys, time, warnings
 import numpy as np
 
-from reflector_design.beamdesign import em, po_dual, search
+from beamdesign import em, po_dual, search
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "validation"))
-from reflector_design.beamdesign import trade                          # noqa: E402
-from reflector_design.beamdesign import pypo_link as pl                                      # noqa: E402
-from reflector_design.beamdesign.pypo_link import MM, ETA, POL                               # noqa: E402
+from beamdesign import trade                          # noqa: E402
+from beamdesign import pypo_link as pl                                      # noqa: E402
+from beamdesign.pypo_link import MM, ETA, POL                               # noqa: E402
 
 OUT = os.path.join(ROOT, "designs", "pypo_fullscale")
 K = 24
@@ -68,7 +68,7 @@ def build(cid):
         spec = trade.envelope_spec(d["spec"], d["dish_diameter_m"], ranges=[c["R"]], angles=[c["psi"]], headings=[c["heading"]])
         D, choice = d["dish_diameter_m"], tuple(d["choice"])
     else:
-        import reflector_design.validation.trade_study as ts
+        import validation.trade_study as ts
         p = dict(antenna="offset_gregorian", horn="H2", fd=None, sub=None)
         spec = ts.make_spec(ts.spec_dict(p, [c["R"]], [c["psi"]], [c["heading"]]))
         D, choice = ts.D_M, (20.0, 14.0, 0.05)

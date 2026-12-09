@@ -6,7 +6,7 @@ setting by +-1 and +-2 mm in x and z (positioning tolerance).
 """
 import sys, json
 import numpy as np
-from reflector_design.validation.phase1_dual_po import _setup
+from validation.phase1_dual_po import _setup
 
 
 def main():

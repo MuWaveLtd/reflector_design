@@ -11,8 +11,8 @@ Phase 1: vector PO on the rectenna for the given sub setting (horn mouth source)
 import json, math, sys
 import numpy as np
 from scipy.interpolate import RegularGridInterpolator
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.nearfield import Rectenna
+from beamdesign.spec import Spec
+from beamdesign.nearfield import Rectenna
 
 OFFSETS_P3 = (0.0, 1.0, 2.0, 3.0, 5.0, 8.0, 12.0)
 OFFSETS_P1 = (0.0, 0.05, 0.1, 0.15, 0.2, 0.3)
@@ -46,7 +46,7 @@ def phase3(folder):
 
 
 def phase1(folder, R, dx, dz, pw):
-    from reflector_design.validation.phase1_dual_po import _setup
+    from validation.phase1_dual_po import _setup
     d, spec, geo, fp, rect, lossC, ua, po_dual, em_ = _setup(folder)
     feed = po_dual.horn_feed(fp)
     X, Y = rect.points(0.0, 0.0)

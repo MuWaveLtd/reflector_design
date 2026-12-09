@@ -3,11 +3,11 @@ best over a 2-D sub grid with the aim re-pointed along x to the best shift (per 
 same grid for reference."""
 import json, math, os, sys, time
 
-from reflector_design.beamdesign import robust
+from beamdesign import robust
 sys.path.insert(0, os.getcwd())  # run from the repo root: python validation/lowalt_asymmetry/<script>.py
 import numpy as np
 from concurrent.futures import ProcessPoolExecutor
-from reflector_design.beamdesign import trade
+from beamdesign import trade
 ALTS = [55, 60, 64]; PSI = 20.0
 G = None
 def init():

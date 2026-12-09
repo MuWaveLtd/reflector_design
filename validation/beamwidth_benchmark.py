@@ -23,13 +23,13 @@ theta0); for the single offset paraboloid it is computed at the four rim points 
 """
 import contextlib, math, pathlib, sys
 
-from reflector_design.beamdesign.geometries import cassegrain as cg, offset as of
+from beamdesign.geometries import cassegrain as cg, offset as of
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 import numpy as np
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.geometries import offset_gregorian as og
-from reflector_design.beamdesign.geometries.common import axisym_rays
+from beamdesign import em
+from beamdesign.spec import Spec
+from beamdesign.geometries import offset_gregorian as og
+from beamdesign.geometries.common import axisym_rays
 
 F, D = 5.79e9, 3.0
 

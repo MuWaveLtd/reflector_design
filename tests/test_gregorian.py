@@ -6,11 +6,11 @@ import unittest
 
 import pytest
 
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.horn import feed
-from reflector_design.beamdesign.geometries.common import axisym_rays, aperture_efficiency
-from reflector_design.beamdesign.geometries.gregorian import GregGeom
-from reflector_design.beamdesign import Spec, design, write
+from beamdesign import em
+from beamdesign.horn import feed
+from beamdesign.geometries.common import axisym_rays, aperture_efficiency
+from beamdesign.geometries.gregorian import GregGeom
+from beamdesign import Spec, design, write
 
 
 class GranetFig6(unittest.TestCase):
@@ -95,7 +95,7 @@ class OnAxisOffsetGregorianCrossCheck(unittest.TestCase):
         em.set_frequency(5.8e9)
 
     def test_efficiency_agrees_with_the_3d_tracer(self):
-        from reflector_design.beamdesign.geometries.offset_gregorian import OffsetGregorian
+        from beamdesign.geometries.offset_gregorian import OffsetGregorian
         lam = em.cfg.lam
         for D, th0, ds_lam in ((2.0, 32.0, 10.0), (5.0, 20.0, 12.0)):
             fp = feed(th0, 12.0, 0.12)
@@ -119,7 +119,7 @@ class Design(unittest.TestCase):
         em.set_frequency(5.8e9)
 
     def test_unblocked_efficiency_matches_the_cassegrain(self):
-        from reflector_design.beamdesign.geometries.cassegrain import CassGeom
+        from beamdesign.geometries.cassegrain import CassGeom
         lam = em.cfg.lam
         fp = feed(32.0, 18.0, 0.12)
         for D in (2.0, 35.0):
@@ -130,8 +130,8 @@ class Design(unittest.TestCase):
             self.assertLess(abs(eg / ec - 1), 0.005, (D, eg, ec))
 
     def test_builds_and_evaluates(self):
-        from reflector_design.beamdesign.spec import Spec
-        from reflector_design.beamdesign.geometries import gregorian as gr
+        from beamdesign.spec import Spec
+        from beamdesign.geometries import gregorian as gr
         spec = Spec(antenna="gregorian", freq_hz=5.8e9, power_w=2000, distances_m=[2000.0], dish_diameter_m=2.0,
                     line_loss_db=0.75, workers=1).validate()
         geo, fp, info = gr.make(spec, 2.0)
@@ -146,8 +146,8 @@ class Design(unittest.TestCase):
     def test_full_design_outputs(self):
         """design -> write (HFSS sheet, CSVs), schematic, polarisation trace: the type is wired into every output."""
         import os, tempfile, warnings
-        from reflector_design.beamdesign import polarisation
-        from reflector_design.beamdesign.geometries import gregorian as gr
+        from beamdesign import polarisation
+        from beamdesign.geometries import gregorian as gr
         with warnings.catch_warnings():
             warnings.simplefilter("ignore")
             d = design(Spec(antenna="gregorian", freq_hz=5.8e9, power_w=50000, distances_m=[2000.0], line_loss_db=0.75,
@@ -172,7 +172,7 @@ class DenseSettingsSearch(unittest.TestCase):
     more source power than coarse, up to the rounding of the start (baseline test)."""
 
     def test_coverage_objective_with_unlimited_power_warns(self):
-        from reflector_design.beamdesign.spec import Spec
+        from beamdesign.spec import Spec
         kw = dict(antenna="gregorian", freq_hz=5.8e9, power_w=1e9, distances_m=[2000.0], line_loss_db=0.75)
         with self.assertWarns(UserWarning):
             Spec(settings_search="dense", **kw).validate()
@@ -185,8 +185,8 @@ class DenseSettingsSearch(unittest.TestCase):
     @pytest.mark.slow
     def test_least_power_dense_never_worse_than_coarse(self):
         import warnings
-        from reflector_design.beamdesign import designer
-        from reflector_design.validation._specs import phase3_spec, SOURCE_CAP_W
+        from beamdesign import designer
+        from validation._specs import phase3_spec, SOURCE_CAP_W
         for ant in ("cassegrain", "gregorian"):
             need = {}
             for mode in ("coarse", "dense"):

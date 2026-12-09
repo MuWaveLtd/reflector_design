@@ -3,9 +3,9 @@ import math, unittest
 
 import pytest
 
-from reflector_design.beamdesign import horn
-from reflector_design.beamdesign.geometries.common import axisym_rays, aperture_efficiency
-from reflector_design.beamdesign import Spec, design, em
+from beamdesign import horn
+from beamdesign.geometries.common import axisym_rays, aperture_efficiency
+from beamdesign import Spec, design, em
 
 
 class HornValidation(unittest.TestCase):
@@ -73,7 +73,7 @@ class HornSearch(unittest.TestCase):
             self.assertGreater(20 * math.log10(abs(co[1]) / abs(co[0])), -22.0)
 
     def test_stage1_uses_reference_flare(self):
-        from reflector_design.beamdesign.designer import horn_stage1
+        from beamdesign.designer import horn_stage1
         em.set_frequency(5.79e9)
         sp = self._spec(horn_S=[0.08, 0.12, 0.16, 0.2, 0.3, 0.4]).validate()
         self.assertTrue(all(abs(c[2] - 0.12) < 1e-12 for c in horn_stage1(sp, 0.8)))

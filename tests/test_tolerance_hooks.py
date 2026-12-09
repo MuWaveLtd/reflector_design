@@ -2,9 +2,9 @@
 error per ray (sub_path), in the GO tracer and the PO code."""
 import json, os, unittest
 import numpy as np
-from reflector_design.beamdesign import po_dual
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign import designer, em, horn
+from beamdesign import po_dual
+from beamdesign.spec import Spec
+from beamdesign import designer, em, horn
 
 FOLDER = "designs/v4_phase1_1m_5-25m_200W_dualmode_horn/offset_gregorian"
 
@@ -17,7 +17,7 @@ def _geo():
     return designer._build(sp, d["dish_diameter_m"], tuple(d["choice"]))[:2]
 
 
-@unittest.skipUnless(os.path.isdir(FOLDER), "Phase 1 design not present")
+@unittest.skipUnless(os.path.isfile(os.path.join(FOLDER, "design.json")), "Phase 1 design not present")
 class Hooks(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

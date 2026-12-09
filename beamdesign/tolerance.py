@@ -39,6 +39,7 @@ from . import horn
 from . import robust
 from .nearfield import fresnel_map
 from .spec import Spec
+from .presets import PHASE3_FREQ_HZ, PHASE3_LINE_LOSS_DB
 
 GRID_N = 128          # default to_grid size for axisymmetric designs (grid-convergence check: tests/test_tolerance_lib.py)
 FIT_MODES = ("piston", "tilt", "defocus")
@@ -298,7 +299,7 @@ def run(design, case, perturb, n, seed):
 # ---------------------------------------------------------------------------------------------------------------
 # Trade-study metrics for any design (report/TRADE_STUDY_PLAN.md §3 metrics 4-6, task TS2)
 # ---------------------------------------------------------------------------------------------------------------
-PHASE3 = dict(freq_hz=5.8e9, line_loss_db=0.75)       # fixed Phase 3 inputs (CLAUDE.md; the Spec defaults differ)
+PHASE3 = dict(freq_hz=PHASE3_FREQ_HZ, line_loss_db=PHASE3_LINE_LOSS_DB)
 TRADE_RANGES_M = (15e3, 20e3, 24e3)                   # the 6 screening cases of plan §3 item 4: 15/20/24 km x 0/30 deg
 TRADE_ANGLES_DEG = (0.0, 30.0)
 CAP_SOURCE_W = 85e3                                   # source power cap

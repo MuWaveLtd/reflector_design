@@ -16,10 +16,10 @@ then the taper length Lt for S11. Then a 5.7-5.9 GHz check, the pattern CSV/plot
 import csv, json, math, time
 import numpy as np
 from scipy.optimize import minimize
-from reflector_design.beamdesign import horn_mm
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.horn_mm import Modes, junction, flip, line, star, HornResult, radiate, staircase
-from reflector_design.beamdesign import designer, em, horn
+from beamdesign import horn_mm
+from beamdesign.spec import Spec
+from beamdesign.horn_mm import Modes, junction, flip, line, star, HornResult, radiate, staircase
+from beamdesign import designer, em, horn
 
 C0 = 299_792_458.0
 AW = 0.044418 / 2

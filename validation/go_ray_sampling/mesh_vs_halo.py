@@ -3,11 +3,11 @@
 import os, sys, time
 import numpy as np
 
-from reflector_design.beamdesign import em
+from beamdesign import em
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import view3d
-from reflector_design.beamdesign.geometries import offset_gregorian as og
+from beamdesign import view3d
+from beamdesign.geometries import offset_gregorian as og
 F = ROOT + "/designs/compare35_newphysics/offset_cassegrain"
 ent = view3d._entry(F); des = view3d._design(F, ent)
 i = 0; row, case = des.rows[i], des.cases[i]

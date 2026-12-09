@@ -21,9 +21,9 @@ import os
 import sys
 import time
 
-import reflector_design.beamdesign as beamdesign
-from reflector_design.beamdesign import tolerance
-from reflector_design.beamdesign import search
+import beamdesign
+from beamdesign import tolerance
+from beamdesign import search
 
 BASE = "designs/range15_30/offset_cassegrain/design.json"
 FOLDER = "designs/slant_scan/base_5p8"

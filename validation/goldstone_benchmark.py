@@ -17,11 +17,11 @@ measured, transmitter-power-independent quantities are compared with the predict
 """
 import math, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.geometries import cassegrain as cg
-from reflector_design.beamdesign.geometries.common import axisym_rays
-from reflector_design.beamdesign.nearfield import density_profile
+from beamdesign import em
+from beamdesign.spec import Spec
+from beamdesign.geometries import cassegrain as cg
+from beamdesign.geometries.common import axisym_rays
+from beamdesign.nearfield import density_profile
 
 
 def main():

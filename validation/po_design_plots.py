@@ -4,13 +4,13 @@ import numpy as np
 _HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(_HERE))          # repository root (was a hard-coded Linux path)
 sys.path.insert(0, _HERE)
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.nearfield import fresnel_map
-from reflector_design.beamdesign.geometries import offset_gregorian as og
-from reflector_design.beamdesign.designer import infer_choice
-from reflector_design.beamdesign.plot_export import _normalise, _figure
-import reflector_design.validation.po_subreflector as P
+from beamdesign import em
+from beamdesign.spec import Spec
+from beamdesign.nearfield import fresnel_map
+from beamdesign.geometries import offset_gregorian as og
+from beamdesign.designer import infer_choice
+from beamdesign.plot_export import _normalise, _figure
+import validation.po_subreflector as P
 
 
 def po(X, Y):

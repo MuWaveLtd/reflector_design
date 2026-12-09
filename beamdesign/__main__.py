@@ -8,12 +8,15 @@ Power-flow (Sankey) PNG of a saved design: python -m beamdesign sankey <folder> 
 import argparse, os, re, sys
 from .spec import Spec, ANTENNAS, OBJECTIVES, SETTINGS_SEARCHES, SETTINGS_OBJECTIVES
 from .writer import write, LENGTH_UNITS_M
+from .presets import (PHASE3_ANGLES_DEG, PHASE3_BAND_W_M2, PHASE3_FREQ_HZ, PHASE3_HEADINGS_DEG,
+                      PHASE3_LINE_LOSS_DB, PHASE3_RANGES_KM, PHASE3_SOURCE_CAP_W, PHASE3_TARGET_PCT,
+                      PHASE3_WC175_RADIUS_M)
 
-# --phase3: the fixed Phase 3 inputs (CLAUDE.md "Fixed project decisions"; validation/_specs.py has the same values)
-PHASE3 = dict(freq=5.8e9, line_loss=0.75, band=[25.0, 40.0], power=85e3, objective="min_power", target=80.0,
-              horn_input_radius=0.022209,                                   # WC175 guide, 44.418 mm diameter
-              slant_range=[float(k) for k in range(15, 25)], range_unit="km",
-              slant_angle=[0.0, 5.0, 10.0, 15.0, 20.0, 25.0, 30.0], headings=[0.0, 90.0])
+# --phase3: CLI spellings of the shared fixed Phase 3 inputs.
+PHASE3 = dict(freq=PHASE3_FREQ_HZ, line_loss=PHASE3_LINE_LOSS_DB, band=list(PHASE3_BAND_W_M2),
+              power=PHASE3_SOURCE_CAP_W, objective="min_power", target=PHASE3_TARGET_PCT,
+              horn_input_radius=PHASE3_WC175_RADIUS_M, slant_range=list(PHASE3_RANGES_KM), range_unit="km",
+              slant_angle=list(PHASE3_ANGLES_DEG), headings=list(PHASE3_HEADINGS_DEG))
 PHASE1_BAND = [25.0, 35.0]          # defaults without --phase3
 PHASE1_LINE_LOSS_DB = 0.94
 PHASE1_TARGET_PCT = 90.0

@@ -18,12 +18,12 @@ from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
 
-from reflector_design.beamdesign import robust
+from beamdesign import robust
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import trade                                          # noqa: E402
-from reflector_design.validation import design_review_sweeps as drs                            # noqa: E402
+from beamdesign import trade                                          # noqa: E402
+from validation import design_review_sweeps as drs                            # noqa: E402
 
 ALTS = [55, 60, 65]
 SLANTS = [0.0, 20.0]

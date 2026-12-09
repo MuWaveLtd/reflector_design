@@ -36,11 +36,11 @@ offset-dual hooks the core adapter does not expose: a sub move across the plane 
 """
 import json, math, os, sys, time
 import numpy as np
-from reflector_design.beamdesign import tolerance as TL
-from reflector_design.beamdesign.search import least_power_w, best_coverage as _best_coverage, cost_value
-from reflector_design.beamdesign.geometries.offset_gregorian import NAP
-from reflector_design.beamdesign.tolerance import random_surface, spectral_field, zernike, tols, tol_from
-from reflector_design.beamdesign import em   # noqa: F401 (moved names)
+from beamdesign import tolerance as TL
+from beamdesign.search import least_power_w, best_coverage as _best_coverage, cost_value
+from beamdesign.geometries.offset_gregorian import NAP
+from beamdesign.tolerance import random_surface, spectral_field, zernike, tols
+from beamdesign import em   # noqa: F401 (moved names)
 
 DESIGN = "designs/compare35_newphysics/offset_cassegrain"
 CAP_SOURCE_W = 85e3                                     # magnetron upper limit used in the robustness study
@@ -219,7 +219,7 @@ def main(folder=DESIGN, retuned=False, best_fit=False):
         for r in D.rows:
             r["sub_dx_mm"], r["sub_dz_mm"] = rt[round(r["altitude_m"] / 0.3048 / 1e3)]
     geo, frac, lam = D.geo, D.frac, em.cfg.lam
-    from reflector_design.beamdesign.pypo_link import rim_points
+    from beamdesign.pypo_link import rim_points
     centre = rim_points(geo, 72).mean(0)
     out = dict(design=folder, settings="retuned (max margin)" if retuned else "as designed (least power)", band=[D.lo, D.hi], target_pct=100 * frac, lam_mm=1e3 * lam, D_m=geo.D, f_m=geo.f,
                loss_without_surface=D.loss, surface_items_removed_db=D.surface_items_db, cases=[])

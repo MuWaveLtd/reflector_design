@@ -9,9 +9,9 @@ import urllib.request
 
 import pytest
 
-from reflector_design.beamdesign import view3d
-from reflector_design.beamdesign import sankey
-from reflector_design.tests.helpers import api_server
+from beamdesign import view3d
+from beamdesign import sankey
+from helpers import api_server
 
 
 
@@ -65,7 +65,7 @@ def test_bad_case(f):
 
 
 def test_png_export(f, tmp_path):
-    from reflector_design.beamdesign import plot_export
+    from beamdesign import plot_export
     r = sankey.export_png(f["slant"], 0)
     assert r["name"] in {x["name"] for x in plot_export.list_files(f["slant"])}   # the GUI can serve it
     out = str(tmp_path / "cli")

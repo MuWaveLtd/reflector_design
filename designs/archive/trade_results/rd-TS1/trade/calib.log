@@ -1,3 +1,0 @@
-one_case_15km {'calib_km': 15.0, 'sub_axis_deg': -20.54901123046877, 'matrix_F2_kW': 57.872, 'matrix_setting_mm': [-378.29, 124.21], 'dense_rank_kW': 58.5982, 'dense_setting_mm': [-386.2, 126.57], 's': 28}
-envelope_15_24km {'calib_km': 18.974, 'sub_axis_deg': -20.505065917968768, 'matrix_F2_kW': 56.996, 'matrix_setting_mm': [-367.45, 124.22], 'dense_rank_kW': 57.1289, 'dense_setting_mm': [-367.68, 120.67], 's': 43}
-EXIT

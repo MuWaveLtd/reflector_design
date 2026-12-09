@@ -2,10 +2,10 @@
 import json, math, os, sys, warnings
 import numpy as np
 
-from reflector_design.beamdesign import core
+from beamdesign import core
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import trade
+from beamdesign import trade
 warnings.simplefilter("ignore")
 M = os.environ.get("PYPO_FULLSCALE", "/mnt/project-files/pypo_round2/fullscale")   # Tier C densities
 d = json.load(open(ROOT + "/designs/compare35_newphysics/offset_cassegrain/design.json"))

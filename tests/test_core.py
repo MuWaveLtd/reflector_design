@@ -5,10 +5,10 @@ import math
 import random
 import unittest
 
-from reflector_design.beamdesign import core
-from reflector_design.beamdesign.nearfield import Rectenna
-from reflector_design.beamdesign.geometries.common import cases_for
-from reflector_design.tests.helpers import load_design as load, requires_design
+from beamdesign import core
+from beamdesign.nearfield import Rectenna
+from beamdesign.geometries.common import cases_for
+from helpers import load_design as load, requires_design
 
 
 class PatternSearch(unittest.TestCase):

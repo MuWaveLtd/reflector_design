@@ -3,22 +3,24 @@
 Constants live here once; a script that needs a different value passes it as an override. Citation: CLAUDE.md fixed
 decisions (5.8 GHz, 0.75 dB feed line, WC175 input guide, 15-24 km slant range, 0-30 deg, 25-40 W/m^2, 85 kW cap).
 """
-from reflector_design.beamdesign.spec import Spec
+from beamdesign.spec import Spec
+from beamdesign.presets import (PHASE3_ANGLES_DEG, PHASE3_BAND_W_M2, PHASE3_FREQ_HZ, PHASE3_HEADINGS_DEG,
+                                PHASE3_LINE_LOSS_DB, PHASE3_RANGES_KM, PHASE3_SOURCE_CAP_W,
+                                PHASE3_WC175_RADIUS_M)
 
-from reflector_design.validation._common import load_json
+from validation._common import load_json
 
-PHASE3_RANGES_M = [1e3 * k for k in range(15, 25)]       # slant ranges 15..24 km
-PHASE3_ANGLES_DEG = [0.0, 5.0, 10.0, 15.0, 20.0, 25.0, 30.0]
-PHASE3_HEADINGS_DEG = [0.0, 90.0]
-BAND_W_M2 = (25.0, 40.0)                                  # in-band power density window (s_lo, s_hi)
-SOURCE_CAP_W = 85e3
-WC175_RADIUS_M = 0.022209                                 # WC175 input guide, 44.418 mm diameter
+PHASE3_RANGES_M = [1e3 * k for k in PHASE3_RANGES_KM]     # slant ranges 15..24 km
+BAND_W_M2 = PHASE3_BAND_W_M2                              # in-band power density window (s_lo, s_hi)
+SOURCE_CAP_W = PHASE3_SOURCE_CAP_W
+WC175_RADIUS_M = PHASE3_WC175_RADIUS_M
 
 # power_w is the source budget the search may use (not limiting; required power is reported); distances_m is the
 # placeholder the slant geometry ignores (Spec requires the field). sizing_objective min_power: the Phase 3 metric is the
 # least source power that holds >= 80 % in band; the coverage objective with this unlimited power_w ranks settings by
 # in-band share at any power and lets a fine settings search pick megawatt settings (validation/REGULAR_GREGORIAN.md).
-PHASE3_FIXED = dict(power_w=1e9, distances_m=[PHASE3_RANGES_M[0]], freq_hz=5.8e9, line_loss_db=0.75, horn_input_radius_m=WC175_RADIUS_M,
+PHASE3_FIXED = dict(power_w=1e9, distances_m=[PHASE3_RANGES_M[0]], freq_hz=PHASE3_FREQ_HZ,
+                    line_loss_db=PHASE3_LINE_LOSS_DB, horn_input_radius_m=WC175_RADIUS_M,
                     s_lo=BAND_W_M2[0], s_hi=BAND_W_M2[1], coverage_target_pct=80.0,
                     sizing_objective="min_power")
 

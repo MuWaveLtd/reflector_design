@@ -19,10 +19,10 @@ subject to operating power <= budget); ported in refactor task T7 from this scri
 """
 import dataclasses, json, math, os, sys
 import numpy as np
-from reflector_design.beamdesign import tolerance
-from reflector_design.beamdesign.nearfield import Rectenna
-from reflector_design.beamdesign.geometries.common import case_values
-from reflector_design.beamdesign import robust, search
+from beamdesign import tolerance
+from beamdesign.nearfield import Rectenna
+from beamdesign.geometries.common import case_values
+from beamdesign import robust, search
 
 POINT_DEG = (0.005, 0.01, 0.02)
 SUB_MM = (1.0, 3.0)

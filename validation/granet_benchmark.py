@@ -19,9 +19,9 @@ Angle convention (Granet Sec. 2): counter-clockwise about y positive, theta meas
 points have negative theta; sigma = -1 Cassegrain, +1 Gregorian.
 """
 import math
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.geometries import offset_gregorian as og
-from reflector_design.beamdesign.em import sub, dot, unit
+from beamdesign import em
+from beamdesign.geometries import offset_gregorian as og
+from beamdesign.em import sub, dot, unit
 
 D2R = math.pi / 180
 KIND = {-1: "Cassegrain", 1: "Gregorian"}
@@ -119,7 +119,7 @@ def compare_geometry(ex, lam):
     ang = lambda u, v: math.degrees(math.acos(max(-1.0, min(1.0, dot(unit(u), unit(v))))))
     # central ray: feed axis -> sub (P0) -> main (Q0)
     t = o.ray(0.0, 0.0)
-    from reflector_design.beamdesign.em import add, mul
+    from beamdesign.em import add, mul
     d = o.feed_axis
     w = sub(o.Fp, o.F)
     # P0 on the sub along the feed axis from Fp: |X-F| + |X-Fp| = 2a or |X-Fp| - |X-F| = 2a give the same t
@@ -178,7 +178,7 @@ def solve_like_make(ex, lam):
 def gain_dbi(ex, lam):
     """GO gain, uniform-aperture gain, and the Table 8-4 sub diffraction loss our loss budget would charge
     (same call as offset_gregorian.evaluate: our sub size Ds_major, f_eff from the feed cone, 12 dB taper)."""
-    from reflector_design.beamdesign.losses import diffraction_loss
+    from beamdesign.losses import diffraction_loss
     p = TABLE5[ex]
     g = granet_option1(**{k: p[k] for k in ("sigma", "Dm", "F", "h", "beta", "Dsx")})
     fp = GaussianFeed(g["theta_e"])

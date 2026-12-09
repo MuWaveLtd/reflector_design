@@ -34,9 +34,9 @@ def grids(paths):
 
 
 def model():
-    from reflector_design.beamdesign.designer import Spec, infer_choice
-    from reflector_design.beamdesign.geometries import offset_gregorian as og
-    from reflector_design.beamdesign.nearfield import fresnel_map
+    from beamdesign.designer import Spec, infer_choice
+    from beamdesign.geometries import offset_gregorian as og
+    from beamdesign.nearfield import fresnel_map
     d = json.load(open(os.path.join(ROOT, "designs/range15_30/offset_cassegrain/design.json")))
     spec = Spec(**{k: v for k, v in d["spec"].items() if k in Spec.__dataclass_fields__})
     spec.dish_diameter_m = d["dish_diameter_m"]

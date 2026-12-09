@@ -13,12 +13,12 @@ coarse grid then refined (the sub move steers the beam slightly).
 import json, math, os, sys, warnings
 import numpy as np
 
-from reflector_design.beamdesign import designer, em
+from beamdesign import designer, em
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import nearfield                                     # noqa: E402
-from reflector_design.beamdesign.horn import use as horn_use                                        # noqa: E402
-from reflector_design.validation import design_review_optimised as dro                              # noqa: E402
+from beamdesign import nearfield                                     # noqa: E402
+from beamdesign.horn import use as horn_use                                        # noqa: E402
+from validation import design_review_optimised as dro                              # noqa: E402
 
 DISTS_KM = list(np.arange(3.0, 41.0, 0.5))
 SLANTS = [float(a) for a in os.environ.get("BR_SLANTS", "20").split(",")]       # default: the 20 deg slant case

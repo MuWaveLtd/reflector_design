@@ -22,8 +22,8 @@ import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import trade                                                  # noqa: E402
-from reflector_design.validation import trade_study as ts                                      # noqa: E402
+from beamdesign import trade                                                  # noqa: E402
+from validation import trade_study as ts                                      # noqa: E402
 
 ts.OUT = os.path.join(ROOT, "designs", "trade_horn_edges")
 # widened lists; the horn search drops horns outside designer.horn_limits (8 lambda aperture, 25 lambda flare)

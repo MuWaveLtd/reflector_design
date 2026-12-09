@@ -1,33 +1,29 @@
 """Shared pytest fixtures. Helpers live in tests/helpers.py."""
-import copy
 import os
 import shutil
 
 import pytest
 
-from reflector_design.beamdesign import horn
-from reflector_design.beamdesign import em
-from reflector_design.tests.helpers import ROOT, designed
+from beamdesign import horn
+from beamdesign import em
+from helpers import ROOT, designed
 
 os.environ.setdefault("MPLBACKEND", "Agg")
 
 
 @pytest.fixture(autouse=True)
 def _restore_global_state():
-    """em.cfg (frequency) and the horn module state are process globals; restore them after every test."""
-    cfg = copy.copy(em.cfg.__dict__)
-    horn_state = [list(s) for s in (horn._KIND, horn._MODEL, horn._GUIDE, horn._PHYS)]
+    """Restore the current execution context's frequency and horn configuration after every test."""
+    frequency = em._snapshot_context()
+    horn_configuration = horn._snapshot_context()
     yield
-    em.cfg.__dict__.clear()
-    em.cfg.__dict__.update(cfg)
-    for cur, saved in zip((horn._KIND, horn._MODEL, horn._GUIDE, horn._PHYS), horn_state):
-        cur[:] = saved
+    em._restore_context(frequency)
+    horn._restore_context(horn_configuration)
 
 
 @pytest.fixture
 def golden_design():
-    """golden_design(name) -> absolute folder of a saved design under designs/; skips when the folder is missing
-    (designs/ is not fully tracked)."""
+    """golden_design(name) -> tracked regression fixture under designs/, or skip if unavailable."""
     def get(name):
         folder = os.path.join(ROOT, name)
         if not os.path.isfile(os.path.join(folder, "design.json")):
@@ -52,7 +48,7 @@ class SavedDesigns:
 
     def __getitem__(self, name):
         if name not in self._paths:
-            from reflector_design.beamdesign import write
+            from beamdesign import write
             spec = dict(power_w=200, freq_hz=5.79e9, distances_m=[10], dish_diameter_m=1.0)
             spec.update(_SAVED_SPECS[name])
             folder = os.path.join(self.root, "designs", "t", name)

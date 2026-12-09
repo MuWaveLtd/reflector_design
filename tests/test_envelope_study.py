@@ -9,8 +9,8 @@ import math
 import os
 import unittest
 
-from reflector_design.tests.helpers import ROOT
-from reflector_design.validation import envelope_study as ES
+from helpers import ROOT
+from validation import envelope_study as ES
 
 CASS = os.path.join(ROOT, ES.DESIGNS["cassegrain"], "design.json")
 

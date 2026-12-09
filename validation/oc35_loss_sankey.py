@@ -20,7 +20,7 @@ import os
 import sys
 import warnings
 
-from reflector_design.beamdesign import sankey
+from beamdesign import sankey
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -28,8 +28,8 @@ sys.path.insert(0, ROOT)
 
 def categorised(folder, i):
     import numpy as np
-    from reflector_design.beamdesign import view3d
-    from reflector_design.beamdesign.tolerance import Design
+    from beamdesign import view3d
+    from beamdesign.tolerance import Design
     fl = sankey.flows(folder, i)                          # the plain flow: source, horn, antenna items, rectenna, band
     d = view3d.design_json(folder)
     row = d["operating"][i]
@@ -109,7 +109,7 @@ def categorised(folder, i):
 
 
 def main(folder, out=None):
-    from reflector_design.beamdesign import view3d
+    from beamdesign import view3d
     out = out or os.path.join(folder, "plots")
     os.makedirs(out, exist_ok=True)
     for i in range(len(view3d.design_json(folder)["operating"])):

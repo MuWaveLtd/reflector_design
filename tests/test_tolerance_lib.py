@@ -20,9 +20,9 @@ from types import SimpleNamespace
 
 import numpy as np
 
-from reflector_design.beamdesign import core, em, search
-from reflector_design.tests.helpers import ROOT
-from reflector_design.beamdesign import tolerance as TL
+from beamdesign import core, em, search
+from helpers import ROOT
+from beamdesign import tolerance as TL
 
 CASS = "designs/compare35_newphysics/cassegrain"
 

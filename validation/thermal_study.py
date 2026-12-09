@@ -26,9 +26,9 @@ and validation/thermal_maps/summary.json (every case: Zernike content, sub move,
 import json, math, os, time
 import numpy as np
 from scipy.optimize import fsolve
-from reflector_design.beamdesign import surface_map
-from reflector_design.beamdesign import em
-from reflector_design.validation.tolerance_study import (DESIGN, FINE, setup, retuned_settings, vals, least_power, best_coverage, cost,
+from beamdesign import surface_map
+from beamdesign import em
+from validation.tolerance_study import (DESIGN, FINE, setup, retuned_settings, vals, least_power, best_coverage, cost,
                                         with_path, dish_coords)
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "thermal_maps")
@@ -82,7 +82,7 @@ def time_constant_min(mat, wall_m, v, eps=0.9, ta=TA_DAY):
 # ---------------------------------------------------------------- 2 deformation
 class Geo:
     def __init__(self, geo):
-        from reflector_design.beamdesign.pypo_link import rim_points
+        from beamdesign.pypo_link import rim_points
         self.f, self.H, self.D = geo.f, geo.H, geo.D
         self.B = np.array([geo.H, 0.0, geo.H ** 2 / (4 * geo.f)])          # backup hub (mount and boom root)
         self.S = rim_points(geo, 72).mean(0)                               # sub centre (boom tip frame)

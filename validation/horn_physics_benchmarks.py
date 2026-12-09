@@ -14,7 +14,7 @@ Sources (notes in literature/hfss_benchmarks/horns/ and literature/fem_benchmark
 import json, math, os, sys
 import numpy as np
 
-from reflector_design.beamdesign import em, horn
+from beamdesign import em, horn
 
 OUT_JSON = os.path.join("validation", "horn_physics_benchmarks.json")
 OUT_PAT = os.path.join("validation", "horn_physics", "patterns.json")
@@ -27,7 +27,7 @@ TH = np.arange(0, 90.001, 0.25)
 # ------------------------------------------------------------------------------------------------- metrics
 def metrics(freq, E, H, pc_half=None, a=None):
     """Pattern metrics on 0..90 deg (same definitions for every model)."""
-    from reflector_design.beamdesign.horn_mm import HornResult
+    from beamdesign.horn_mm import HornResult
     k = 2 * math.pi * freq / C0
     r = HornResult(freq=freq, k=k, a=a or 0.0, modes=None, amp=None, s11=0j, refl_power=0.0, loss_power=0.0,
                    th=TH, E=np.asarray(E, complex), H=np.asarray(H, complex))
@@ -48,7 +48,7 @@ def metrics(freq, E, H, pc_half=None, a=None):
 
 
 def analytic(freq, a, S, alpha=0.0, physics="full", pc_half=None):
-    from reflector_design.beamdesign import horn
+    from beamdesign import horn
     em.set_frequency(freq)
     horn.use_physics(physics)
     try:
@@ -63,7 +63,7 @@ def analytic(freq, a, S, alpha=0.0, physics="full", pc_half=None):
 
 
 def mm(profile, freq, pc_half=None, n_evan=8, dz=None):
-    from reflector_design.beamdesign import horn_mm
+    from beamdesign import horn_mm
     r = horn_mm.solve(profile, freq, n_evan=n_evan, dz=dz, thetas=TH)
     m = metrics(freq, r.E, r.H, pc_half, r.a)
     m.update(s11_db=round(20 * math.log10(abs(r.s11) + 1e-30), 2), gain_ap_dbi=round(r.directivity_ap_dbi(), 3),
@@ -86,7 +86,7 @@ def pat(E, H):
 # ------------------------------------------------------------------------------------------------- cases
 def case_wade(dia, fac, ref):
     """Wade 2006 dual-mode: 1.016 lambda guide (0.5 lambda, assumed), step to 1.3 lambda, flare (axial, assumed)."""
-    from reflector_design.beamdesign import horn
+    from beamdesign import horn
     f = 10e9
     lam = C0 / f
     nominal = {1.5: 2.238, 1.6: 2.41, 1.7: 2.57, 1.8: 2.755, 2.0: 3.1, 2.3: 3.62, 2.75: 4.4, 3.0: 4.85, 4.0: 6.55, 5.0: 8.25, 6.0: 10.0}
@@ -145,7 +145,7 @@ def case_topal(variant):
 
 def case_potter(target, row):
     """ANSYS Potter example: lambda_c = c/31 GHz; A cylinder, B taper rA->rB, step rB->rC, C cylinder, D flare."""
-    from reflector_design.beamdesign import horn
+    from beamdesign import horn
     f = 31e9
     lam = C0 / f
     hB, rB, hC, rC, hD, rD, xp, bw = row
@@ -175,7 +175,7 @@ def case_potter(target, row):
 
 
 def case_pereira():
-    from reflector_design.beamdesign import horn
+    from beamdesign import horn
     f = 5.8e9
     a, Rh = 0.10893, 0.30587
     em.set_frequency(f)
@@ -335,7 +335,7 @@ def case_lambert(f_ghz):
 
 
 def case_reitzig():
-    from reflector_design.beamdesign import horn_mm
+    from beamdesign import horn_mm
     f = 8.2e9
     lam = C0 / f
     a, b = 24e-3, 0.77 * 24e-3
@@ -461,7 +461,7 @@ if __name__ == "__main__":
         json.dump(d, open(OUT_JSON, "w"), indent=1)
         print(json.dumps(d["summary"], indent=1))
     elif a and a[0] == "plots":
-        from reflector_design.validation.horn_physics_plots import main as plots
+        from validation.horn_physics_plots import main as plots
         plots()
     else:
         run(int(a[0]) if a else 10)

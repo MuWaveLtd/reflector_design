@@ -18,9 +18,9 @@ from types import SimpleNamespace
 import numpy as np
 from scipy.special import j1
 
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.nearfield import Rectenna, density_profile
-from reflector_design.beamdesign import core
+from beamdesign import em
+from beamdesign.nearfield import Rectenna, density_profile
+from beamdesign import core
 
 FREQ = 5.8e9
 
@@ -105,7 +105,7 @@ class NullTests(unittest.TestCase):
     def test_unique_radius_cache_is_cell_by_cell(self):
         """The cache evaluates each distinct radius once (rounded to 1 nm) and maps it back to the cells; the result
         equals density_profile at every cell's own radius, for a square-to-beam and a tilted (slant, panel) case."""
-        from reflector_design.beamdesign.spec import Spec
+        from beamdesign.spec import Spec
         rays = uniform_rays(0.5, 600)
         rect = Rectenna(side=1.0)
         case = free_space(7.0)
@@ -116,7 +116,7 @@ class NullTests(unittest.TestCase):
                     slant_ranges_m=[15000.0], slant_angles_deg=[25.0], rectenna_headings_deg=[30.0]).validate()
         prect, sc = Rectenna.from_spec(spec), spec.cases()[0]
         self.assertTrue(sc.slant)
-        from reflector_design.beamdesign.geometries.common import case_radii
+        from beamdesign.geometries.common import case_radii
         got = np.array(core.AxisymField(rays, prect).values(sc))
         ref = np.array(density_profile(rays, sc.R, case_radii(prect, sc)))
         self.assertLess(np.max(np.abs(got - ref)) / ref.max(), 1e-8)

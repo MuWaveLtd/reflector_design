@@ -52,7 +52,7 @@ def range_m(kft, slant_deg):
 def make_spec(**over):
     """Phase 3 spec over the corners. Spec takes ranges x angles, so this is the corner ranges (15.5, 16.5, 22.9 km)
     x slant 0 and 20 deg x both headings (12 cases: the 6 corners and 6 neighbours of them)."""
-    from reflector_design.validation._specs import phase3_spec
+    from validation._specs import phase3_spec
     ranges = sorted({round(range_m(k, a), 1) for k, a in CORNERS})
     sd = dict(sizing_objective="min_power", slant_ranges_m=ranges, slant_angles_deg=[0.0, 20.0],
               rectenna_headings_deg=[0.0, 90.0], settings_search="global", horn_theta0_deg=THETA0,
@@ -66,7 +66,7 @@ def _init():
 
 
 def run_grid(D, workers):
-    from reflector_design.beamdesign import horn_opt
+    from beamdesign import horn_opt
     f = os.path.join(OUT, "grid_%g.json" % D)
     if os.path.exists(f):
         return json.load(open(f))
@@ -93,7 +93,7 @@ def run_grid(D, workers):
 
 
 def run_cma(workers, grid):
-    from reflector_design.beamdesign import horn_opt
+    from beamdesign import horn_opt
     spec = make_spec(workers=workers, **BOX)
     out, prev = {}, None
     for D in DIAMETERS:
@@ -144,7 +144,7 @@ def _full_job(args):
     """One design (D, choice) over the full review set (5 altitudes x 3 slants x 2 headings, 30 cases), one Spec
     per slant (Spec takes ranges x angles): worst source power and its case."""
     D, choice = args
-    from reflector_design.beamdesign import horn_opt
+    from beamdesign import horn_opt
     warnings.simplefilter("ignore")
     rows = []
     for ang in FULL_ANGLES:

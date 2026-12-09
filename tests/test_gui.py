@@ -1,9 +1,22 @@
 """GUI back-end tests: rectenna shapes, re-evaluation, and the HTTP API (python -m unittest discover -s tests)."""
-import json, math, os, shutil, sys, tempfile, threading, time, unittest, urllib.request, urllib.error
+import json, math, os, shutil, subprocess, sys, tempfile, threading, time, unittest, urllib.request, urllib.error
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from reflector_design.beamdesign import Spec, design, evaluate_existing, write
-from reflector_design.beamdesign.nearfield import Rectenna
-from reflector_design.beamdesign.gui.server import Library
+from beamdesign import Spec, design, evaluate_existing, write
+from beamdesign.nearfield import Rectenna
+from beamdesign.gui.server import Library
+
+
+def test_gui_imports_from_installed_package(tmp_path):
+    env = os.environ.copy()
+    env.pop("PYTHONPATH", None)
+    result = subprocess.run(
+        [sys.executable, "-c", "import beamdesign.gui.server"],
+        cwd=tmp_path,
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    assert result.returncode == 0, result.stderr
 
 
 class RectennaShapes(unittest.TestCase):
@@ -45,7 +58,7 @@ class ReEvaluate(unittest.TestCase):
 
 class StudyFolder(unittest.TestCase):
     def test_sanitise(self):
-        from reflector_design.beamdesign.gui.server import _study_folder as f
+        from beamdesign.gui.server import _study_folder as f
         self.assertEqual(f("Phase 2: 160 m!"), "Phase_2_160_m")
         for bad in ("..", "../..", "/", "  ", "gui_runs", ".hidden/.."):
             self.assertNotIn("/", f(bad))
@@ -60,7 +73,7 @@ class StudyFolder(unittest.TestCase):
 class Api(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        from reflector_design.beamdesign.gui.server import Library, Jobs, make_handler, _Server
+        from beamdesign.gui.server import Library, Jobs, make_handler, _Server
         cls.root = tempfile.mkdtemp()
         d = design(Spec(power_w=150, freq_hz=5.79e9, distances_m=[10], antenna="offset", dish_diameter_m=0.8), verbose=False)
         write(d, os.path.join(cls.root, "designs", "v2_test", "offset"))           # a study whose name starts with "v2"
@@ -261,7 +274,7 @@ class Api(unittest.TestCase):
             self.assertEqual(self.req("/api/run", {"spec": b})[0], 400, b)
 
     def test_pypo(self):
-        from reflector_design.beamdesign.pypo_link import available
+        from beamdesign.pypo_link import available
         if not available()[0]:
             self.skipTest("PyPO not available")
         did = "designs/v2_test/offset"
@@ -315,7 +328,7 @@ class Api(unittest.TestCase):
 
 class EnvelopeLibrary(unittest.TestCase):
     def test_case_span_and_label(self):
-        from reflector_design.beamdesign.gui.server import _span, _cases_label
+        from beamdesign.gui.server import _span, _cases_label
         s = dict(geometry="slant", slant_ranges_m=[24e3, 15e3, 20e3], slant_angles_deg=[30, 0], rectenna_headings_deg=[0, 90])
         self.assertEqual(_span(s, []), "15–24 km × 0–30° × 2 headings")
         self.assertEqual(_span(dict(s, rectenna_headings_deg=None), []), "15–24 km × 0–30°")
@@ -350,7 +363,7 @@ class EnvelopeLibrary(unittest.TestCase):
 
 class PypoSupport(unittest.TestCase):
     def test_reasons(self):
-        from reflector_design.beamdesign.pypo_link import support
+        from beamdesign.pypo_link import support
         base = dict(power_w=200, freq_hz=5.79e9, distances_m=[10])
         for ant in ("offset_gregorian", "offset_cassegrain", "offset"):
             self.assertEqual(support(Spec(antenna=ant, **base))[0], True)

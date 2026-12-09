@@ -14,7 +14,7 @@ import json, math, sys, time
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 
-from reflector_design.beamdesign import designer, em
+from beamdesign import designer, em
 
 SOURCE = "aperture"     # the horn's mouth currents (the sub is inside the horn's near field); "far" = point feed
 
@@ -23,10 +23,10 @@ def _setup(folder, D=None, choice=None):
     """D: build the same design (horn, geometry choice) at another dish diameter; its sub-move axis is then
     recomputed (offset_gregorian.sub_move_axis at the geometric-mean range, as the design tool does) and the
     loss budget is kept (shortcut: the surface items change slightly with D)."""
-    from reflector_design.beamdesign import po_dual
-    from reflector_design.beamdesign.spec import Spec
-    from reflector_design.beamdesign.horn import use
-    from reflector_design.beamdesign.nearfield import Rectenna
+    from beamdesign import po_dual
+    from beamdesign.spec import Spec
+    from beamdesign.horn import use
+    from beamdesign.nearfield import Rectenna
     d = json.load(open(folder + "/design.json", encoding="utf-8"))
     spec = Spec(**{k: v for k, v in d["spec"].items() if k in Spec.__dataclass_fields__}).validate()
     em.set_frequency(spec.freq_hz)
@@ -40,7 +40,7 @@ def _setup(folder, D=None, choice=None):
         ang = math.radians(d["geometry"]["sub_move_axis_deg"])
         ua = (math.cos(ang), 0.0, math.sin(ang))
     else:
-        from reflector_design.beamdesign.geometries.offset_gregorian import sub_move_axis
+        from beamdesign.geometries.offset_gregorian import sub_move_axis
         rng = spec.distances_m
         ua = tuple(sub_move_axis(geo, R=math.sqrt(min(rng) * max(rng))))
     return d, spec, geo, fp, Rectenna.from_spec(spec), lossC, ua, po_dual, em

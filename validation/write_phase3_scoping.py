@@ -13,11 +13,11 @@ Output: <SCOPING_OUT or OUT/../phase3_scoping>/<type>_<D>m/{design.json, HFSS, C
 """
 import json, os, sys, time, warnings
 
-from reflector_design.beamdesign import designer, search
+from beamdesign import designer, search
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import writer                  # noqa: E402
-from reflector_design.validation import design_review_optimised as dro            # noqa: E402
+from beamdesign import writer                  # noqa: E402
+from validation import design_review_optimised as dro            # noqa: E402
 
 OUT = os.environ.get("SCOPING_OUT") or os.path.join(os.path.dirname(dro.OUT), "phase3_scoping")
 

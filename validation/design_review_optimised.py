@@ -28,7 +28,7 @@ import time
 import warnings
 from concurrent.futures import ProcessPoolExecutor
 
-from reflector_design.beamdesign import horn_opt
+from beamdesign import horn_opt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -60,7 +60,7 @@ def range_m(kft, slant_deg):
 
 
 def make_spec(ant, ranges=None, angles=(0.0, 20.0), **over):
-    from reflector_design.validation._specs import phase3_spec
+    from validation._specs import phase3_spec
     t = TYPES[ant]
     th, tp, S = t["box"]
     ranges = ranges or sorted({round(range_m(k, a), 1) for k, a in CORNERS})
@@ -84,7 +84,7 @@ def _slim(r):
 
 def optimise(workers):
     """Continuous horn per type and dish (corner cases, least power), warm-started across dishes."""
-    from reflector_design.beamdesign import horn_opt
+    from beamdesign import horn_opt
     for ant, t in TYPES.items():
         prev = None
         for D in DIAMETERS:
@@ -113,7 +113,7 @@ FULL_SUB = "full_b3"
 
 def _full_job(args):
     ant, D, choice, objective = args
-    from reflector_design.beamdesign import search
+    from beamdesign import search
     warnings.simplefilter("ignore")
     rows, t0 = [], time.time()
     for ang in FULL_ANGLES:

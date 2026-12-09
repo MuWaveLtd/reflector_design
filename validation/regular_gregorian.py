@@ -28,15 +28,15 @@ import argparse, math, time, warnings
 
 import numpy as np
 
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.horn import feed
-from reflector_design.beamdesign.losses import diffraction_loss
-from reflector_design.beamdesign.geometries.common import axisym_rays, aperture_efficiency
-from reflector_design.beamdesign.geometries.cassegrain import CassGeom
-from reflector_design.beamdesign.geometries.gregorian import GregGeom
-from reflector_design.beamdesign.geometries.offset_gregorian import OffsetGregorian
-from reflector_design.beamdesign import designer
-from reflector_design.validation._common import ROOT, save_json
+from beamdesign import em
+from beamdesign.horn import feed
+from beamdesign.losses import diffraction_loss
+from beamdesign.geometries.common import axisym_rays, aperture_efficiency
+from beamdesign.geometries.cassegrain import CassGeom
+from beamdesign.geometries.gregorian import GregGeom
+from beamdesign.geometries.offset_gregorian import OffsetGregorian
+from beamdesign import designer
+from validation._common import ROOT, save_json
 
 FREQ = 5.8e9
 
@@ -159,7 +159,7 @@ def v7_null_vs_cassegrain():
 def v8_end_to_end(D=35.0, modes=("coarse", "dense")):
     """Least source power (phase3_spec: min_power, >= 80 % in 25-40 W/m^2) per fixed choice, best choice kept, for
     each settings search mode. Keys "<type> <mode>"."""
-    from reflector_design.validation._specs import phase3_spec
+    from validation._specs import phase3_spec
     out = {}
     for ant, mode in [(a, m) for m in modes for a in ("cassegrain", "gregorian")]:
         spec = phase3_spec(ant, dish_diameter_m=D, slant_ranges_m=[15000.0, 20000.0, 24000.0], slant_angles_deg=[0.0, 20.0],
@@ -184,7 +184,7 @@ def v8_end_to_end(D=35.0, modes=("coarse", "dense")):
 # ---------------------------------------------------------------------------------------------------- V6 (PO)
 def greg_sub_mesh(geo, h):
     """Ellipsoid z = z_c + a sqrt(1 - r^2/b^2), r <= Ds/2 (the far half, facing the feed at z_feed)."""
-    from reflector_design.validation.po_subreflector import disk_rule, param_surface
+    from validation.po_subreflector import disk_rule, param_surface
     Rs = geo.Ds_phys / 2
 
     def X(rho, phi):
@@ -195,8 +195,8 @@ def greg_sub_mesh(geo, h):
 
 
 def v6_po(cases=((2.0, 32.0, 12.0, 6.0), (2.0, 32.0, 12.0, 10.0), (2.0, 22.0, 12.0, 10.0))):
-    from reflector_design.beamdesign import po_dual as pd
-    from reflector_design.validation import po_subreflector as ps
+    from beamdesign import po_dual as pd
+    from validation import po_subreflector as ps
     lam = em.cfg.lam
     rows = []
     for D, th0, taper, ds_lam in cases:

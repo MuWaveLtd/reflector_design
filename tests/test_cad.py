@@ -1,8 +1,8 @@
 """STEP export tests: files only on request, sheets for the reflectors, 3 mm horn wall, the two frames, the API
 (python -m unittest discover -s tests). Skipped without cadquery."""
 import json, os, shutil, tempfile, threading, unittest, urllib.request, urllib.error
-from reflector_design.tests.helpers import phase1_spec
-from reflector_design.beamdesign import design, write
+from helpers import phase1_spec
+from beamdesign import design, write
 
 try:
     import cadquery as cq
@@ -18,7 +18,7 @@ def _load(path):
 class CadExport(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        from reflector_design.beamdesign import cad
+        from beamdesign import cad
         cls.cad = cad
         cls.root = tempfile.mkdtemp()
         cls.d = design(phase1_spec(distances_m=[10], antenna="cassegrain", dish_diameter_m=0.8), verbose=False)
@@ -89,7 +89,7 @@ class CadExport(unittest.TestCase):
 class CadApi(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        from reflector_design.beamdesign.gui.server import Library, Jobs, make_handler, _Server
+        from beamdesign.gui.server import Library, Jobs, make_handler, _Server
         cls.root = tempfile.mkdtemp()
         d = design(phase1_spec(distances_m=[10], antenna="cassegrain", dish_diameter_m=0.8), verbose=False)
         write(d, os.path.join(cls.root, "designs", "t", "cass"))

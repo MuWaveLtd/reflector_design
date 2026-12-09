@@ -27,7 +27,7 @@ Definitions (all cases):
 """
 import json, math, os, sys
 import numpy as np
-from reflector_design.beamdesign.plot_export import _dependencies, PALETTE
+from beamdesign.plot_export import _dependencies, PALETTE
 
 ETA = 376.730313668
 BAND_COLOR, RECT_COLOR = "#009E73", "#56B4E9"
@@ -160,7 +160,7 @@ class POModel:
     """Vector PO of an offset dual reflector: horn mouth Huygens source -> sub (translated by T) -> main currents."""
 
     def __init__(self, folder, T_mm=(0.0, 0.0)):
-        from reflector_design.validation.phase1_dual_po import _setup
+        from validation.phase1_dual_po import _setup
         self.d, self.spec, self.geo, self.fp, self.rect, self.lossC, _, po, em = _setup(folder)
         self.po, lam, geo, fp = po, em.cfg.lam, self.geo, self.fp
         self.T = (T_mm[0] / 1e3, 0.0, T_mm[1] / 1e3)

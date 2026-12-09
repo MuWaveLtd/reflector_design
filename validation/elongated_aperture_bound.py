@@ -11,8 +11,8 @@ same aperture power fraction and antenna loss as the offset design so the powers
 import sys, math, pathlib, json
 import numpy as np
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.nearfield import Rectenna
+from beamdesign import em
+from beamdesign.nearfield import Rectenna
 
 em.set_frequency(5.79e9)
 k, lam = em.cfg.k, em.cfg.lam

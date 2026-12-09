@@ -25,8 +25,8 @@ feed guide (the tripod clamp, Fig. 4), 287 mm behind the mouth.
 """
 import json, math, os, sys
 import numpy as np
-from reflector_design.beamdesign import po_dual
-from reflector_design.beamdesign import em, horn
+from beamdesign import po_dual
+from beamdesign import em, horn
 
 OUT = os.path.join("validation", "pereira")
 A_H, RH_H, R_WG = 0.10893, 0.30587, 0.0193
@@ -216,5 +216,5 @@ if __name__ == "__main__":
         path = os.path.join(OUT, "pereira_link.json")
         res = json.load(open(path)); res["axis"] = axis_profile(5.8e9); json.dump(res, open(path, "w"), indent=1)
     if what in ("run", "axis", "plots"):
-        from reflector_design.validation.pereira_plots import main as plots
+        from validation.pereira_plots import main as plots
         plots()

@@ -7,9 +7,9 @@ paraboloid f, H, D) and the horn power pattern. No beamdesign field code is reus
 import sys, math
 import numpy as np
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1]))
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.geometries import offset_gregorian as og
+from beamdesign import em
+from beamdesign.spec import Spec
+from beamdesign.geometries import offset_gregorian as og
 
 em.set_frequency(5.79e9)
 k, lam = em.cfg.k, em.cfg.lam

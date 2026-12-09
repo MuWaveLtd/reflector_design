@@ -13,9 +13,9 @@ altitude's least power. Rectenna, slant geometry, band and coverage target are t
 """
 import json, math, os, sys
 import numpy as np
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.nearfield import Rectenna
+from beamdesign import em
+from beamdesign.spec import Spec
+from beamdesign.nearfield import Rectenna
 
 em.set_frequency(5.79e9)
 k = em.cfg.k

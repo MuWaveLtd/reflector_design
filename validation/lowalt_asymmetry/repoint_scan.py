@@ -5,7 +5,7 @@ import json, math, os, sys, time
 sys.path.insert(0, os.getcwd())  # run from the repo root: python validation/lowalt_asymmetry/<script>.py
 import numpy as np
 from concurrent.futures import ProcessPoolExecutor
-from reflector_design.beamdesign import trade
+from beamdesign import trade
 ALTS = [int(a) for a in sys.argv[1].split(",")] if len(sys.argv) > 1 else [55, 60]
 PSI = 20.0
 G = None

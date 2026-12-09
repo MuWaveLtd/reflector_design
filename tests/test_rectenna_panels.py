@@ -1,12 +1,12 @@
 """Phase 3 wing-panel rectenna: preset geometry, defaults, orientation, sampling, per-panel coverage and outputs
 (python -m unittest tests.test_rectenna_panels)."""
 import csv, math, os, shutil, tempfile, unittest
-from reflector_design.beamdesign import Spec, design, write
-from reflector_design.tests.helpers import phase1_spec
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign import rectenna_panels as rp
-from reflector_design.beamdesign.nearfield import Rectenna
-from reflector_design.beamdesign.spec import Case
+from beamdesign import Spec, design, write
+from helpers import phase1_spec
+from beamdesign import em
+from beamdesign import rectenna_panels as rp
+from beamdesign.nearfield import Rectenna
+from beamdesign.spec import Case
 
 CSV_ROWS = {   # Rectenna Area Assumptions.csv: name -> (root, tip, area)
     "WG1 Outer": (15.57, 17.58, 0.764), "WG1 Mid": (13.56, 15.57, 1.220), "WG1 Inner": (12.06, 13.56, 1.041),
@@ -142,7 +142,7 @@ class PanelDesigns(unittest.TestCase):
             import matplotlib, mplhep                                    # noqa: F401
         except ImportError:
             self.skipTest("matplotlib / mplhep not installed")
-        from reflector_design.beamdesign.plot_export import export_plot
+        from beamdesign.plot_export import export_plot
         d = design(Spec(**dict(SLANT, dish_diameter_m=12.0)), verbose=False)
         row = d["operating"][0]
         m = row["map"]

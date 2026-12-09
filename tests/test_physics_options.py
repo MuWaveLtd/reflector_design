@@ -6,12 +6,12 @@ covered by tests/test_golden_designs.py, which must stay bit-identical.
 """
 import math, os, unittest
 
-from reflector_design.beamdesign import designer, em
-from reflector_design.beamdesign.geometries import cassegrain as cg
-from reflector_design.tests.helpers import ROOT, requires_design
-from reflector_design.beamdesign import horn
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.geometries import cassegrain_shaped as cs
+from beamdesign import designer, em
+from beamdesign.geometries import cassegrain as cg
+from helpers import ROOT, requires_design
+from beamdesign import horn
+from beamdesign.spec import Spec
+from beamdesign.geometries import cassegrain_shaped as cs
 
 C0 = 299792458.0
 WC175_D = 44.418e-3          # WC175 inside diameter (m), CLAUDE.md "horn input guide for Phase 3"

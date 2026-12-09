@@ -13,7 +13,7 @@ import unittest
 
 import numpy as np
 
-from reflector_design.beamdesign import trade
+from beamdesign import trade
 
 
 def _matrix(settings, P, edge=None, range_km=None):
@@ -96,8 +96,8 @@ class EdgeTest(unittest.TestCase):
 class FramesTest(unittest.TestCase):
     def test_axial_frame_widened_and_seeds_kept(self):
         """The axisymmetric search frame is +-300 mm while the coarse seeds (goldens) stay on _dz_grid."""
-        from reflector_design.beamdesign import em
-        from reflector_design.beamdesign.geometries import cassegrain as cg
+        from beamdesign import em
+        from beamdesign.geometries import cassegrain as cg
         em.set_frequency(5.8e9)
         self.assertEqual((cg.SEARCH_DZ_M, cg.SEARCH_DZ_N), (0.300, 301))
         g = cg._dz_grid()

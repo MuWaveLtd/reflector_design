@@ -5,8 +5,8 @@ import unittest
 import numpy as np
 import pytest
 
-from reflector_design.beamdesign import horn_mm
-from reflector_design.beamdesign import em, horn
+from beamdesign import horn_mm
+from beamdesign import em, horn
 
 F = 10e9
 LAM = horn_mm.C0 / F

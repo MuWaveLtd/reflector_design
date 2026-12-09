@@ -16,12 +16,12 @@ B7  Field regions, Eqs. (4-53)/(4-55), and Friis / far-field power density, Eq. 
 """
 import json, math, pathlib, sys
 
-from reflector_design.beamdesign import em
+from beamdesign import em
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from reflector_design.beamdesign import horn
-from reflector_design.beamdesign.geometries.common import axisym_rays, aperture_efficiency
-from reflector_design.beamdesign.losses import surface_loss_db
-from reflector_design.beamdesign.nearfield import density_profile
+from beamdesign import horn
+from beamdesign.geometries.common import axisym_rays, aperture_efficiency
+from beamdesign.losses import surface_loss_db
+from beamdesign.nearfield import density_profile
 
 
 def report(key, rows):

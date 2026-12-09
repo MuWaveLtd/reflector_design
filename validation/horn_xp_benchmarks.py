@@ -30,7 +30,7 @@ def _r(x, n=2):
 
 
 def solve(profile, f, n_evan=8, dz_lam=40):
-    from reflector_design.beamdesign import horn_mm
+    from beamdesign import horn_mm
     return horn_mm.solve(profile, f, n_evan=n_evan, dz=C0 / f / dz_lam, thetas=TH)
 
 

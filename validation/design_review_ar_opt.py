@@ -14,14 +14,14 @@ Output: <OUT>/ar/<type>.json (rows per case) and a printed table.
 import json, math, os, sys, warnings
 import numpy as np
 
-from reflector_design.beamdesign import designer, em
+from beamdesign import designer, em
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import polarisation as pol                      # noqa: E402
-from reflector_design.beamdesign.horn import use as horn_use                                    # noqa: E402
-from reflector_design.beamdesign.geometries.common import case_values                           # noqa: E402
-from reflector_design.beamdesign.tolerance import GRID_N                                        # noqa: E402
-from reflector_design.validation import design_review_optimised as dro                          # noqa: E402
+from beamdesign import polarisation as pol                      # noqa: E402
+from beamdesign.horn import use as horn_use                                    # noqa: E402
+from beamdesign.geometries.common import case_values                           # noqa: E402
+from beamdesign.tolerance import GRID_N                                        # noqa: E402
+from validation import design_review_optimised as dro                          # noqa: E402
 
 ANGLES = (0.0, 20.0, 30.0)
 KIND = {"offset_cassegrain": "offset_gregorian", "offset_gregorian": "offset_gregorian",

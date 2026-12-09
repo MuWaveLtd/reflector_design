@@ -9,13 +9,13 @@ setting is focused for, S / S_peak versus lateral offset from the peak; the unmo
 import json, math, os, sys, warnings
 import numpy as np
 
-from reflector_design.beamdesign import designer, em
+from beamdesign import designer, em
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import nearfield                                     # noqa: E402
-from reflector_design.beamdesign.horn import use as horn_use                                        # noqa: E402
-from reflector_design.validation import design_review_optimised as dro                              # noqa: E402
-from reflector_design.validation.oc35_beam_radius import radius_at, ALTS_KFT                        # noqa: E402
+from beamdesign import nearfield                                     # noqa: E402
+from beamdesign.horn import use as horn_use                                        # noqa: E402
+from validation import design_review_optimised as dro                              # noqa: E402
+from validation.oc35_beam_radius import radius_at, ALTS_KFT                        # noqa: E402
 
 HALF = 60.0          # half-length of the cut, m
 

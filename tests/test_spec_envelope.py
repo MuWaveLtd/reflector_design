@@ -6,8 +6,8 @@ import math
 import os
 import unittest
 
-from reflector_design.tests.helpers import ROOT
-from reflector_design.beamdesign.spec import Spec
+from helpers import ROOT
+from beamdesign.spec import Spec
 
 SITE = 1300.0
 RANGES = [15e3, 16e3, 17e3, 18e3, 19e3, 20e3, 21e3, 22e3, 23e3, 24e3]   # Phase 3 envelope, 15-24 km

@@ -9,11 +9,11 @@ import json, math, os, shutil, tempfile, unittest
 
 import numpy as np
 
-from reflector_design.beamdesign import core, designer, margins
-from reflector_design.tests.helpers import ROOT, make_spec, requires_design
-from reflector_design.beamdesign import tolerance
-from reflector_design.beamdesign import robust as RB
-from reflector_design.beamdesign.nearfield import Rectenna
+from beamdesign import core, designer, margins
+from helpers import ROOT, make_spec, requires_design
+from beamdesign import tolerance
+from beamdesign import robust as RB
+from beamdesign.nearfield import Rectenna
 
 CV_REL = "designs/phase1_final_1m_5-25m_200W/cassegrain_vertex"                         # a golden design (axisymmetric)
 CV = os.path.join(ROOT, CV_REL)
@@ -140,7 +140,7 @@ class DesignerRobust(unittest.TestCase):
         self.assertGreater(n_ok, 0)
 
     def test_search_never_worse_than_the_rank_setting(self):
-        from reflector_design.beamdesign import robust
+        from beamdesign import robust
         T = tolerance.Design(CV)
         k = tolerance._nominal(T)
         for case, r0, r in zip(T.cases, T.rows, self.out["operating"]):
@@ -188,7 +188,7 @@ class Margins(unittest.TestCase):
             self.assertAlmostEqual(c["row_source_kW"], r["source_W"] / 1e3, places=3)
 
     def test_cli_writes_json(self):
-        from reflector_design.beamdesign.__main__ import main
+        from beamdesign.__main__ import main
         self.assertEqual(main(["margins", self.folder, "--mdeg", "2.5", "--sub-mm"]), 0)
         r = margins.load(self.folder)
         self.assertEqual((r["mdeg"], r["sub_mm"]), ([2.5], []))

@@ -5,7 +5,7 @@ import unittest
 
 import numpy as np
 
-from reflector_design.beamdesign import em
+from beamdesign import em
 
 
 class J0Sum(unittest.TestCase):

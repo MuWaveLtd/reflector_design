@@ -7,8 +7,8 @@ from types import SimpleNamespace
 
 import numpy as np
 
-from reflector_design.beamdesign import search
-from reflector_design.beamdesign import core
+from beamdesign import search
+from beamdesign import core
 
 
 class FakeField:
@@ -179,7 +179,7 @@ class TestSearch(unittest.TestCase):
     def test_og_walk_free_frame(self):
         # the OG/OC map: u = (1, 0) is the walk-free axis ua = (cos g, 0, sin g), u = (0, 1) is ua turned +90 deg in
         # the plane of symmetry; setting_to_u inverts it (g = -20.49 deg, the 35 m OC's sub_move_axis_deg)
-        from reflector_design.beamdesign.geometries.offset_gregorian import Adapter as OGA
+        from beamdesign.geometries.offset_gregorian import Adapter as OGA
         g = math.radians(-20.49)
         ad = SimpleNamespace(ua=(math.cos(g), 0.0, math.sin(g)))
         for got, ref in ((OGA.u_to_setting(ad, (1.0, 0.0)), (math.cos(g), math.sin(g))),
@@ -227,7 +227,7 @@ class TestSearch(unittest.TestCase):
         self.assertEqual(search.cost_value([1, 1.5, 2, 3, 10], frac, lo, hi), 1e12 * (2 - 0.4))
         self.assertEqual(search.least_power_w([0, 0, 0, 1, 1], frac, lo, hi), math.inf)
         try:
-            from reflector_design.validation import tolerance_study as TS
+            from validation import tolerance_study as TS
         except Exception as exc:                                  # pragma: no cover
             self.skipTest("validation.tolerance_study not importable: %s" % exc)
         C = dict(frac=frac, lo=lo, hi=hi)
@@ -263,8 +263,8 @@ class TestSearch(unittest.TestCase):
 
     def test_sweep_smoke(self):
         # job building only: designer._eval_job is replaced, so no physics runs
-        from reflector_design.beamdesign import designer
-        from reflector_design.beamdesign.spec import Spec
+        from beamdesign import designer
+        from beamdesign.spec import Spec
         seen = []
         with mock.patch.object(designer, "_eval_job", lambda job: seen.append(job) or dict(D=job[1], choice=job[2])):
             out = search.sweep(Spec(power_w=1e3, freq_hz=5.8e9, distances_m=[20e3], antenna="offset"), 1.0, (10.0, 12.0, 0.1), {"s_hi": [35.0, 40.0], 1: [8.0, 9.0], "D": [2.0]})

@@ -1,6 +1,9 @@
 """High-level entry point: Spec -> Design (HFSS inputs, operating table, performance)."""
 import math, time
 from concurrent.futures import ProcessPoolExecutor
+from dataclasses import dataclass
+from types import ModuleType
+from typing import Callable
 from . import core
 from . import em
 from .geometries import cassegrain as cg, cassegrain_shaped as cs, gregorian as gr, offset as of, offset_cassegrain as oc, offset_fanbeam as fb, offset_gregorian as og
@@ -16,32 +19,38 @@ from .geometries import (ring_focus as rf)
 DEFAULT_DISHES = [0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.4, 1.6]
 
 
+@dataclass(frozen=True)
+class _AntennaImplementation:
+    module: ModuleType
+    builder: Callable[[Spec, float, object], object]
+    search_space: type
+    shared_offset_adapter: bool = False
+
+
+_ANTENNA_IMPLEMENTATIONS = {
+    "cassegrain": _AntennaImplementation(
+        cg, lambda spec, D, choice: cg.make_raised(spec, D, *(choice or ("equal_blockage", 0.0))), cg.Adapter),
+    "cassegrain_vertex": _AntennaImplementation(cg, lambda spec, D, choice: cg.make_vertex(spec, D, *choice), cg.Adapter),
+    "ring_focus": _AntennaImplementation(rf, lambda spec, D, choice: rf.make(spec, D, choice), rf.RingAdapter),
+    "offset": _AntennaImplementation(of, lambda spec, D, choice: of.make(spec, D, choice), of.Adapter),
+    "offset_gregorian": _AntennaImplementation(og, lambda spec, D, choice: og.make(spec, D, choice), og.Adapter, True),
+    "offset_cassegrain": _AntennaImplementation(oc, lambda spec, D, choice: oc.make(spec, D, choice), og.Adapter, True),
+    "offset_fanbeam": _AntennaImplementation(fb, lambda spec, D, choice: fb.make(spec, D, choice), fb.Adapter),
+    "cassegrain_shaped": _AntennaImplementation(cs, lambda spec, D, choice: cs.make(spec, D, choice), cs.Adapter),
+    "gregorian": _AntennaImplementation(
+        gr, lambda spec, D, choice: gr.make(spec, D, *(choice or ("equal_blockage",))), gr.Adapter),
+}
+
+
 def _build(spec, D, choice=None):
-    a = spec.antenna
-    if a == "cassegrain":
-        return cg.make_raised(spec, D, *(choice or ("equal_blockage", 0.0)))
-    if a == "cassegrain_vertex":
-        return cg.make_vertex(spec, D, *choice)
-    if a == "ring_focus":
-        return rf.make(spec, D, choice)
-    if a == "offset":
-        return of.make(spec, D, choice)
-    if a == "offset_gregorian":
-        return og.make(spec, D, choice)
-    if a == "offset_cassegrain":
-        return oc.make(spec, D, choice)
-    if a == "offset_fanbeam":
-        return fb.make(spec, D, choice)
-    if a == "cassegrain_shaped":
-        return cs.make(spec, D, choice)
-    if a == "gregorian":
-        return gr.make(spec, D, *(choice or ("equal_blockage",)))
-    raise ValueError(a)
+    implementation = _ANTENNA_IMPLEMENTATIONS.get(spec.antenna)
+    if implementation is None:
+        raise ValueError(spec.antenna)
+    return implementation.builder(spec, D, choice)
 
 
 def _module(spec):
-    return {"cassegrain": cg, "cassegrain_vertex": cg, "ring_focus": rf, "offset": of, "offset_gregorian": og,
-            "offset_cassegrain": oc, "offset_fanbeam": fb, "cassegrain_shaped": cs, "gregorian": gr}[spec.antenna]
+    return _ANTENNA_IMPLEMENTATIONS[spec.antenna].module
 
 
 # Objective of the "refine" / "dense" settings searches. Rectenna.rank is the designer's own ranking: under the
@@ -72,16 +81,17 @@ def _hook(rect, spec):
 def build_adapter(spec, D, choice, keep_profiles=False):
     """Build design (D, choice) and its core.Adapter: (geo, fp, info, ad, rect, cases). The one place that picks the
     adapter of a type and the rectenna and cases (the offset duals bring their own, as ad.rect / ad.cases; the others
-    use Rectenna.from_spec and cases_for). Does not set the frequency or horn model (process-global: the caller does).
+    use Rectenna.from_spec and cases_for). Does not set the frequency or horn model; the caller configures its context.
     keep_profiles is for the offset duals only. Raises RuntimeError if the choice is infeasible for D."""
     built = _build(spec, D, choice)
     if built is None:
         raise RuntimeError("design choice %s is not feasible for D = %.2f m" % (choice, D))
     geo, fp, info = built
-    if spec.antenna in ("offset_gregorian", "offset_cassegrain"):       # one Adapter class for both (sigma on geo)
+    implementation = _ANTENNA_IMPLEMENTATIONS[spec.antenna]
+    if implementation.shared_offset_adapter:       # one Adapter class for both (sigma on geo)
         ad = og.adapter(spec, geo, fp, info, keep_profiles=keep_profiles)
     else:
-        ad = _module(spec).adapter(spec, geo, fp, info)
+        ad = implementation.module.adapter(spec, geo, fp, info)
     if getattr(spec, "repoint_max_m", None) and ad.kind == "planar" and ad.axes:
         ad = core.Repointed(ad, spec.repoint_max_m)      # mount re-pointing as a search axis (search.global_search)
     rect = getattr(ad, "rect", None)
@@ -117,9 +127,7 @@ def _operate(spec, D, choice, keep_profiles=False):
 def _space(spec):
     """The type's core.Adapter subclass: its class-level choice space (core.Adapter.choice_space and the methods
     after it) drives the design search before any geometry is built."""
-    return {"cassegrain": cg.Adapter, "cassegrain_vertex": cg.Adapter, "ring_focus": rf.RingAdapter,
-            "offset": of.Adapter, "offset_gregorian": og.Adapter, "offset_cassegrain": og.Adapter,
-            "offset_fanbeam": fb.Adapter, "cassegrain_shaped": cs.Adapter, "gregorian": gr.Adapter}[spec.antenna]
+    return _ANTENNA_IMPLEMENTATIONS[spec.antenna].search_space
 
 
 def horn_stage1(spec, D):

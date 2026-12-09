@@ -41,8 +41,8 @@ import warnings
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import trade                                                   # noqa: E402
-from reflector_design.validation import trade_study as ts                                       # noqa: E402
+from beamdesign import trade                                                   # noqa: E402
+from validation import trade_study as ts                                       # noqa: E402
 
 OUT = os.path.join(ROOT, "designs", "design_review")
 SITE_M = 1300.0
@@ -164,8 +164,8 @@ GEOM_SUBSET = (6, 9, 12, 18, 21, 24, 30)   # reduced set: clearance 0.2/0.35 D, 
 
 
 def sweep_geometry(w):
-    from reflector_design.beamdesign import em
-    from reflector_design.beamdesign.geometries import offset_gregorian as og
+    from beamdesign import em
+    from beamdesign.geometries import offset_gregorian as og
     em.set_frequency(5.8e9)
     trials = og.cassegrain_trials(35.0)
     for k, (clr, ds, psie) in enumerate(trials):

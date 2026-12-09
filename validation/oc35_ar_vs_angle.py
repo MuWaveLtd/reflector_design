@@ -17,13 +17,13 @@ import json, math, os, sys, warnings
 import numpy as np
 import numba
 
-from reflector_design.beamdesign import designer, em
+from beamdesign import designer, em
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from scipy.interpolate import RegularGridInterpolator                                  # noqa: E402
-from reflector_design.beamdesign import polarisation as pol                               # noqa: E402
-from reflector_design.beamdesign.horn import use as horn_use                                            # noqa: E402
-from reflector_design.validation import design_review_optimised as dro                                  # noqa: E402
+from beamdesign import polarisation as pol                               # noqa: E402
+from beamdesign.horn import use as horn_use                                            # noqa: E402
+from validation import design_review_optimised as dro                                  # noqa: E402
 
 UP = 8
 TH = np.unique(np.concatenate([np.arange(0.0, 2.0, 0.01), np.arange(2.0, 30.0001, 0.05)]))

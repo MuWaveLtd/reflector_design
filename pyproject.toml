@@ -7,6 +7,7 @@ name = "beamdesign"
 version = "0.2.0"
 description = "Power-beaming reflector antenna design (Cassegrain, ring-focus, offset, offset Gregorian) that outputs HFSS build parameters"
 readme = "beamdesign/README.md"
+license = {file = "LICENSE.md"}
 requires-python = ">=3.10"
 dependencies = ["numpy>=2", "scipy", "numba"]
 
@@ -14,7 +15,7 @@ dependencies = ["numpy>=2", "scipy", "numba"]
 cad = ["cadquery"]     # optional: STEP export of the reflectors and horn (GUI Files tab)
 plots = ["matplotlib", "mplhep"]  # optional: per-chart, mplhep-styled PNG export in the GUI
 opt = ["cma"]          # optional: CMA-ES for the continuous horn optimiser (Spec.horn_optimiser "cma"; "nelder" needs only scipy)
-dev = ["pytest", "pytest-xdist", "ruff", "matplotlib"]
+dev = ["pytest", "pytest-xdist", "ruff", "matplotlib", "build"]
 
 [project.scripts]
 beamdesign = "beamdesign.__main__:main"
@@ -24,11 +25,11 @@ beamdesign-gui = "beamdesign.gui.__main__:main"
 packages.find.include = ["beamdesign*"]
 
 [tool.setuptools.package-data]
-"beamdesign.gui" = ["static/**/*"]
+"beamdesign.gui" = ["library_groups.json", "static/**/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["."]
+pythonpath = [".", "tests"]
 markers = [
     "slow: design searches and golden gate (minutes)",
     "gui: starts the local GUI server",

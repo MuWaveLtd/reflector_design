@@ -1,7 +1,7 @@
 """Feed-line loss model (beamdesign/feedline.py) against published waveguide attenuation."""
 import math, unittest
 
-from reflector_design.beamdesign import feedline as fl
+from beamdesign import feedline as fl
 
 FT100 = 30.48                                             # m per 100 ft
 

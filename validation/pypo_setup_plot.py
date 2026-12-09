@@ -8,10 +8,10 @@ import math, os
 import numpy as np
 import matplotlib
 
-from reflector_design.beamdesign import designer, em
+from beamdesign import designer, em
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from reflector_design.validation import pypo_crosscheck as X
+from validation import pypo_crosscheck as X
 
 OUT = os.path.join("validation", "pypo_setup")
 MM = 1e3
@@ -46,7 +46,7 @@ def build_system():
 
 def ray_fan(g, zf, n=9):
     """GO rays from the feed (phase centre at F') in the offset plane: feed -> sub -> main -> 3 m past the aperture."""
-    from reflector_design.beamdesign import po_dual
+    from beamdesign import po_dual
     xf, _, _ = X.frame(g)
     paths = []
     for th in np.linspace(-0.97 * g.theta_e, 0.97 * g.theta_e, n):
@@ -86,8 +86,8 @@ def main():
 def axisym_cassegrain():
     """The 35 m axisymmetric Cassegrain of designs/compare35_newphysics/cassegrain (CassGeom, raised 'kildal' feed)."""
     import json
-    from reflector_design.beamdesign import horn
-    from reflector_design.beamdesign.spec import Spec
+    from beamdesign import horn
+    from beamdesign.spec import Spec
     d = json.load(open("designs/compare35_newphysics/cassegrain/design.json", encoding="utf-8"))
     sp = Spec(**{k: v for k, v in d["spec"].items() if k in Spec.__dataclass_fields__}).validate()
     em.set_frequency(sp.freq_hz)

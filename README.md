@@ -4,10 +4,9 @@ Design tool for a ground antenna that beams 5.8 GHz power to the flat, level win
 aircraft. The Python package `beamdesign` sizes the reflectors and the feed horn, computes the near-field power density
 on the rectenna, and writes HFSS build sheets, CSV tables and plots. A local web GUI (Beamdesign Studio) wraps it.
 
-**Handover note (10 Nov 2026).** Development moved from the old PC (`D:\reflector_design`) to a new one. Everything
-that was open on separate draft PRs (#3 to #12 plus the study branches) is merged on the handover branch
-`claude/project-thread-r5d7uq`, so one checkout has all of it. See [Moving to a new PC](#moving-to-a-new-pc),
-[Current task](#current-task-antenna-type-x-dish-size-x-power) and [Existing results](#existing-simulation-results).
+The repository includes the numerical design package, a local-only GUI, engineering validation scripts, and a small set
+of tracked regression designs. The MuWave proprietary license applies; see [LICENSE.md](LICENSE.md) before using or
+sharing this software.
 
 ## Which case is current
 
@@ -25,7 +24,7 @@ sessions are in [`report/PROJECT_INSTRUCTIONS.md`](report/PROJECT_INSTRUCTIONS.m
 
 ## Install
 
-Python 3.12 (CI and the owner use it; 3.10+ works).
+Python 3.10 or newer. CI covers Python 3.10, 3.12, and 3.14 on Linux, plus Python 3.12 on Windows.
 
 ```bash
 python -m venv .venv && .venv\Scripts\activate     # Windows (Linux/macOS: source .venv/bin/activate)
@@ -34,7 +33,7 @@ pip install -e .[cad,plots]    # optional: STEP export (cadquery), mplhep-styled
 ```
 
 **PyPO (optional, for the physical-optics cross-checks).** PyPO is not on PyPI in a usable form; build it from source
-and point `PYPO_SRC` at its `src` folder. The code defaults to `D:\PyPO-src\src` when `PYPO_SRC` is unset.
+and set `PYPO_SRC` to its `src` folder.
 
 ```bash
 git clone https://github.com/PyPO-dev/PyPO PyPO-src && cd PyPO-src && git checkout 2a05f84    # PyPO 1.2.1
@@ -42,8 +41,8 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_LIBRARY_OUTPUT_DIRECTORY=
 set PYPO_SRC=C:\path\to\PyPO-src\src        # Linux: export PYPO_SRC=$PWD/src
 ```
 
-On Windows the built DLLs may need the names PyPO expects (see PyPO's own install notes). Copying the old PC's
-`D:\PyPO-src` folder (already built) to the same path also works. Tests marked `pypo` are skipped without it.
+On Windows the built DLLs may need the names PyPO expects (see PyPO's own install notes). Tests marked `pypo` are
+skipped unless `PYPO_SRC` points to a usable build.
 
 Useful environment variables:
 
@@ -117,9 +116,10 @@ The tool's own manual (all options, outputs, equations, the GUI tabs) is [`beamd
 * **Validation.** Textbook and published benchmarks (Milligan, Balanis, Granet 1998/2002, NASA DSN 34 m, ALMA),
   PyPO round 2 (canonical cases and full-scale Phase 3: GO within 0.4-1.1 % of PO), in `validation/*.md`.
 
-## Current task: antenna type x dish size x power
+## Design-review study snapshot (November 2026)
 
-Goal: show which antenna type and dish size (30-40 m) delivers the wing target within the **85 kW source cap**, with
+This is a historical study summary, not a statement of current project status. The study compared which antenna type and
+dish size (30-40 m) delivers the wing target within the **85 kW source cap**, with
 a **+-0.25 dB margin** (about +-6 % power for feed-line, atmosphere, surface and source errors), over the review
 envelope **55-75 kft altitude over a 1300 m site, 20 deg slant, both wing headings** (span along / across the slant).
 Model: GO + Fresnel, least source power per case with a free sub move (F2), worst case over the envelope.
@@ -158,31 +158,38 @@ Open items:
 
 ## Existing simulation results
 
-Results are **not** in git: `designs/`, `literature/`, `hfss/`, `examples/`, `report/figures/`, `results/`,
-`validation/*.json|png` and `*.log` are ignored, and the folders committed before those rules were untracked on
-10 Nov 2026 (they remain in history). The working set is the old PC's folder, so copy it whole. Tests that need a
-saved design skip when it is missing.
+Generated experiment outputs, logs, plots, and caches are not versioned. A deliberately small set of design files under
+`designs/` remains tracked as regression fixtures for physics and serialization tests; other local design runs remain
+available on disk but are ignored by Git. Tests requiring optional external tools may skip when those tools are absent.
 
-**In `designs/` on the old PC (* = never committed, so not even in git history):**
+**Tracked regression fixtures:** `designs/compare35_newphysics/`,
+`designs/phase1_final_1m_5-25m_200W/`, `designs/req_oct8/`,
+`designs/tradeoff_25-40/offset_cassegrain_refocus_35m/`,
+`designs/v4_phase1_1m_5-25m_200W/`, `designs/v4_phase1_1m_5-25m_200W_dualmode_horn/`,
+`designs/v4_phase2_1x5m_160m_ground/`,
+`designs/v4_phase2_1x5m_160m_ground_reflection_3m_mounts/`, and
+`designs/slant_scan/dense.json`.
+
+The following table describes historical result families; aside from the tracked fixtures above, these are local-only
+and are not part of a fresh checkout:
 
 | Folder | What |
 |---|---|
-| `compare35_newphysics/` | the 35 m baselines per type (OC, OG, Cassegrain, ring focus) after the physics audit; goldens and the GUI demo read these |
 | `v4_phase3_1x25.5m_55-75kft_2km_site1300m/` | Phase 3 final designs, v4 physics, 55-75 kft, 2 km offset |
 | `v4_phase3_fixed_focus_duals/`, `phase3_*` | earlier Phase 3 runs (fixed focus, slant 0-20 km, 29 m) |
 | `slant_scan/` | 35 m OC least power per slant angle (15-24 km x 0-30 deg) |
 | `trade_results/` * | trade study TS1-TSP8 outputs (`rd-TS*` per worktree; robust and heading-90 matrices), 74 MB |
-| `tradeoff_25-40/` | 25-40 m dish trade-off (408 MB) |
+| `tradeoff_25-40/` | 25-40 m dish trade-off (only the specific golden fixture above is tracked) |
 | `range15_30/`, `band25_35/` *, `squint_fix_check/` *, `phase1_replan/` * | range, band, squint-fix and Phase 1 re-plan checks |
 | `v4_phase1_*`, `v4_phase2_*`, `phase1_*`, `phase2_*`, `study_15-20km_50kW/` | Phase 1/2 designs |
 | `presentation_oct/`, `req_oct8/`, `gui_runs/` | October presentation runs and GUI runs |
 | `v1_pre_audit/`, `v2_post_audit/`, `v3_exact_focus/` | history: before and after the October physics audit |
 
-**Made in cloud sessions (Claude project files, download from the project Library):**
+**External project-file exports (not required for the tracked regression suite):**
 
 | Project-files folder | What |
 |---|---|
-| `design_review/` | the current task: raw sweep JSON (`raw_results_full.tgz`, unpack into `designs/`; `raw_results.tgz` is the first round only), headline and diameter plots, `trade_path.html` |
+| `design_review/` | antenna-type and diameter sweeps, headline and diameter plots, `trade_path.html` |
 | `slant20_55-75kft/` | 35 m OC at 20 deg slant, 55-75 kft: power vs slant, coverage vs distance, limits per altitude |
 | `pypo_round2/` | PyPO full-scale cases C1a, C1b, C2, C3 (chunks resumable with `validation/pypo_fullscale.py`) |
 | `sub_motion/`, `wing_power/`, `oc_geometry/`, `speedup/`, `code_review/` | sub travel and surface tolerances, GO ray-sampling study, OC geometry check, speed report, code review |
@@ -193,27 +200,10 @@ saved design skip when it is missing.
 `validation/PYPO_BENCHMARKS_2.md`, `validation/GO_RAY_SAMPLING.md`, `validation/REGULAR_GREGORIAN.md`,
 `validation/lowalt_asymmetry/README.md`. The full map is [`docs/INDEX.md`](docs/INDEX.md).
 
-## Moving to a new PC
+## Moving a working checkout
 
-1. Close the GUI on the old PC, then copy `D:\reflector_design` whole, including `.git` and the ignored result folders
-   (`designs/`, `literature/`, `hfss/`, `examples/`, `report/figures/`). Also copy `D:\PyPO-src` if you want the
-   PyPO checks without rebuilding.
-2. On the new PC, switch to the handover branch **without losing the result folders**. The old checkout (on
-   `claude/dish-site-view`) still tracks them, and a plain checkout of a branch that untracked them would delete them.
-   Untrack them in the index first; the files stay on disk:
-
-   ```bash
-   git fetch origin
-   git rm -r -q --cached designs literature hfss examples report/figures
-   git ls-files "*.log" | xargs git rm -q --cached       # PowerShell: git ls-files "*.log" | % { git rm -q --cached $_ }
-   git checkout claude/project-thread-r5d7uq
-   git status                                            # should be clean; designs/ etc. still on disk
-   ```
-
-   Then install as above and run the fast tests.
-3. Unpack `design_review/raw_results_full.tgz` from the project files into `designs/` to regenerate the current-task
-   figures without re-running the sweeps.
-4. Optional: point Claude sessions at the new checkout path (the old path `D:\reflector_design` is in project memory).
+Copy the Git checkout normally. Copy ignored local result folders separately if they are needed on the new machine.
+Set `PYPO_SRC` to the built PyPO source directory when running optional physical-optics checks.
 
 ## Folder map
 
@@ -223,7 +213,7 @@ saved design skip when it is missing.
 | `tests/` | pytest suite; `test_golden_designs.py` pins the reference designs (the gate for any change to results) |
 | `validation/` | benchmark and study scripts (textbooks, NASA 34 m, PyPO, design review) and their verdict documents |
 | `report/` | engineering reports: Phase 3 results, trade studies, tolerances, feed line, design review page |
-| `designs/` | saved design folders the tests and GUI use; new runs are written here and are git-ignored |
+| `designs/` | tracked regression fixtures plus ignored local design runs |
 | `hfss/`, `examples/` | early Phase 1 HFSS build sheets and example outputs; they predate the October 2026 physics audit |
 | `docs/`, `literature/` | document index, GUI style rules, archive; reference papers |
 | `design/` | frozen pre-`beamdesign` scripts, kept for reference |

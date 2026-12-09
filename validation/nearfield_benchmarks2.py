@@ -21,11 +21,11 @@ the rest < 7 s with numba), so all are usable from pytest.
 import json, math, pathlib, sys, time
 import numpy as np
 
-from reflector_design.beamdesign import em, horn
+from beamdesign import em, horn
 REPO = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO))
-from reflector_design.beamdesign import po_dual
-from reflector_design.beamdesign.nearfield import fresnel_map, density_profile
+from beamdesign import po_dual
+from beamdesign.nearfield import fresnel_map, density_profile
 
 OUT = REPO / "validation" / "nearfield_benchmarks2.json"
 

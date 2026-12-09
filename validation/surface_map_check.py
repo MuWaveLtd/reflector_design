@@ -11,10 +11,10 @@
 """
 import json, math, time
 import numpy as np
-from reflector_design.beamdesign import surface_map
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.nearfield import fresnel_map
-from reflector_design.beamdesign import designer, em, horn, po_dual
+from beamdesign import surface_map
+from beamdesign.spec import Spec
+from beamdesign.nearfield import fresnel_map
+from beamdesign import designer, em, horn, po_dual
 
 P1 = "designs/v4_phase1_1m_5-25m_200W_dualmode_horn/offset_gregorian"
 P3 = "designs/compare35_newphysics/offset_cassegrain"
@@ -62,7 +62,7 @@ def go_po(geo, fp, R, half, label, n=41):
 def go_po_cases():
     d, spec, geo, fp, info = load(P1)
     go_po(geo, fp, 10.0, max(geo.D, em.cfg.lam * 10.0 / geo.D), "Phase 1 0.8 m offset Gregorian (sub %.1f lambda)" % (geo.Ds_major / em.cfg.lam))
-    from reflector_design.beamdesign.geometries import offset_gregorian as og
+    from beamdesign.geometries import offset_gregorian as og
     s = 1 / 6.0                       # validation/phase3_scaled_po.py: antenna x s, range x s^2, same Fresnel problem
     d, spec, geo, fp, info = load(P3)
     gs = og.OffsetGregorian(geo.D * s, info["clearance"] * s, geo.e, math.degrees(geo.g), geo.c * s, fp, geo.sigma, info["psie"])
@@ -84,7 +84,7 @@ def gain_vs_defocus():
 
 
 def p3(dz_mm=2.0):
-    from reflector_design.beamdesign.geometries import offset_cassegrain as oc
+    from beamdesign.geometries import offset_cassegrain as oc
     out = {}
     for name, over in (("nominal", {}), ("defocus %g mm" % dz_mm, dict(main_surface_zernike={"defocus": dz_mm}))):
         d, spec, geo, fp, info = load(P3, **over)
@@ -107,7 +107,7 @@ def p3(dz_mm=2.0):
 def scan55(dz_mm=2.0):
     """55 kft with the defocus map: settings near the design's own shifted along the walk-free axis (the tool's
     coarse grid misses this narrow feasible valley, see report/SURFACE_MAPS.md)."""
-    from reflector_design.beamdesign.geometries import offset_gregorian as og
+    from beamdesign.geometries import offset_gregorian as og
     d, spec, geo, fp, info = load(P3, main_surface_zernike={"defocus": dz_mm})
     s = Spec(**dict(spec.to_dict(), fixed_focus=True))
     for dx, dz in [(-325, 112), (-400, 140), (-450, 155), (-505, 145), (-505, 175), (-505, 205), (-560, 195)]:
@@ -117,8 +117,8 @@ def scan55(dz_mm=2.0):
 
 def fixed_rows(spec, geo, fp, info, saved_rows):
     """Source power per case with the sub at the saved design settings, scored as evaluate scores (fixed focus)."""
-    from reflector_design.beamdesign.geometries import offset_gregorian as og
-    from reflector_design.beamdesign.geometries.common import cases_for
+    from beamdesign.geometries import offset_gregorian as og
+    from beamdesign.geometries.common import cases_for
     s = Spec(**dict(spec.to_dict(), fixed_focus=True))
     out = []
     for case, r in zip(cases_for(spec, None), saved_rows):

@@ -21,12 +21,12 @@ full scale (the deleted scratch tree work/session_2026-10-14/po_conv, in git his
 """
 import sys, json, math, time
 import numpy as np
-from reflector_design.beamdesign import po_dual
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.horn import use
-from reflector_design.beamdesign.nearfield import fresnel_map
-from reflector_design.beamdesign.geometries import offset_gregorian as og
-from reflector_design.beamdesign import designer, em
+from beamdesign import po_dual
+from beamdesign.spec import Spec
+from beamdesign.horn import use
+from beamdesign.nearfield import fresnel_map
+from beamdesign.geometries import offset_gregorian as og
+from beamdesign import designer, em
 
 
 def main():

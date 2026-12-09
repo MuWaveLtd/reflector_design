@@ -1,7 +1,7 @@
 """Model pieces of beamdesign.tracking against closed-form theory."""
 import math
 import numpy as np
-from reflector_design.beamdesign import tracking as tk
+from beamdesign import tracking as tk
 
 
 def test_type2_steady_error_to_constant_acceleration():

@@ -16,7 +16,7 @@ report/TOLERANCES.md sec. 5, and the requirements that follow. Report: report/TR
 """
 import json, math, os, sys, time
 import numpy as np
-from reflector_design.beamdesign import tracking as tk
+from beamdesign import tracking as tk
 
 DEG = math.pi / 180
 ALLOC = 0.0025 * DEG                                     # per axis, 1 sigma (TOLERANCES.md sec. 5)
@@ -121,8 +121,8 @@ def wind_time_check(U=10.0, wn=2 * math.pi * 0.3, seed=1, dt=0.01, T=1200.0):
 
 # ---------------------------------------------------------------- GO parts
 def go_setup():
-    from reflector_design.validation import tolerance_study as ts
-    from reflector_design.beamdesign.pypo_link import rim_points
+    from validation import tolerance_study as ts
+    from beamdesign.pypo_link import rim_points
     C = ts.setup(ts.DESIGN)
     rt = ts.retuned_settings(ts.DESIGN)
     for r in C["rows"]:
@@ -152,7 +152,7 @@ def best_cov(ts, C, fld, case, pop, guess, half=1.5):
 
 
 def fine_steer(ts, C, centre, tilts=(0.02, 0.05, 0.1, 0.2, 0.3)):
-    from reflector_design.beamdesign import em
+    from beamdesign import em
     geo = C["geo"]
     F_, Fp = np.asarray(geo.F, float), np.asarray(geo.Fp, float)
     pivots = {"sub centre": centre, "main focus F": F_, "feed focus F'": Fp}
@@ -212,7 +212,7 @@ def rectenna_sensor(ts, C, a_dither=(0.1, 0.25, 0.5, 1.0)):
                            coverage_at_peak_dither=[round(c, 4) for c in covs]))
         # y without a dither: two small power detectors fore and aft (nose / tail) at chord offsets +-L: the beam's
         # chord-wise gradient is ~0 on the wing but not L metres off it (amplitude comparison, like monopulse)
-        from reflector_design.beamdesign.nearfield import fresnel_map
+        from beamdesign.nearfield import fresnel_map
         fa = []
         for L in FOREAFT_M:
             def lnr(y0):

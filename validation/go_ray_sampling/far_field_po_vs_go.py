@@ -3,10 +3,10 @@ aperture fields (default ray mesh 101 and converged 801). Polar grid 0-3.5 deg."
 import os, sys, time, math
 import numpy as np
 
-from reflector_design.beamdesign import em, po_dual
+from beamdesign import em, po_dual
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import view3d
+from beamdesign import view3d
 F = ROOT + "/designs/compare35_newphysics/offset_cassegrain"
 ent = view3d._entry(F); des = view3d._design(F, ent); geo = des.geo
 i = int(sys.argv[1]); mstep = float(sys.argv[2])

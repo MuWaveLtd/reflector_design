@@ -5,7 +5,7 @@ import shutil
 import tempfile
 import unittest
 
-from reflector_design.beamdesign import plot_export
+from beamdesign import plot_export
 
 HAS_PLOT_DEPS = importlib.util.find_spec("matplotlib") is not None and importlib.util.find_spec("mplhep") is not None
 

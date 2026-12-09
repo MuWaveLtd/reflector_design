@@ -15,9 +15,9 @@ worst-altitude least power, minimised over the hardware:
 """
 import json, math, os, sys
 import numpy as np
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.nearfield import Rectenna
-from reflector_design.validation.fanbeam_bound import TAPERS, least_power, k
+from beamdesign.spec import Spec
+from beamdesign.nearfield import Rectenna
+from validation.fanbeam_bound import TAPERS, least_power, k
 
 DK = 3.0e-6                   # curvature grid step (1/m): <= 0.07 rad edge phase step on a 45 m aperture
 M = 80                        # grid +-M DK: edge phase to ~ +-1 wave at L = 35 m

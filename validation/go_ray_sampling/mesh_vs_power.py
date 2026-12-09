@@ -3,7 +3,7 @@ import os, sys, time
 import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import view3d
+from beamdesign import view3d
 F = ROOT + "/designs/compare35_newphysics/offset_cassegrain"
 ent = view3d._entry(F); des = view3d._design(F, ent); geo = des.geo
 for i, (row, case) in enumerate(zip(des.rows, des.cases)):

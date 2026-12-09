@@ -7,9 +7,9 @@ import os
 import numpy as np
 import pytest
 
-from reflector_design.beamdesign import trade_metrics as tm
-from reflector_design.beamdesign.nearfield import density_profile, fresnel_map
-from reflector_design.beamdesign import em
+from beamdesign import trade_metrics as tm
+from beamdesign.nearfield import density_profile, fresnel_map
+from beamdesign import em
 
 LAM = 0.05
 D = 100 * LAM          # 100 lambda aperture
@@ -99,8 +99,8 @@ def test_spillover_cos_feed(N, theta_e):
 
 # ---- full designs (need the saved designs, as tests/test_golden_designs.py) -------------------------------------
 def _spec(kind, R=15000.0, slant=0.0):
-    from reflector_design.beamdesign.spec import Spec
-    from reflector_design.beamdesign.designer import infer_choice
+    from beamdesign.spec import Spec
+    from beamdesign.designer import infer_choice
     d = json.load(open(os.path.join(DESIGNS, kind, "design.json")))
     sd = dict(d["spec"])
     sd.update(freq_hz=5.8e9, line_loss_db=0.75, horn_input_radius_m=0.022209, altitudes_m=None, ground_offsets_m=None,
@@ -109,10 +109,17 @@ def _spec(kind, R=15000.0, slant=0.0):
         infer_choice(d)
 
 
-need = pytest.mark.skipif(not os.path.isdir(DESIGNS), reason="needs designs/compare35_newphysics (gitignored)")
+need_offset = pytest.mark.skipif(
+    not os.path.isfile(os.path.join(DESIGNS, "offset_cassegrain", "design.json")),
+    reason="needs designs/compare35_newphysics/offset_cassegrain/design.json (gitignored)",
+)
+need_cassegrain = pytest.mark.skipif(
+    not os.path.isfile(os.path.join(DESIGNS, "cassegrain", "design.json")),
+    reason="needs designs/compare35_newphysics/cassegrain/design.json (gitignored)",
+)
 
 
-@need
+@need_offset
 def test_offset_sub_spill_mesh_vs_cone():
     """Offset Cassegrain, sub unmoved: the sub rim is the feed cone theta_e (circularity error ~0), so the
     stereographic-mesh ray count of the spill (OffsetGregorian.ray, 2-D quadrature) must equal the 1-D cone
@@ -125,7 +132,7 @@ def test_offset_sub_spill_mesh_vs_cone():
     assert sp["spill_main"] < 2e-3                    # GO: the unmoved sub's rim maps onto the main rim
 
 
-@need
+@need_cassegrain
 def test_axisym_power_bookkeeping():
     """Cassegrain: the co-polar feed power the theta classification puts on the aperture equals the power the
     adapter's ray list carries (ray-tube energy conservation, Milligan Eq. 8-84: |a|^2 2 pi r dr summed over the
@@ -142,7 +149,7 @@ def test_axisym_power_bookkeeping():
     assert sp["beam_co"] == pytest.approx(p_rays, rel=5e-3)
 
 
-@need
+@need_cassegrain
 def test_wing_fractions_and_parseval():
     """Power on + outside the wing = 1, and the Fresnel density integrated over a +-12 lambda R / D window equals the
     beam power within the sidelobe power beyond it (Parseval for the Fresnel transform: the plane integral of

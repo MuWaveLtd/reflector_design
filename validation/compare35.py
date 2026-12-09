@@ -13,9 +13,9 @@ the subreflector only (ring focus: fixed_feed, no horn move). Per antenna:
         -> designs/compare35_newphysics/<antenna>/ (design folders) and designs/compare35_newphysics/summary.json
 """
 import json, os, sys
-from reflector_design.beamdesign import horn
-from reflector_design.beamdesign.writer import write
-from reflector_design.beamdesign import Spec, design, designer, em
+from beamdesign import horn
+from beamdesign.writer import write
+from beamdesign import Spec, design, designer, em
 
 BASE = "designs/tradeoff_25-40/offset_cassegrain_refocus_35m"
 OUT = os.path.join("designs", "compare35_newphysics")

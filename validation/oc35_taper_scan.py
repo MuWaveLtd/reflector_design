@@ -13,7 +13,7 @@ import os
 import sys
 import warnings
 
-from reflector_design.beamdesign import em, horn
+from beamdesign import em, horn
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -25,8 +25,8 @@ TRIAL = 18
 
 def main(workers=2):
     warnings.simplefilter("ignore")
-    from reflector_design.validation import horn_opt_sweep as H
-    from reflector_design.beamdesign import horn_opt
+    from validation import horn_opt_sweep as H
+    from beamdesign import horn_opt
     os.makedirs(OUT, exist_ok=True)
     res = {}
     for T in TAPERS:

@@ -3,8 +3,8 @@
 Full tables and the digitized chart: validation/balanis_fig15_28.py, validation/BALANIS_BENCHMARK.md (section F1).
 Chart reading uncertainty is +/-0.02 lambda on a1 and +/-0.015 lambda on b1; worth < 0.1 efficiency point."""
 import importlib.util, os, unittest
-from reflector_design.tests.helpers import ROOT
-from reflector_design.beamdesign import em
+from helpers import ROOT
+from beamdesign import em
 
 _spec = importlib.util.spec_from_file_location("balanis_fig15_28", os.path.join(ROOT, "validation", "balanis_fig15_28.py"))
 F = importlib.util.module_from_spec(_spec)

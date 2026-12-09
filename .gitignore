@@ -4,6 +4,7 @@ design/trade_best.json
 design/trade_rf_best.json
 *.egg-info/
 build/
+dist/
 literature/
 .claude/
 *.csv
@@ -12,6 +13,12 @@ results/
 designs/
 examples/
 hfss/
+# Keep source automation in validation, but continue ignoring generated HFSS projects.
+!validation/hfss/
+validation/hfss/*
+!validation/hfss/*.py
+!validation/hfss/*.md
+!validation/hfss/*.svg
 validation/*.json
 validation/*.png
 /reflector_design/

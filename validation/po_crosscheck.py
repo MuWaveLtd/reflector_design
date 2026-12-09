@@ -16,12 +16,12 @@ Checks:
 """
 import json, math, sys, time
 import numpy as np
-from reflector_design.beamdesign import po_dual
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.horn import use
-from reflector_design.beamdesign.nearfield import fresnel_map, Rectenna
-from reflector_design.beamdesign import designer, em
-import reflector_design.validation.po_subreflector as P
+from beamdesign import po_dual
+from beamdesign.spec import Spec
+from beamdesign.horn import use
+from beamdesign.nearfield import fresnel_map, Rectenna
+from beamdesign import designer, em
+import validation.po_subreflector as P
 
 
 def main():

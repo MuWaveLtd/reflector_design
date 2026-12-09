@@ -18,12 +18,12 @@
 import json, math, os, sys, time
 import numpy as np
 
-from reflector_design.beamdesign import po_dual
-from reflector_design.beamdesign import trade_metrics as tm
-from reflector_design.beamdesign import pypo_link as pl
-from reflector_design.beamdesign.pypo_link import MM, ETA, POL
-from reflector_design.beamdesign import em
-from reflector_design.validation.pypo_crosscheck import build
+from beamdesign import po_dual
+from beamdesign import trade_metrics as tm
+from beamdesign import pypo_link as pl
+from beamdesign.pypo_link import MM, ETA, POL
+from beamdesign import em
+from validation.pypo_crosscheck import build
 
 OUT = os.path.join("validation", "pypo_tierB.json")
 STEER_MM = 2.0

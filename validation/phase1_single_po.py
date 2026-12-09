@@ -15,7 +15,7 @@ import json, math, sys, time
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 
-from reflector_design.beamdesign import designer, em, horn
+from beamdesign import designer, em, horn
 
 HORNS = {"conical": "designs/v4_phase1_1m_5-25m_200W/offset", "dual-mode": "designs/v4_phase1_1m_5-25m_200W_dualmode_horn/offset"}
 DISHES = [0.8, 1.0, 1.2]
@@ -25,9 +25,9 @@ CAPS_W = [200.0, 150.0]
 
 def optimise(args):
     folder, D, R = args
-    from reflector_design.beamdesign import po_dual
-    from reflector_design.beamdesign.spec import Spec
-    from reflector_design.beamdesign.nearfield import Rectenna
+    from beamdesign import po_dual
+    from beamdesign.spec import Spec
+    from beamdesign.nearfield import Rectenna
     d = json.load(open(folder + "/design.json", encoding="utf-8"))
     spec = Spec(**{k: v for k, v in d["spec"].items() if k in Spec.__dataclass_fields__}).validate()
     em.set_frequency(spec.freq_hz)
@@ -71,9 +71,9 @@ def fixed_slide(args):
     """No moving feed: one horn position for every range, only the source power set per range (<= each cap).
     Returns, per cap, the slide with the best mean coverage over RANGES and its per-range coverage."""
     folder, D, step = args
-    from reflector_design.beamdesign import po_dual
-    from reflector_design.beamdesign.spec import Spec
-    from reflector_design.beamdesign.nearfield import Rectenna
+    from beamdesign import po_dual
+    from beamdesign.spec import Spec
+    from beamdesign.nearfield import Rectenna
     d = json.load(open(folder + "/design.json", encoding="utf-8"))
     spec = Spec(**{k: v for k, v in d["spec"].items() if k in Spec.__dataclass_fields__}).validate()
     em.set_frequency(spec.freq_hz)

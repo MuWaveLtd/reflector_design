@@ -16,7 +16,7 @@ import json, math, time
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 
-from reflector_design.beamdesign import em
+from beamdesign import em
 
 FOLDER = "designs/v4_phase1_1m_5-25m_200W_dualmode_horn/offset_gregorian"
 LOG = "validation/phase1_dual_po_dualmode.log"
@@ -28,10 +28,10 @@ PAD = 12                                   # extra cells (5 cm) each side for th
 
 
 def one(R):
-    from reflector_design.beamdesign import po_dual
-    from reflector_design.validation.phase1_dual_po import _setup
-    from reflector_design.validation.tolerance_study import tilted_xy, spectral_field
-    from reflector_design.beamdesign.pypo_link import rim_points
+    from beamdesign import po_dual
+    from validation.phase1_dual_po import _setup
+    from validation.tolerance_study import tilted_xy, spectral_field
+    from beamdesign.pypo_link import rim_points
     d, spec, geo, fp, rect, lossC, ua, _, _ = _setup(FOLDER)
     row = {r["range_m"]: r for r in (json.loads(l) for l in open(LOG, encoding="utf-8") if l.startswith("{"))}[R]
     T = (row["sub_dx_mm"] / 1e3, 0.0, row["sub_dz_mm"] / 1e3)

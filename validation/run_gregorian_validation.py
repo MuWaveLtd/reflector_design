@@ -14,8 +14,8 @@ Results are written to validation/results.json.
 """
 import sys, json, math, pathlib
 import numpy as np
-from reflector_design.validation.exact_gregorian import Exact, build, fresnel, rayleigh_sommerfeld, og
-from reflector_design.beamdesign.nearfield import Rectenna, fresnel_map
+from validation.exact_gregorian import Exact, build, fresnel, rayleigh_sommerfeld, og
+from beamdesign.nearfield import Rectenna, fresnel_map
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DESIGN = ROOT / "designs" / "v2_post_audit" / "offset_gregorian" / "design.json"

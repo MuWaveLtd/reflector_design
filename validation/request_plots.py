@@ -14,7 +14,7 @@ Outputs: report/figures/req_<tag>_*.png
 """
 import json, os, sys
 import numpy as np
-from reflector_design.beamdesign.plot_export import _normalise, _figure
+from beamdesign.plot_export import _normalise, _figure
 
 OUT = os.path.join("report", "figures")
 
@@ -45,7 +45,7 @@ def cuts(series, title, band, vlines, xlabel, tag, label, ymax=None):
 
 
 def phase1(folder, R, dx_mm, dz_mm, horn_w, tag):
-    from reflector_design.validation.phase1_dual_po import _setup
+    from validation.phase1_dual_po import _setup
     d, spec, geo, fp, rect, lossC, ua, po_dual, em = _setup(folder)
     feed = po_dual.horn_feed(fp)
     T = (dx_mm / 1e3, 0.0, dz_mm / 1e3)

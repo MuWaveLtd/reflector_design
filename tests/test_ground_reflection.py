@@ -3,10 +3,10 @@ import math, unittest
 
 import pytest
 
-from reflector_design.beamdesign import Spec
-from reflector_design.tests.helpers import designed
+from beamdesign import Spec
+from helpers import designed
 
-from reflector_design.beamdesign import em
+from beamdesign import em
 
 
 @pytest.mark.slow
@@ -17,7 +17,7 @@ class GroundReflection(unittest.TestCase):
         em.set_frequency(5.79e9)
 
     def test_reflection_coefficients(self):
-        from reflector_design.beamdesign.nearfield import reflection_coefficients
+        from beamdesign.nearfield import reflection_coefficients
         rh, rv = reflection_coefficients(1e-6, 15.0, 0.005)
         self.assertAlmostEqual(rh.real, -1.0, places=4)
         self.assertAlmostEqual(rv.real, -1.0, places=4)
@@ -26,7 +26,7 @@ class GroundReflection(unittest.TestCase):
         self.assertAlmostEqual(abs(rv), 1.0 / 3.0, places=9)
 
     def test_image_matches_exact_two_ray(self):
-        from reflector_design.beamdesign import nearfield as nf
+        from beamdesign import nearfield as nf
         k, lam = em.cfg.k, em.cfg.lam
         h = 0.05 * lam
         xs = [-h, 0.0, h]

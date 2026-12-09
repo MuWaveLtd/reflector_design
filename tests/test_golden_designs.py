@@ -32,11 +32,11 @@ import pytest
 
 import numpy as np
 
-from reflector_design.beamdesign import designer, em
-from reflector_design.tests.helpers import ROOT, load_design
-from reflector_design.beamdesign import horn
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.nearfield import Rectenna
+from beamdesign import designer, em
+from helpers import ROOT, load_design
+from beamdesign import horn
+from beamdesign.spec import Spec
+from beamdesign.nearfield import Rectenna
 
 GOLDEN = os.path.join(ROOT, "tests", "golden_designs.json")
 TOL_BASELINE = os.path.join(ROOT, "tests", "tolerance_baseline_compare35_oc.json")
@@ -179,7 +179,7 @@ def export_checks():
     """The Phase 3 CSV export at a 1 m cell (same grid extent rule, same physics): grid size and the check values the
     receiving team recomputes. The grid's auto half-width and the densities are what shifted silently before."""
     import tempfile
-    from reflector_design.validation import phase3_csv_export
+    from validation import phase3_csv_export
     with tempfile.TemporaryDirectory() as out:
         argv = sys.argv
         sys.argv = ["x", os.path.join(ROOT, EXPORT), out, "auto", "1.0"]
@@ -201,7 +201,7 @@ def tolerance_baseline():
     copied because main() writes tolerances.json next to design.json. Not run by the tests (~2.5 min); T5 compares
     its ported study against this file."""
     import shutil, tempfile
-    from reflector_design.validation import tolerance_study as ts
+    from validation import tolerance_study as ts
     with tempfile.TemporaryDirectory() as tmp:
         shutil.copy(os.path.join(ROOT, "designs/compare35_newphysics/offset_cassegrain/design.json"), tmp)
         ts.N_MC, ts.N_COMBINED = 4, 4

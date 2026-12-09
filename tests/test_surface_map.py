@@ -1,9 +1,9 @@
 """Main-dish surface maps (beamdesign/surface_map.py): input formats, normalisation, and the GO / PO hooks."""
 import json, os, tempfile, unittest
 import numpy as np
-from reflector_design.beamdesign import surface_map
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign import designer, em, horn, po_dual
+from beamdesign import surface_map
+from beamdesign.spec import Spec
+from beamdesign import designer, em, horn, po_dual
 
 FOLDER = "designs/v4_phase1_1m_5-25m_200W_dualmode_horn/offset_gregorian"
 
@@ -73,7 +73,7 @@ class Formats(unittest.TestCase):
         self.assertIsNone(surface_map.from_spec(Spec(**base).validate(), self.G))
 
 
-@unittest.skipUnless(os.path.isdir(FOLDER), "Phase 1 design not present")
+@unittest.skipUnless(os.path.isfile(os.path.join(FOLDER, "design.json")), "Phase 1 design not present")
 class Hooks(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

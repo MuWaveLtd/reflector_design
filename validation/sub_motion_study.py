@@ -14,12 +14,12 @@ import os
 import sys
 import time
 
-from reflector_design.beamdesign import robust, search
+from beamdesign import robust, search
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import trade                                                   # noqa: E402
-from reflector_design.validation import trade_study as ts                                      # noqa: E402
+from beamdesign import trade                                                   # noqa: E402
+from validation import trade_study as ts                                      # noqa: E402
 
 OUT = os.path.join(ROOT, "designs", "sub_motion")
 POINTS = {
@@ -65,7 +65,7 @@ import math                                                                    #
 
 import numpy as np                                                             # noqa: E402
 
-from reflector_design.beamdesign import tolerance                              # noqa: E402
+from beamdesign import tolerance                              # noqa: E402
 
 SENS_RANGES_KM = (15.0, 17.0, 20.0, 24.0)
 CA_GRID = 256          # to_grid size: at 128 the 15 km robust knife edge reads inf (report/TRADE_ROBUST.md §3)

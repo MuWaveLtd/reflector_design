@@ -12,10 +12,10 @@ Every operating row's sub move (dx, dz) and source power are re-optimised exactl
 """
 import json, os, sys
 import numpy as np
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.geometries import offset_gregorian as og
-from reflector_design.beamdesign import designer
-from reflector_design.validation.dualmode_designs import variant_spec
+from beamdesign import em
+from beamdesign.geometries import offset_gregorian as og
+from beamdesign import designer
+from validation.dualmode_designs import variant_spec
 
 CHOICE = (32.0, 20.0, 0.08, 6)      # validation/dualmode_designs_p3.json, dual_mm (other tapers: same cone, S, trial)
 

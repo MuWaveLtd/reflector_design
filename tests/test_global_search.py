@@ -7,8 +7,8 @@ from types import SimpleNamespace
 
 import numpy as np
 
-from reflector_design.beamdesign import search
-from reflector_design.beamdesign import core, robust
+from beamdesign import search
+from beamdesign import core, robust
 
 
 class FakeField:
@@ -231,8 +231,8 @@ class TestRepointed(unittest.TestCase):
 class TestSearchNote(unittest.TestCase):
     def test_every_mode_has_a_note(self):
         from types import SimpleNamespace
-        from reflector_design.beamdesign import designer
-        from reflector_design.beamdesign.spec import SETTINGS_SEARCHES
+        from beamdesign import designer
+        from beamdesign.spec import SETTINGS_SEARCHES
         for mode in SETTINGS_SEARCHES:
             if mode == "coarse":
                 continue

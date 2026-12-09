@@ -12,11 +12,11 @@ import math, os, sys
 import numpy as np
 import matplotlib
 
-from reflector_design.beamdesign import em
+from beamdesign import em
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from reflector_design.validation import pypo_crosscheck as X
-from reflector_design.beamdesign import po_dual
+from validation import pypo_crosscheck as X
+from beamdesign import po_dual
 
 OUT = os.path.join("validation", "pypo_setup")
 ROWS = {15592.8: "55 kft", 21652.6: "75 kft"}

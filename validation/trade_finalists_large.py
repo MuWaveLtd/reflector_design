@@ -30,10 +30,10 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(1, os.path.dirname(HERE))
-import reflector_design.validation.trade_study as ts                                                     # noqa: E402
-import reflector_design.validation.trade_po_og as po                                                     # noqa: E402  (same ts module object)
-from reflector_design.beamdesign import trade                                                 # noqa: E402
-from reflector_design.validation._common import DESIGNS as DESIGNS_DIR, env_dir                              # noqa: E402
+import validation.trade_study as ts                                                     # noqa: E402
+import validation.trade_po_og as po                                                     # noqa: E402  (same ts module object)
+from beamdesign import trade                                                 # noqa: E402
+from validation._common import DESIGNS as DESIGNS_DIR, env_dir                              # noqa: E402
 
 OUT = os.path.join(ts.ROOT, "designs", "trade_large")
 TSP1 = str(env_dir("TSP1_DISH", DESIGNS_DIR / "trade_results" / "rd-TSP1" / "trade_dish_size"))

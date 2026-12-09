@@ -2,18 +2,35 @@
 of the radiation integrals, compiled with numba when it is installed).
 
 All electromagnetic code reads the wavelength / wavenumber from ``cfg`` at
-run time, so a design can be made at any frequency. Worker processes must
-call :func:`set_frequency` themselves (the package does this for you).
+run time, so a design can be made at any frequency. Frequency settings are
+execution-context local; worker processes still set their own frequency.
 """
 import math
+from contextlib import contextmanager
+from contextvars import ContextVar
+from dataclasses import dataclass
 
 C0 = 299_792_458.0
 
 
+@dataclass(frozen=True)
+class _Frequency:
+    freq: float
+    lam: float
+    k: float
+
+
+_DEFAULT_FREQUENCY = _Frequency(5.79e9, C0 / 5.79e9, 2 * math.pi / (C0 / 5.79e9))
+_FREQUENCY = ContextVar("beamdesign_frequency", default=_DEFAULT_FREQUENCY)
+
+
 class _Cfg:
-    freq = 5.79e9
-    lam = C0 / 5.79e9
-    k = 2 * math.pi / (C0 / 5.79e9)
+    """Compatibility view of the current execution context's frequency settings."""
+
+    def __getattr__(self, name):
+        if name in ("freq", "lam", "k"):
+            return getattr(_FREQUENCY.get(), name)
+        raise AttributeError(name)
 
 
 cfg = _Cfg()
@@ -22,10 +39,32 @@ cfg = _Cfg()
 def set_frequency(freq_hz):
     if not (1e8 <= freq_hz <= 3e11):
         raise ValueError("frequency %.3g Hz outside 100 MHz - 300 GHz" % freq_hz)
-    cfg.freq = float(freq_hz)
-    cfg.lam = C0 / cfg.freq
-    cfg.k = 2 * math.pi / cfg.lam
+    freq = float(freq_hz)
+    lam = C0 / freq
+    _FREQUENCY.set(_Frequency(freq, lam, 2 * math.pi / lam))
     return cfg
+
+
+@contextmanager
+def frequency_context(freq_hz):
+    """Temporarily set the frequency in this thread or async context."""
+    if not (1e8 <= freq_hz <= 3e11):
+        raise ValueError("frequency %.3g Hz outside 100 MHz - 300 GHz" % freq_hz)
+    freq = float(freq_hz)
+    lam = C0 / freq
+    token = _FREQUENCY.set(_Frequency(freq, lam, 2 * math.pi / lam))
+    try:
+        yield cfg
+    finally:
+        _FREQUENCY.reset(token)
+
+
+def _snapshot_context():
+    return _FREQUENCY.get()
+
+
+def _restore_context(frequency):
+    _FREQUENCY.set(frequency)
 
 
 def j0(x):

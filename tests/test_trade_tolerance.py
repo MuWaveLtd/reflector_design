@@ -21,9 +21,9 @@ import math, os, unittest
 
 import numpy as np
 
-from reflector_design.beamdesign import em, robust, search
-from reflector_design.tests.helpers import ROOT
-from reflector_design.beamdesign import tolerance as TL
+from beamdesign import em, robust, search
+from helpers import ROOT
+from beamdesign import tolerance as TL
 
 OC = os.path.join(ROOT, "designs/compare35_newphysics/offset_cassegrain")
 CASS = os.path.join(ROOT, "designs/compare35_newphysics/cassegrain")

@@ -5,8 +5,8 @@ physical optics when the subreflector is moved, from the scaled-PO logs.
 Output: report/figures/conclusions/po_vs_ray_sub_moves.png
 """
 import json, math, os
-from reflector_design.validation.presentation_results import _fig, _save
-from reflector_design.beamdesign.plot_export import PALETTE
+from validation.presentation_results import _fig, _save
+from beamdesign.plot_export import PALETTE
 
 LOGS = [  # log, label, subreflector size at the scale run (wavelengths)
     ("designs/presentation_oct/scaledpo_refocus_s025.log", "35 m offset Gregorian, 1/4 scale (sub 17 λ)", 0),

@@ -2,9 +2,9 @@
 import unittest
 
 
-from reflector_design.beamdesign import Spec, design
-from reflector_design.tests.helpers import phase1_spec
-from reflector_design.beamdesign import em
+from beamdesign import Spec, design
+from helpers import phase1_spec
+from beamdesign import em
 
 
 class FanBeamReflector(unittest.TestCase):
@@ -27,7 +27,7 @@ class FanBeamReflector(unittest.TestCase):
         self.assertGreater(g["aperture_x"]["mm"], g["aperture_y"]["mm"])
 
     def test_aperture_power_conservation(self):
-        from reflector_design.beamdesign.geometries import offset_fanbeam as fbm
+        from beamdesign.geometries import offset_fanbeam as fbm
         em.set_frequency(5.79e9)
         spec = phase1_spec(distances_m=[160.0], antenna="offset_fanbeam", rectenna_shape="rectangle",
                     rectenna_side_m=1.0, rectenna_height_m=5.0).validate()

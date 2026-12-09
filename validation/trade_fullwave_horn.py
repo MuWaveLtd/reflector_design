@@ -35,13 +35,13 @@ import time
 
 import numpy as np
 
-from reflector_design.beamdesign import designer, em, horn, horn_mm
+from beamdesign import designer, em, horn, horn_mm
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import trade                        # noqa: E402
-from reflector_design.beamdesign.spec import Spec                                                 # noqa: E402
-from reflector_design.validation._common import DESIGNS, env_dir                                  # noqa: E402
+from beamdesign import trade                        # noqa: E402
+from beamdesign.spec import Spec                                                 # noqa: E402
+from validation._common import DESIGNS, env_dir                                  # noqa: E402
 
 OUT = os.path.join(ROOT, "designs", "trade_fullwave")
 # the TS4 screening results (read only); override with TRADE_DIR

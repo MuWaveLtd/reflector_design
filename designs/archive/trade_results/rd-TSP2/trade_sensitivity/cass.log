@@ -1,6 +1,0 @@
-  cassegrain_fd0.40_sub2.0m_H2: 301 settings x 3 targets in 255 s; 80 % identity {'same_inf': True, 'max_rel': 0.0}
-  cassegrain_fd0.40_sub2.0m_H2: surface 0.0642 -> 0.2567 dB, factor 1.04532, direct check max rel 4.35e-06
-
-real	4m32.144s
-user	0m0.000s
-sys	0m0.000s

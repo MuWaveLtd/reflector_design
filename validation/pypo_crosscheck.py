@@ -21,13 +21,13 @@ The PyPO model builders live in beamdesign/pypo_link.py (shared with the GUI).
 import json, math, os, sys, time
 import numpy as np
 
-from reflector_design.beamdesign import po_dual  # noqa: E402
-from reflector_design.beamdesign.spec import Spec                    # noqa: E402
-from reflector_design.beamdesign.nearfield import fresnel_map        # noqa: E402
-from reflector_design.beamdesign.geometries import offset_gregorian as og   # noqa: E402
-from reflector_design.beamdesign.pypo_link import (System, frame, rim_points, fit_ellipse, add_sub, add_feed, pypo_run,   # noqa: E402,F401
+from beamdesign import po_dual  # noqa: E402
+from beamdesign.spec import Spec                    # noqa: E402
+from beamdesign.nearfield import fresnel_map        # noqa: E402
+from beamdesign.geometries import offset_gregorian as og   # noqa: E402
+from beamdesign.pypo_link import (System, frame, rim_points, fit_ellipse, add_sub, add_feed, pypo_run,   # noqa: E402,F401
                                   MM, ETA, POL, THREADS, pypo)
-from reflector_design.beamdesign import designer, em, horn
+from beamdesign import designer, em, horn
 pypo()                                              # puts PyPO on sys.path for scripts that import it directly
 
 DESIGN = "designs/compare35_newphysics/offset_cassegrain"
@@ -45,7 +45,7 @@ def build(s):
 
 def xpol_db(E, core):
     """RHCP / LHCP power over the spot for propagation along +z (polarisation.cp_components)."""
-    from reflector_design.beamdesign.polarisation import cp_components
+    from beamdesign.polarisation import cp_components
     el, er = cp_components(E[:, 0], E[:, 1])
     return round(float(10 * np.log10(np.sum(np.abs(er[core]) ** 2) / np.sum(np.abs(el[core]) ** 2))), 2)
 

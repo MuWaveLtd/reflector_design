@@ -3,13 +3,13 @@ test_granet, test_fanbeam, test_tau)."""
 import math, os, sys, tempfile, unittest
 
 
-from reflector_design.beamdesign import Spec, design, write
-from reflector_design.beamdesign.geometries import cassegrain as cg, offset as of
-from reflector_design.tests.helpers import phase1_spec
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.nearfield import density_profile, fresnel_map
-from reflector_design.beamdesign.geometries import offset_gregorian as og
-from reflector_design.beamdesign.geometries.common import axisym_rays, aperture_efficiency
+from beamdesign import Spec, design, write
+from beamdesign.geometries import cassegrain as cg, offset as of
+from helpers import phase1_spec
+from beamdesign import em
+from beamdesign.nearfield import density_profile, fresnel_map
+from beamdesign.geometries import offset_gregorian as og
+from beamdesign.geometries.common import axisym_rays, aperture_efficiency
 
 
 class NearField(unittest.TestCase):
@@ -31,7 +31,7 @@ class SlantGeometry(unittest.TestCase):
 
     def setUp(self):
         em.set_frequency(5.79e9)
-        from reflector_design.beamdesign.nearfield import Rectenna
+        from beamdesign.nearfield import Rectenna
         self.rect = Rectenna(1.0, 25.0, 35.0, shape="rectangle", height=25.5)
 
     def _spec(self, **kw):
@@ -49,7 +49,7 @@ class SlantGeometry(unittest.TestCase):
         self.assertAlmostEqual(c1.factor, 16764.0 / c1.R, places=12)                  # cos(psi) = h / R
 
     def test_projection_by_hand(self):
-        from reflector_design.beamdesign.spec import Case
+        from beamdesign.spec import Case
         psi = math.radians(50.0)
         fp0 = self.rect.footprint(Case(R=1.0, altitude=1.0, offset=0.0, psi=psi, phi=0.0))
         # heading 0: the 25.5 m height axis is radial -> X extent 25.5 cos(50) = 16.391, Y extent 1.0
@@ -60,8 +60,8 @@ class SlantGeometry(unittest.TestCase):
         self.assertAlmostEqual(max(p[1] for p in fp90) - min(p[1] for p in fp90), 25.5, places=3)
 
     def test_zero_offset_equals_range(self):
-        from reflector_design.beamdesign.geometries.offset import evaluate as off_eval
-        from reflector_design.beamdesign.geometries import offset as off
+        from beamdesign.geometries.offset import evaluate as off_eval
+        from beamdesign.geometries import offset as off
         sl = self._spec(altitudes_m=[16764.0], ground_offsets_m=[0.0])
         rg = Spec(power_w=1e5, freq_hz=5.79e9, distances_m=[16764.0], antenna="offset", rectenna_side_m=1.0,
                   rectenna_shape="rectangle", rectenna_height_m=25.5, horn_search=False).validate()
@@ -73,9 +73,9 @@ class SlantGeometry(unittest.TestCase):
         self.assertAlmostEqual(a["inband_pct"], b["inband_pct"], delta=1.0)
 
     def test_far_field_surface_density_and_paths(self):
-        from reflector_design.beamdesign.spec import Case
-        from reflector_design.beamdesign.geometries.common import case_values
-        from reflector_design.beamdesign.nearfield import fresnel_points
+        from beamdesign.spec import Case
+        from beamdesign.geometries.common import case_values
+        from beamdesign.nearfield import fresnel_points
         lam, a, n = em.cfg.lam, 0.5, 80
         h = 2 * a / n
         xs = [-a + (i + 0.5) * h for i in range(n)]
@@ -101,7 +101,7 @@ class GoldstoneMeasured(unittest.TestCase):
     Model: the package's raised Cassegrain, 26 m, f/D 0.35, 12 dB horn, focused at infinity."""
 
     def test_beam_on_the_array(self):
-        from reflector_design.beamdesign.geometries import cassegrain as cg
+        from beamdesign.geometries import cassegrain as cg
         em.set_frequency(2.388e9)
         spec = Spec(power_w=4.5e5, freq_hz=2.388e9, distances_m=[1540.0], antenna="cassegrain", horn_search=False).validate()
         geo, fp, info = cg.make_raised(spec, 26.0, "equal_blockage", 0.0, 32.0, 12.0, 0.12, 0.35)
@@ -135,7 +135,7 @@ class ShapedCassegrain(unittest.TestCase):
         self.spec = phase1_spec(distances_m=[10.0], antenna="cassegrain").validate()
 
     def test_classical_mapping_reproduces_classical_surfaces(self):
-        from reflector_design.beamdesign.geometries import cassegrain_shaped as cs
+        from beamdesign.geometries import cassegrain_shaped as cs
         geo0, fp, info = cg.make_raised(self.spec, 2.0, "equal_blockage", 0.0, 32.0, 12.0, 0.12, 0.35)
         sh = cs.ShapedCassegrain(geo0, fp, 0.0, mapping=lambda t: (geo0.trace(t, 0.0) or (0.0, 0.0))[0])
         self.assertLess(max(abs(z - r * r / (4 * geo0.f)) for r, z in sh.main[5:]), 1e-8)
@@ -143,7 +143,7 @@ class ShapedCassegrain(unittest.TestCase):
         self.assertAlmostEqual(sh.Rv, geo0.b ** 2 / geo0.a, places=4)
 
     def test_prescribed_aperture_and_equal_path(self):
-        from reflector_design.beamdesign.geometries import cassegrain_shaped as cs
+        from beamdesign.geometries import cassegrain_shaped as cs
         geo, fp, info = cs.make(self.spec, 2.0, (32.0, 12.0, 0.12, 0.0))
         Ls = [geo.trace(geo.theta0 * i / 10, 0.0)[1] for i in range(1, 10)]
         self.assertLess((max(Ls) - min(Ls)) / em.cfg.lam, 1e-4)
@@ -158,7 +158,7 @@ class ShapedCassegrain(unittest.TestCase):
 class MinPowerFallback(unittest.TestCase):
     def test_missing_designs_ranked_by_coverage_not_power(self):
         # when no candidate meets the target, the better-covering one must win even though it needs more power
-        from reflector_design.beamdesign.designer import _merit
+        from beamdesign.designer import _merit
         spec = Spec(power_w=1e9, freq_hz=5.79e9, distances_m=[160.0], antenna="offset", sizing_objective="min_power")
         poor = dict(meets_target=False, worst_inband_pct=36.8, mean=36.8, required_source_W=464.0)
         good = dict(meets_target=False, worst_inband_pct=79.5, mean=79.5, required_source_W=1500.0)
@@ -207,7 +207,7 @@ class SizingObjective(unittest.TestCase):
     """Least-power evaluation of the rectenna metric on hand-worked cell values (band 25-35, ratio 1.4)."""
 
     def test_least_power_vs_best_coverage(self):
-        from reflector_design.beamdesign.nearfield import Rectenna
+        from beamdesign.nearfield import Rectenna
         vals = [float(v) for v in range(1, 11)]               # density per W at the horn in 10 cells
         cov = Rectenna(1.0, 25.0, 35.0)
         ev = cov.eval_values(vals, 1e9)
@@ -270,7 +270,7 @@ class BeamMetrics(unittest.TestCase):
                 self.assertAlmostEqual(b["bw%d_%s_m" % (lvl, ax)] / w, 1.0, delta=0.01, msg="bw%d_%s" % (lvl, ax))
 
     def test_axisymmetric(self):
-        from reflector_design.beamdesign.geometries.common import axisym_beam
+        from beamdesign.geometries.common import axisym_beam
         n = 1500
         dr = self.a / n
         A0 = 1 / math.sqrt(math.pi * self.a ** 2)
@@ -280,7 +280,7 @@ class BeamMetrics(unittest.TestCase):
         self.assertAlmostEqual(b["bw3_x_deg"], math.degrees(1.029 * em.cfg.lam / (2 * self.a)), delta=0.01)   # 1.029 lambda/D
 
     def test_planar(self):
-        from reflector_design.beamdesign.geometries.common import planar_beam
+        from beamdesign.geometries.common import planar_beam
         n = 120
         h = 2 * self.a / n
         xs = [-self.a + (i + 0.5) * h for i in range(n)]

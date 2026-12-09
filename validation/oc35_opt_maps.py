@@ -19,8 +19,8 @@ S_LOW = 25.0
 
 
 def compute(slant):
-    from reflector_design.validation import horn_opt_sweep as H
-    from reflector_design.beamdesign import designer
+    from validation import horn_opt_sweep as H
+    from beamdesign import designer
     spec = H.make_spec(slant_ranges_m=[round(H.range_m(k, slant), 1) for k in ALTS_KFT], slant_angles_deg=[slant],
                        rectenna_headings_deg=list(HEADINGS), workers=1, repoint_max_m=150.0, **H.BOX)
     return designer._operate(spec, 35.0, CHOICE, keep_profiles=True)[4]["rows"]
@@ -28,7 +28,7 @@ def compute(slant):
 
 def render(rows, slant, out):
     import numpy as np
-    from reflector_design.beamdesign import plot_export as pe
+    from beamdesign import plot_export as pe
     os.makedirs(out, exist_ok=True)
     ranges = sorted({r["range_m"] for r in rows})
     for r in rows:

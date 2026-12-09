@@ -21,13 +21,13 @@ import sys
 import time
 import warnings
 
-from reflector_design.beamdesign import robust
+from beamdesign import robust
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import trade                                        # noqa: E402
-from reflector_design.validation.trade_study import by_heading, make_spec                # noqa: E402
-from reflector_design.validation._common import DESIGNS, env_dir                              # noqa: E402
+from beamdesign import trade                                        # noqa: E402
+from validation.trade_study import by_heading, make_spec                # noqa: E402
+from validation._common import DESIGNS, env_dir                              # noqa: E402
 
 TS4 = str(env_dir("TS4_TRADE", DESIGNS / "trade"))
 OUT = os.path.join(ROOT, "designs", "trade_robust")
@@ -63,7 +63,7 @@ def identity(keys):
     x the nominal surface items) and (b) through trade.setting_row(objective="robust") on the matrix's build. They
     must agree (same quantity, two code paths). The robust matrix F2 at that case must not exceed them by more
     than the search tolerance (it holds more seeds than operating_settings' line scans)."""
-    from reflector_design.beamdesign import tolerance as TL
+    from beamdesign import tolerance as TL
     rows = []
     for key in keys:
         fr = os.path.join(OUT, key, "matrix.json")

@@ -22,10 +22,10 @@ import sys
 import numpy as np
 from scipy.ndimage import zoom
 
-from reflector_design.beamdesign import em
+from beamdesign import em
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from reflector_design.beamdesign import view3d  # noqa: E402
+from beamdesign import view3d  # noqa: E402
 
 
 def main(argv):

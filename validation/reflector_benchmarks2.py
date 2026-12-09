@@ -20,14 +20,14 @@ Fast enough for a pytest (< 30 s each on 12 cores with numba): terada_squint, ru
 """
 import json, math, os, sys, time
 import numpy as np
-from reflector_design.beamdesign import po_dual
-from reflector_design.beamdesign import polarisation as pol
-from reflector_design.beamdesign.geometries import offset_gregorian as og
-from reflector_design.beamdesign.geometries.offset import OffsetReflector
-from reflector_design.beamdesign.geometries.cassegrain import CassGeom
-from reflector_design.beamdesign.geometries.common import axisym_rays, aperture_efficiency
-from reflector_design.beamdesign.losses import diffraction_loss
-from reflector_design.beamdesign import em
+from beamdesign import po_dual
+from beamdesign import polarisation as pol
+from beamdesign.geometries import offset_gregorian as og
+from beamdesign.geometries.offset import OffsetReflector
+from beamdesign.geometries.cassegrain import CassGeom
+from beamdesign.geometries.common import axisym_rays, aperture_efficiency
+from beamdesign.losses import diffraction_loss
+from beamdesign import em
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FAST = ("terada_squint", "rusch_taper")

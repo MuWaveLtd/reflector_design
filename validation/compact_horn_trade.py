@@ -14,10 +14,10 @@ HORNS = [(32.0, 22.0, 0.08), (32.0, 22.0, 0.12), (32.0, 20.0, 0.12), (32.0, 20.0
 
 
 def one(h):
-    from reflector_design.beamdesign import em
-    from reflector_design.beamdesign.spec import Spec
-    from reflector_design.beamdesign.designer import finalise
-    from reflector_design.beamdesign.horn import feed, horn_geometry
+    from beamdesign import em
+    from beamdesign.spec import Spec
+    from beamdesign.designer import finalise
+    from beamdesign.horn import feed, horn_geometry
     d0 = json.load(open(ROOT / "designs/phase1_final_shorthorns_1m_5-25m_200W/offset_gregorian/design.json"))
     spec = Spec(**d0["spec"]).validate()
     em.set_frequency(spec.freq_hz)

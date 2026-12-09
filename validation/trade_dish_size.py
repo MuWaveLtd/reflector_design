@@ -24,9 +24,9 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import trade                                                   # noqa: E402
-from reflector_design.validation import trade_study as ts                                       # noqa: E402
-from reflector_design.validation._common import DESIGNS, env_dir                              # noqa: E402
+from beamdesign import trade                                                   # noqa: E402
+from validation import trade_study as ts                                       # noqa: E402
+from validation._common import DESIGNS, env_dir                              # noqa: E402
 
 OUT = os.path.join(ROOT, "designs", "trade_dish_size")
 POINT = dict(antenna="offset_gregorian", horn="H2", fd=None, sub=None, key="offset_gregorian_H2")

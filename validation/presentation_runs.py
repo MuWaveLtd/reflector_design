@@ -9,9 +9,9 @@ target), fixed focus, every dual-reflector type, so the best 35 m design can be 
     python -m validation.presentation_runs phase2|phase3 <out root>
 """
 import math, os, sys
-from reflector_design.beamdesign import Spec, design, write
-from reflector_design.validation._common import ROOT
-from reflector_design.validation._specs import BAND_W_M2, spec_from_saved
+from beamdesign import Spec, design, write
+from validation._common import ROOT
+from validation._specs import BAND_W_M2, spec_from_saved
 
 P3_BASE = ROOT / "designs/req_oct8/p3_panels_1300m_25-35/offset_gregorian/design.json"
 

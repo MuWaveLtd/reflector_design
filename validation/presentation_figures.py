@@ -34,7 +34,7 @@ def band_plot(ax, x, y, S, title, outline=None):
 
 
 def phase1(folder=P1, R=15.0, T=(69.25e-3, 0.0, -38.87e-3), pw=153.2, inband=94.8, name="present_phase1_dual_15m.png"):
-    from reflector_design.validation.phase1_dual_po import _setup
+    from validation.phase1_dual_po import _setup
     d, spec, geo, fp, rect, lossC, ua, po_dual, em = _setup(folder)
     xs = np.linspace(-0.9, 0.9, 73)
     Xg, Yg = np.meshgrid(xs, xs, indexing="ij")

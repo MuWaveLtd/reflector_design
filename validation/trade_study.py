@@ -42,13 +42,13 @@ from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
 
-from reflector_design.beamdesign import core, designer, em, po_dual, tolerance as TL
-from reflector_design.beamdesign.geometries import cassegrain as cg
+from beamdesign import core, designer, em, po_dual, tolerance as TL
+from beamdesign.geometries import cassegrain as cg
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import trade                                   # noqa: E402
-from reflector_design.beamdesign.spec import Spec                                              # noqa: E402
+from beamdesign import trade                                   # noqa: E402
+from beamdesign.spec import Spec                                              # noqa: E402
 
 OUT = os.path.join(ROOT, "designs", "trade")
 D_M = 35.0
@@ -121,8 +121,8 @@ def _sizing_patch(p):
     the module functions designer._build calls): raised Cassegrain 'eqblock' / 'kildal' -> only that sizing in
     cassegrain.candidates_raised; shaped 'kildal' -> Spec.sub_diameter_m = Kildal's d for each candidate's horn
     (losses.kildal_optimum on the reference classical geometry, as cassegrain_shaped.make reports it)."""
-    from reflector_design.beamdesign.geometries import cassegrain_shaped as cs
-    from reflector_design.beamdesign.losses import kildal_optimum
+    from beamdesign.geometries import cassegrain_shaped as cs
+    from beamdesign.losses import kildal_optimum
     saved = cg.candidates_raised, cs.make
     if p["antenna"] == "cassegrain" and isinstance(p["sub"], str):
         sizing = "equal_blockage" if p["sub"] == "eqblock" else "kildal"
@@ -148,7 +148,7 @@ def freeze(p, sd, choice):
         return dict(sd), list(choice)
     spec = make_spec(sd)
     em.set_frequency(spec.freq_hz)
-    from reflector_design.beamdesign import horn
+    from beamdesign import horn
     horn.use(spec.horn_type, spec.feed_model, spec.horn_input_radius_m)
     with _sizing_patch(p):
         geo = designer._build(spec, D_M, tuple(choice))[0]
@@ -394,7 +394,7 @@ def metrics_point(key):
     24 km 30 deg, heading 0, at the matrix's F2 setting of that case); writes <key>/metrics.json."""
     import warnings
     warnings.simplefilter("ignore")
-    from reflector_design.beamdesign import trade_metrics as TM
+    from beamdesign import trade_metrics as TM
     folder = os.path.join(OUT, key)
     f = os.path.join(folder, "metrics.json")
     if os.path.exists(f):
@@ -466,7 +466,7 @@ def po_check(key=None, km=15.0, deg=30.0):
     case, both headings, each at its own F2 setting from the matrix. PO densities x the loss budget without its
     'sub diffraction' item (PO contains the sub's diffraction) x case.factor, on the same beam-normal cell
     projections the design model uses (common.case_values). Writes designs/trade/po_check.json."""
-    from reflector_design.beamdesign import search
+    from beamdesign import search
     key = key or min((json.load(open(os.path.join(OUT, k, "point.json"))) for k in os.listdir(OUT)
                       if k.startswith("offset_cassegrain") and os.path.exists(os.path.join(OUT, k, "point.json"))),
                      key=lambda r: rank_key(r["focusing"]))["point"]["key"]

@@ -33,9 +33,9 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from reflector_design.beamdesign import trade                                                  # noqa: E402
-from reflector_design.beamdesign.spec import Spec                                              # noqa: E402
-from reflector_design.validation.trade_study import rank_key                                   # noqa: E402
+from beamdesign import trade                                                  # noqa: E402
+from beamdesign.spec import Spec                                              # noqa: E402
+from validation.trade_study import rank_key                                   # noqa: E402
 
 OUT = os.path.join(ROOT, "designs", "trade_sensitivity")
 KEYS = ("offset_gregorian_H2", "cassegrain_fd0.40_sub2.0m_H2", "offset_cassegrain_H2")

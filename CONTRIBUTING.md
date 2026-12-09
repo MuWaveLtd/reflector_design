@@ -6,7 +6,7 @@ The engineering rules and fixed project decisions are in [`CLAUDE.md`](CLAUDE.md
 ## Setup
 
 ```bash
-python -m venv .venv && . .venv/bin/activate      # Python 3.10+; CI and the owner use 3.12
+python -m venv .venv && . .venv/bin/activate      # Python 3.10+; CI covers 3.10, 3.12, 3.14 and Windows 3.12
 pip install -e .[dev]                             # numpy, scipy, numba, pytest, pytest-xdist, ruff, matplotlib
 ```
 
@@ -15,9 +15,9 @@ environment variable set to its `src` folder.
 
 ## Tests and lint
 
-* Fast suite (what CI runs): `ruff check .` and `pytest -m "not slow and not gui and not pypo" -n auto`.
-* Golden gate (any change that can move results): `pytest -q tests/test_golden_designs.py` (about a minute, add
-  `-n auto` to parallelise). CI runs it only on request (Actions, "ci", Run workflow, tick `goldens`).
+* Fast suite (what CI runs): `ruff check .` and `python -m pytest -m "not slow and not gui and not pypo" -n auto`.
+* Golden gate (any change that can move results): `python -m pytest -q tests/test_golden_designs.py -n auto`. CI runs it
+  on pushes and pull requests.
 * Whole suite: `pytest -q tests` (several minutes). After renaming or deleting a function, run
   `pytest -q tests/test_validation_imports.py tests/test_validation_scripts.py`.
 * Tests must assert independent values (published numbers, analytic identities), not numbers copied from the
@@ -25,8 +25,8 @@ environment variable set to its `src` folder.
 
 ## Branches and pull requests
 
-Work on a feature branch. Never push to, merge into or rewrite `main`. Open draft pull requests only and do not merge
-them yourself; the owner merges.
+Work on a feature branch. Never push to, merge into or rewrite `main`. Open pull requests for review; do not merge
+them yourself unless you have repository-owner approval.
 
 ## Changing a golden
 
@@ -41,7 +41,7 @@ one function per idea. Type hints are welcome on new public functions but are no
 from the repo root as `python -m validation.<name>` and take result folders from environment variables (see
 `validation/_common.py`), never hard-coded paths.
 
-## Licence
+## License
 
-The repository has no licence file yet. The owner has to choose one (it is not something to invent in a pull
-request); until then all rights are reserved by the owner.
+This project uses the proprietary MuWave license in [`LICENSE.md`](LICENSE.md). Use and distribution are limited by
+its terms; do not publish or share the code outside authorized MuWave use.

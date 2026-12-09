@@ -9,10 +9,10 @@ Run: python -m validation.granet_patterns   (about 3-4 minutes: the 100 lambda e
 """
 import math, time
 import numpy as np
-from reflector_design.beamdesign import po_dual
-from reflector_design.beamdesign.geometries import offset_gregorian as og
-from reflector_design.beamdesign import em
-from reflector_design.validation.granet_benchmark import TABLE5, granet_option1, build_ours, GaussianFeed
+from beamdesign import po_dual
+from beamdesign.geometries import offset_gregorian as og
+from beamdesign import em
+from validation.granet_benchmark import TABLE5, granet_option1, build_ours, GaussianFeed
 
 # read off Figs. 6b-9b: (peak dBi, first sidelobe dBi range, its |angle| deg range, cross-pol peak dBi, plot range deg)
 FIGURES = {

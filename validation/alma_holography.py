@@ -22,8 +22,8 @@ R is taken from the aperture plane through the focus; a 5 m ambiguity in that re
 """
 import json, math, os
 import numpy as np
-from reflector_design.beamdesign import em
-from reflector_design.beamdesign.nearfield import fresnel_map
+from beamdesign import em
+from beamdesign.nearfield import fresnel_map
 
 D, F = 12.0, 4.8
 FREQ = 104.02e9

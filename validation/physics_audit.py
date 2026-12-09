@@ -15,11 +15,11 @@ For each operating row of a saved design (range, sub move, horn power) it compar
 """
 import json, math, sys, time
 import numpy as np
-from reflector_design.beamdesign import po_dual
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.horn import use as horn_use
-from reflector_design.beamdesign.nearfield import Rectenna, fresnel_map
-from reflector_design.beamdesign import designer, em
+from beamdesign import po_dual
+from beamdesign.spec import Spec
+from beamdesign.horn import use as horn_use
+from beamdesign.nearfield import Rectenna, fresnel_map
+from beamdesign import designer, em
 
 
 def rs_exact(xs, ys, A, h, R, X, Y):

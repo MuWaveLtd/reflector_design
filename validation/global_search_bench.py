@@ -22,7 +22,7 @@ import time
 import warnings
 from concurrent.futures import ProcessPoolExecutor
 
-from reflector_design.beamdesign import designer
+from beamdesign import designer
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -48,9 +48,9 @@ def job(args):
     if os.path.exists(f):
         return json.load(open(f))
     warnings.simplefilter("ignore")
-    from reflector_design.validation._specs import phase3_spec
-    from reflector_design.beamdesign import em
-    from reflector_design.beamdesign.horn import use as horn_use
+    from validation._specs import phase3_spec
+    from beamdesign import em
+    from beamdesign.horn import use as horn_use
     over = dict(sizing_objective="min_power", slant_ranges_m=[range_m(a, ang) for a in ALTS_KFT],
                 slant_angles_deg=[ang], rectenna_headings_deg=[0.0, 90.0], settings_search=mode,
                 settings_objective=obj)

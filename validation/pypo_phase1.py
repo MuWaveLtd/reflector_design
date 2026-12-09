@@ -14,14 +14,14 @@ import json, os, time
 import numpy as np
 import matplotlib
 
-from reflector_design.beamdesign import designer, em, horn
+from beamdesign import designer, em, horn
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from reflector_design.validation import pypo_crosscheck as X
-from reflector_design.beamdesign.pypo_link import pypo_single, POL_SINGLE
-from reflector_design.beamdesign import po_dual
-from reflector_design.beamdesign.spec import Spec
-from reflector_design.beamdesign.nearfield import Rectenna
+from validation import pypo_crosscheck as X
+from beamdesign.pypo_link import pypo_single, POL_SINGLE
+from beamdesign import po_dual
+from beamdesign.spec import Spec
+from beamdesign.nearfield import Rectenna
 
 DESIGNS = {"offset Gregorian, dual-mode horn": "designs/v4_phase1_1m_5-25m_200W_dualmode_horn/offset_gregorian",
            "offset Gregorian, conical horn": "designs/v4_phase1_1m_5-25m_200W/offset_gregorian",

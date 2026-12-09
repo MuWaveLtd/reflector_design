@@ -9,8 +9,8 @@ from dual_mode_alpha, step and phasing section from mode matching), verified by 
 """
 import json, math, os
 import numpy as np
-from reflector_design.beamdesign import horn_mm
-from reflector_design.beamdesign import em, horn
+from beamdesign import horn_mm
+from beamdesign import em, horn
 
 HORNS = [  # label, (theta0 deg, edge taper dB, S)
     ("Phase 1: 0.7 m offset Gregorian (200 W, 20 m)", (38.0, 14.0, 0.12)),
